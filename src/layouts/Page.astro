@@ -4,10 +4,12 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
 const { page, path } = Astro.props;
-const bare = page.layout === 'bare';
+const bare = page?.layout === 'bare';
+const locale = page?.locale ?? 'bg';
+const htmlLang = locale === 'bg' ? 'bg' : 'en';
 ---
 <!DOCTYPE html>
-<html lang="bg">
+<html lang={htmlLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -26,7 +28,7 @@ const bare = page.layout === 'bare';
       <>
         <Header current={path} />
         <slot />
-        <Footer />
+        <Footer page={page} />
         <script is:inline src="/script.js" defer></script>
         <script is:inline src="/cookie-consent.js"></script>
         {page.scripts?.map((src: string) => <script is:inline src={src}></script>)}

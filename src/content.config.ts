@@ -1,11 +1,14 @@
 import { defineCollection, z } from 'astro:content';
 import { pagesLoader } from './loaders/pages';
 
+export const locales = ['bg', 'en'] as const;
+export type Locale = typeof locales[number];
+export const defaultLocale: Locale = 'bg';
+
 const cardSchema = z.object({
   list: z.enum(['services', 'glossary', 'cities', 'compliance']),
   group: z.string().optional(),
   order: z.number().default(0),
-  // Optional for city pages: derived from `city`
   title: z.string().optional(),
   text: z.string().optional(),
   badge: z.string().optional(),
@@ -62,11 +65,10 @@ const socServiceSchema = z.object({
 const pages = defineCollection({
   loader: pagesLoader({ base: 'src/content/pages' }),
   schema: z.object({
-    // Generated from `city` for city pages
+    locale: z.enum(locales).default('bg'),
     title: z.string().default(''),
     description: z.string().default(''),
     robots: z.string().optional(),
-    // Only set when the canonical URL differs from the page URL
     canonical: z.string().url().optional(),
     ogType: z.string().optional(),
     ogTitle: z.string().optional(),
@@ -75,24 +77,17 @@ const pages = defineCollection({
     twitterDescription: z.string().optional(),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
-    // Extra <meta name="..."> tags (author, theme-color, geo.*, ...)
     meta: z.record(z.string()).optional(),
-    // JSON-LD objects
     schema: z.array(z.record(z.any())).optional(),
-    // Raw HTML appended to <head> (preload, page-specific <style>, ...)
     headExtra: z.string().optional(),
     bodyClass: z.string().optional(),
     bodyAttrs: z.record(z.string()).optional(),
-    // Page-specific scripts, e.g. /wizard.js
     scripts: z.array(z.string()).optional(),
-    // "bare" = no header/footer/shared scripts (e.g. 404)
     layout: z.enum(['default', 'bare']).default('default'),
-    // Sitemap
     lastmod: z.coerce.date().optional(),
     changefreq: z.string().optional(),
     priority: z.number().optional(),
     draft: z.boolean().default(false),
-    // City landing page: the whole page (head, JSON-LD, body) is generated from this record
     city: z
       .object({
         name: z.string(),
@@ -103,7 +98,6 @@ const pages = defineCollection({
         loc: z.string().optional(),
       })
       .optional(),
-    // Service landing page: the SOC layout retains its explicit schema and headExtra
     service: z
       .union([z.object({
         layout: z.literal('standard').optional(),
@@ -131,7 +125,6 @@ const pages = defineCollection({
         ),
       }), socServiceSchema])
       .optional(),
-    // Compliance framework page: hero, cards, CSS and JSON-LD are generated from this record
     framework: z
       .object({
         name: z.string(),
@@ -178,11 +171,9 @@ const pages = defineCollection({
         articles: z.array(z.object({ category: z.string(), title: z.string(), href: z.string() })).min(1),
       })
       .optional(),
-    // Card(s) shown on generated indexes; an array when a page is listed in several
     card: z
       .union([cardSchema, z.array(cardSchema)])
       .optional(),
-    // Blog article card (used by the generated blog archive)
     blog: z
       .object({
         categories: z.array(z.string()),
@@ -198,7 +189,6 @@ const pages = defineCollection({
         cta: z.string().default('Прочетете ръководството →'),
       })
       .optional(),
-    // Markdown blog post: rendered with the standard article layout, card and JSON-LD are derived
     article: z
       .object({
         categories: z.array(z.string()),
@@ -214,7 +204,6 @@ const pages = defineCollection({
         cta: z.object({ title: z.string(), text: z.string(), label: z.string(), href: z.string() }).optional(),
       })
       .optional(),
-    // Replaces the <!--@listing--> marker in the body with a generated list
     listing: z.enum(['blog']).optional(),
   }),
 });

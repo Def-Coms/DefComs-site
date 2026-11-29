@@ -5,6 +5,7 @@ import YAML from 'yaml';
 import type { Loader } from 'astro/loaders';
 
 const EXT = /\.(html|md)$/;
+const LOCALES = ['bg', 'en'] as const;
 
 function walk(dir: string): string[] {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
@@ -18,14 +19,18 @@ function split(source: string): { data: Record<string, unknown>; body: string } 
   return { data: YAML.parse(m[1]) ?? {}, body: m[2] };
 }
 
-// Page id = URL path without leading slash; "index" is the home page, "x/index" is "x".
-function idFor(root: string, file: string): string {
+function idFor(root: string, file: string): { id: string; locale: string } {
   const rel = path.relative(root, file).split(path.sep).join('/').replace(EXT, '');
-  return rel.replace(/(^|\/)index$/, '') || 'index';
+  const parts = rel.split('/');
+  const locale = LOCALES.includes(parts[0] as 'bg' | 'en') ? parts.shift()! : 'bg';
+  const pathId = parts.join('/').replace(/(^|\/)index$/, '') || 'index';
+  // Include locale in ID to avoid collisions between bg/ and en/ pages
+  return { id: `${locale}/${pathId}`, locale };
 }
 
 /**
  * Loads every .html / .md file under `base` as a page.
+ * Supports locale subdirectories: bg/, en/
  * .html bodies are used verbatim, .md bodies are rendered as Markdown.
  */
 export function pagesLoader({ base }: { base: string }): Loader {
@@ -37,9 +42,9 @@ export function pagesLoader({ base }: { base: string }): Loader {
       const loadAll = async () => {
         store.clear();
         for (const file of walk(root).filter((f) => EXT.test(f))) {
-          const id = idFor(root, file);
+          const { id, locale } = idFor(root, file);
           const { data, body } = split(fs.readFileSync(file, 'utf8'));
-          const parsed = await parseData({ id, data });
+          const parsed = await parseData({ id, data: { ...data, locale } });
           const html = file.endsWith('.md') ? (await renderMarkdown(body)).html : body;
           store.set({
             id,

@@ -1,25 +1,36 @@
 ---
-import { site, nav, navCta } from '../data/site';
+import { site, nav, navCta, social } from '../data/site';
 
 const { current } = Astro.props;
+const locale = current.startsWith('/en') ? 'en' : 'bg';
+const localeNav = nav[locale];
+const localeCta = navCta[locale];
+const otherLocale = locale === 'bg' ? 'en' : 'bg';
+const otherUrl = locale === 'bg' ? current.replace(/^\//, '/en/') : current.replace(/^\/en/, '');
+
 const isCurrent = (href: string) =>
   href === '/' ? false : current === href || current.startsWith(href + '/');
 ---
 <div class="mobile-nav-overlay"></div>
 <header class="header">
-  <nav class="nav" aria-label="Основна навигация">
+  <nav class="nav" aria-label={locale === 'bg' ? 'Основна навигация' : 'Main navigation'}>
     <div class="nav-container">
-      <a href="/" class="logo">
+      <a href={`/${locale}`} class="logo">
         <img src={site.logo} alt={site.name} height="48" width="auto" />
       </a>
       <ul class="nav-menu">
-        {nav.map((item) => (
-          <li><a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a></li>
+        {localeNav.map((item) => (
+          <li><a href={`/${locale}${item.href === '/' ? '' : item.href}`} aria-current={isCurrent(`/${locale}${item.href === '/' ? '' : item.href}`) ? 'page' : undefined}>{item.label}</a></li>
         ))}
-        <li class="mobile-only"><a href={navCta.href} class="mobile-cta">{navCta.label}</a></li>
+        <li class="mobile-only"><a href={`/${locale}${localeCta.href}`} class="mobile-cta">{localeCta.label}</a></li>
       </ul>
-      <a href={navCta.href} class="cta-button">{navCta.label}</a>
-      <button class="hamburger" type="button" aria-label="Отвори меню" aria-expanded="false">
+      <a href={`/${locale}${localeCta.href}`} class="cta-button">{localeCta.label}</a>
+      <div class="lang-switcher">
+        <a href={otherUrl} class="lang-btn" aria-label={otherLocale === 'bg' ? 'Български' : 'English'}>
+          {otherLocale.toUpperCase()}
+        </a>
+      </div>
+      <button class="hamburger" type="button" aria-label={locale === 'bg' ? 'Отвори меню' : 'Open menu'} aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>

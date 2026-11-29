@@ -5,11 +5,25 @@ import * as cheerio from 'cheerio';
 const DIST = path.resolve('dist');
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
   e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+
 const exists = (p) => {
   p = decodeURIComponent(p);
-  if (p === '/') return fs.existsSync(path.join(DIST, 'index.html'));
-  return [p, p + '.html'].some((c) => fs.existsSync(path.join(DIST, c)) && fs.statSync(path.join(DIST, c)).isFile());
+  if (p === '/' || p === '/bg' || p === '/bg/' || p === '/en' || p === '/en/') return fs.existsSync(path.join(DIST, 'bg/index.html'));
+  // Check with locale prefix (both bg and en)
+  const candidates = [p, p + '.html'];
+  // Also check with locale prefix for paths without locale
+  if (!p.startsWith('/bg/') && !p.startsWith('/en/')) {
+    candidates.push('/bg' + p, '/bg' + p + '.html');
+    candidates.push('/en' + p, '/en' + p + '.html');
+  }
+  // Also try with locale prefix stripped if it has one
+  if (p.startsWith('/bg/') || p.startsWith('/en/')) {
+    const stripped = p.slice(3);
+    candidates.push(stripped, stripped + '.html');
+  }
+  return candidates.some((c) => fs.existsSync(path.join(DIST, c)) && fs.statSync(path.join(DIST, c)).isFile());
 };
+
 const bad = new Map();
 let html = 0, dotHtml = 0;
 for (const f of walk(DIST).filter((f) => f.endsWith('.html'))) {

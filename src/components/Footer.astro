@@ -1,24 +1,28 @@
 ---
 import { site, footer, social } from '../data/site';
+
+const { page } = Astro.props;
+const locale = page?.locale ?? 'bg';
+const localeFooter = footer[locale];
 ---
 <footer class="footer">
   <div class="container">
     <div class="footer-content">
       <div class="footer-section">
         <img src={site.logo} alt={site.name} height="48" width="auto" class="footer-logo" loading="lazy" />
-        <p>{footer.about}</p>
+        <p>{localeFooter.about}</p>
       </div>
-      {footer.columns.map((col) => (
+      {localeFooter.columns.map((col) => (
         <div class="footer-section">
           <h3>{col.title}</h3>
           <ul>
-            {col.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+            {col.links.map((l) => <li><a href={`/${locale}${l.href === '/' ? '' : l.href}`}>{l.label}</a></li>)}
           </ul>
         </div>
       ))}
     </div>
     <div class="footer-bottom">
-      <p>© {site.year} {site.name}. Всички права запазени.</p>
+      <p>© {site.year} {site.name}. {locale === 'bg' ? 'Всички права запазени.' : 'All rights reserved.'}</p>
       <div class="footer-social">
         {social.map((s) => (
           <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>
@@ -31,7 +35,7 @@ import { site, footer, social } from '../data/site';
         ))}
       </div>
       <div class="footer-bottom-links">
-        {footer.legal.map((l) => <a href={l.href}>{l.label}</a>)}
+        {localeFooter.legal.map((l) => <a href={`/${locale}${l.href === '/' ? '' : l.href}`}>{l.label}</a>)}
       </div>
     </div>
   </div>

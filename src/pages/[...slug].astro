@@ -21,7 +21,7 @@ import ResourceList from '../components/ResourceList.astro';
 export async function getStaticPaths() {
   const pages = await getCollection('pages', ({ data }) => !data.draft);
   return pages.map((entry) => ({
-    params: { slug: entry.id === 'index' ? undefined : entry.id },
+    params: { slug: entry.id },
     props: { entry },
   }));
 }
@@ -71,7 +71,9 @@ if (entry.data.framework) {
   const generated = cityMeta(entry.data.city, entry.id);
   data = { ...generated, ...entry.data, title: entry.data.title || generated.title, description: entry.data.description || generated.description };
 }
-const path = entry.id === 'index' ? '/' : '/' + entry.id;
+
+const locale = entry.data.locale ?? 'bg';
+const path = entry.id === 'index' ? `/${locale}` : `/${entry.id}`;
 const html = entry.rendered?.html ?? '';
 const parts = html.split(/<!--@listing:([\w:-]+)-->/);
 const [before, after] = html.split('<!--@listing-->');
@@ -81,9 +83,9 @@ const resourcesParts = html.split(/<!--@resources:([\w:-]+)-->/);
 
 const wizardProps = (id: string) => {
   if (id === 'assessment/nis2-dora') {
-    return { action: '/assessment/nis2-dora/send_form.php', showDisclaimer: true, assessmentHref: '/wizard', wizardHref: '/assessment/nis2-dora' };
+    return { action: '/wizard', showDisclaimer: true, assessmentHref: '/wizard', wizardHref: '/wizard' };
   }
-  return { action: '/send_form.php', showDisclaimer: false, assessmentHref: '/assessment/nis2-dora', wizardHref: '/wizard' };
+  return { action: '/send_form.php', showDisclaimer: false, assessmentHref: '/wizard', wizardHref: '/wizard' };
 };
 ---
 <Page page={data} path={path}>
@@ -99,11 +101,11 @@ const wizardProps = (id: string) => {
   ) : parts.length > 1 ? parts.map((part, i) => i % 2 === 0
     ? <Fragment set:html={part} />
     : <CardList list={part.split(':')[0]} group={part.split(':')[1]} />
-  ) : entry.data.article ? (
+  ) : entry.data.blog ? (
     <BlogArticle page={entry.data} title={entry.data.title.replace(/\s*\|\s*DefComs$/, '')}>
       <Fragment set:html={before} />
     </BlogArticle>
   ) : <Fragment set:html={before} />}
-  {entry.data.listing === 'blog' && <BlogListing />}
+  {entry.data.listing === 'blog' && <BlogListing page={data} />}
   {after !== undefined && <Fragment set:html={after} />}
 </Page>
