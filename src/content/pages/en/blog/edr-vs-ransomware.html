@@ -1,13 +1,17 @@
 ---
 lastmod: 2026-10-07
-title: "EDR срещу ransomware: какво може и какво не може? | DefComs"
-description: Как EDR помага срещу ransomware чрез endpoint telemetry, поведенческа детекция и containment, и защо не заменя identity, backup и incident response мерките.
+title: "EDR versus ransomware: what can and cannot? DefComs"
+description: How EDR helps against ransomware through endpoint telemetry,
+  behavioral detection and maintenance, and why it does not replace identity,
+  backup and incident response measures.
 ogType: article
 image: https://defcoms.eu/images/PR_image/Киберсигурност_4.0__Инструменти_и_стратегии.webp
-imageAlt: EDR наблюдение и реакция при подозрително endpoint поведение
-ogDescription: "Роля и ограничения на EDR при ransomware: endpoint поведение, alert triage и договорено изолиране на устройство."
-twitterTitle: EDR срещу ransomware | DefComs
-twitterDescription: Разберете какво може да засече EDR и кои ransomware защити трябва да го допълват.
+imageAlt: EDR observation and reaction to suspicious endpoint behaviour
+ogDescription: "Role and restrictions of EDR in ransomware: endpoint behavior,
+  allert triage and agreed isolation of device."
+twitterTitle: "EDR versus ransomware "
+twitterDescription: Find out what EDR can detect and which ransomware
+  protections should complement it.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +25,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/edr-vs-ransomware#webpage
         url: https://defcoms.eu/blog/edr-vs-ransomware
-        name: "EDR срещу ransomware: роля, действия и ограничения"
-        inLanguage: bg
+        name: "EDR versus ransomware: role, actions and restrictions"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +39,20 @@ schema:
           "@id": https://defcoms.eu/blog/edr-vs-ransomware#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/edr-vs-ransomware#article
-        headline: "EDR срещу ransomware: роля, действия и ограничения"
-        description: Обяснение на EDR телеметрията, поведенческите сигнали, alert triage и договореното containment при ransomware, както и покритието и ограниченията на endpoint защитата.
+        headline: "EDR versus ransomware: role, actions and restrictions"
+        description: An explanation of EDR telemetry, behavioral signals, allert triage
+          and agreed content at ransomware, as well as the coating and
+          limitations of endpoint protection.
         image: https://defcoms.eu/images/PR_image/Киберсигурност_4.0__Инструменти_и_стратегии.webp
         datePublished: 2026-10-07
         dateModified: 2026-10-07
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/edr-vs-ransomware#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -61,17 +67,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: EDR срещу ransomware
+            name: EDR versus ransomware
             item: https://defcoms.eu/blog/edr-vs-ransomware
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -100,111 +106,112 @@ blog:
     - Ransomware
   date: 2026-10-07
   order: 23
-  title: "EDR срещу ransomware: как помага и къде са границите?"
-  summary: Как endpoint telemetry, поведенческата детекция и containment допълват, но не заменят останалите защити.
+  title: "EDR vs ransomware: how does it help and where are the borders?"
+  summary: How endpoint telemetry, behavioral detection and content complement but
+    do not replace other protections.
   image: /images/SocNoc/SIEM.webp
-  imageAlt: EDR наблюдение и реакция при ransomware
+  imageAlt: EDR monitoring and response to ransomware
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: EDR срещу ransomware"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: EDR vs ransomware"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page"><a href="/en/resources/glossary/edr">EDR</a> срещу <a href="/en/resources/glossary/ransomware">ransomware</a></span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page"><a href="/en/resources/glossary/edr">EDR</a> v <a href="/en/resources/glossary/ransomware">ransomware</a></span>
         </nav>
         <article>
             <p class="blog-kicker">Endpoint Security · Ransomware · Detection &amp; Response</p>
-            <h1>EDR срещу ransomware: как помага и къде са границите?</h1>
-            <p class="blog-deck">EDR (Endpoint Detection and Response) събира и анализира събития от защитени крайни устройства и сървъри, за да подпомогне откриването и реакцията при подозрително поведение. Срещу ransomware може да даде endpoint контекст и, според продукта и конфигурацията, да блокира някои дейности или да изолира устройство. Това е един слой от защитата, не гаранция срещу всеки инцидент.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-07">7 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-07">7 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="EDR анализира подозрително endpoint поведение и подпомага реакцията" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>EDR vs ransomware: how does it help and where are the borders?</h1>
+            <p class="blog-deck">EDR (Endpoint Detection and Response) collects and analyzes events from protected end devices and servers to help detect and respond to suspicious behaviour. Against ransomware can give endpoint context and, according to the product and configuration, block some activities or isolate a device. It's a layer of protection, not a guarantee against every incident.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-07">7 October 2026</time> · Updated: <time datetime="2026-10-07">7 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="EDR analyzes suspicious endpoint behavior and supports reaction" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> EDR може да наблюдава endpoint процеси и файлови събития, да сигнализира за поведение, свързано с криптиране, и при подходящи настройки да прекрати процес или да изолира устройство. Резултатът зависи от покритието, telemetry, конфигурацията и човешкия response. EDR не заменя MFA, patching, segmentation, backup-и, identity/network/cloud мониторинг или incident response план.</p>
+            <p class="blog-callout"><strong>In short:</strong> EDR can monitor endpoint processes and file events, signal encryption behaviour, and in appropriate settings to terminate a process or isolate a device. The result depends on the coating, telemetry, configuration and human response. EDR does not replace MFA, patching, segmentation, backups, identity/network/cloud monitoring or incident response plan.</p>
 
-            <h2>Какво прави EDR при ransomware сценарий?</h2>
-            <p>EDR агентът изпраща endpoint telemetry към локална или централизирана платформа. Правила и аналитика могат да търсят отклонения спрямо известни индикатори или поведенчески модели, например необичайна последователност от процеси и масови промени по файлове. Анализаторът може да използва process tree, device timeline и свързани alerts, за да прецени дали става дума за ransomware, легитимна задача или друг инцидент.</p>
-            <p>В зависимост от продукта, лицензите, политиката и правата за реакция, EDR може да предложи или автоматично да изпълни действия като блокиране на файл/процес или network isolation на endpoint. Точните възможности се проверяват за внедрената платформа; общият термин EDR не означава еднакъв feature set при всички решения.</p>
+            <h2>What is EDR doing in a ransomware scenario?</h2>
+            <p>The EDR agent sends endpoint telemetry to a local or centralized platform. Rules and analysts may look for deviations from known indicators or behavioral models, such as an unusual sequence of processes and mass changes in files. The analyst may use process tree, device timeline and associated alerts to assess whether it is a ransomware, legitimate task or other incident.</p>
+            <p>Depending on the product, licenses, policy and reaction rights, EDR may suggest or automatically execute actions such as blocking a file/processor or network isolation of endpoint. Accurate possibilities are checked for the embedded platform; the common term EDR does not mean the same feature set in all solutions.</p>
 
-            <h2>Къде EDR може да помогне?</h2>
+            <h2>Where can EDR help?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Етап/сценарий</th><th>Възможен принос на EDR</th><th>Зависимост или граница</th></tr></thead>
+                    <thead><tr><th>Stage/scenary</th><th>Possible contribution of EDR</th><th>Dependence or limit</th></tr></thead>
                     <tbody>
-                        <tr><th>Подозрително изпълнение</th><td>Събира процесен и файлов контекст; може да блокира някои известни или подозрителни действия според policy.</td><td>Зависи от agent coverage, настройките, сигнатурите/аналитиката и новостта на поведението.</td></tr>
-                        <tr><th>Дейност преди криптиране</th><td>Може да маркира необичайно поведение на процеси, защитни промени или активност по множество файлове.</td><td>Сигналът може да изисква triage; легитимни migration/backup jobs също могат да изглеждат необичайно.</td></tr>
-                        <tr><th>Опит за impact</th><td>Някои продукти могат да прекратят процес, карантинират обект или задействат rollback/containment функция, ако е налична и включена.</td><td>Не всички продукти имат еднакви възможности; действие след начално въздействие не гарантира възстановяване на всички данни.</td></tr>
-                        <tr><th>Изолация и разследване</th><td>Може да изолира endpoint от мрежата и да запази част от host telemetry за анализ.</td><td>Нужни са ясни права, оперативна процедура, запазване на нужните доказателства и преценка на бизнес ефекта.</td></tr>
+                        <tr><th>Suspicious performance</th><td>Collects process and file context; may block some known or suspicious actions according to policy.</td><td>Depends on the agent coverage, settings, signatures/analytics and new behavior.</td></tr>
+                        <tr><th>Activity before encryption</th><td>It can mark unusual behavior of processes, protective changes or activity on multiple files.</td><td>The signal may require triage; legitimate migration/backup jobs may also look unusual.</td></tr>
+                        <tr><th>Attempt to impact</th><td>Some products may terminate a process, quarantine an object or activate a rollback/content function if available and included.</td><td>Not all products have the same capabilities; action after initial impact does not guarantee recovery of all data.</td></tr>
+                        <tr><th>Isolation and investigation</th><td>It can isolate endpoint from the network and save part of host telemetry for analysis.</td><td>Clear rights are needed, operational procedure, preserving the necessary evidence and assessing the business effect.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p><a href="/en/resources/glossary/mitre-attack">MITRE ATT&amp;CK</a> описва Data Encrypted for Impact (T1486) като техника за нарушаване на наличността чрез криптиране и изброява както поведенчески mitigation мерки, така и EDR-подобно endpoint behavior prevention. Това не означава, че една настройка покрива всеки продукт, платформа или сценарий.</p>
+            <p><a href="/en/resources/glossary/mitre-attack">MITRE ATT&amp;CK</a> describes Data Encrypted for Impact (T1486) as a technique to disrupt availability by encryption and lists both behavioral mitigation measures and EDR-like endpoint behavior. This does not mean that one setting covers every product, platform or scenario.</p>
 
-            <h2>Какви са ограниченията?</h2>
+            <h2>What are the restrictions?</h2>
             <ul>
-                <li><strong>Непълно покритие:</strong> системи без работещ или актуален агент, неподдържани платформи и сървъри извън management-а създават слепи зони.</li>
-                <li><strong>Атаката може да е по-широка от endpoint-а:</strong> компрометирани identities, email, cloud services, network devices и backup management изискват други контроли и telemetry.</li>
-                <li><strong>Детекцията не е гаранция:</strong> поведението може да се различава, сигналите могат да бъдат закъснели или непълни, а false positives изискват triage.</li>
-                <li><strong>Containment има последствия:</strong> изолирането на критичен сървър може да засегне услуга; автоматичните действия и разрешенията трябва да са тествани и договорени.</li>
-                <li><strong>EDR не е backup:</strong> изолирането или спирането на процес не доказва, че всички файлове, данни или системи могат да бъдат възстановени.</li>
+                <li><strong>Incomplete coating:</strong> systems without operating or current agent, unsupported platforms and servers outside management create blind areas.</li>
+                <li><strong>The attack may be wider than the endpoint:</strong> compromised identities, email, cloud services, network devices and backup management require other controls and telemetry.</li>
+                <li><strong>The detection is not a guarantee:</strong> behavior may differ, signals may be delayed or incomplete, and false positives require triage.</li>
+                <li><strong>Container has consequences:</strong> Isolation of a critical server may affect a service; automatic actions and permissions must be tested and agreed.</li>
+                <li><strong>EDR is not backup:</strong> Isolation or suspension of a process does not prove that all files, data or systems can be restored.</li>
             </ul>
 
-            <h2>Как да интегрирате EDR в ransomware защитата?</h2>
+            <h2>How to integrate EDR into ransomware protection?</h2>
             <ol>
-                <li><strong>Определете coverage:</strong> inventory на endpoint-и и servers, exclusions, agent health, ownership и системи, които не могат да бъдат наблюдавани.</li>
-                <li><strong>Настройте policy:</strong> конфигурирайте prevention/detection controls, updates, tamper protection и exceptions според тестовете и vendor guidance.</li>
-                <li><strong>Свържете alerts с response:</strong> задайте severity routing, on-call contacts, triage steps и критерии за ръчно или автоматично containment.</li>
-                <li><strong>Проверете безопасността:</strong> тествайте политиките и изолацията в контролирана среда, включително ефекта върху критични приложения и администраторски workflows.</li>
-                <li><strong>Корелирайте източниците:</strong> допълнете endpoint telemetry с identity, email, network, cloud и backup события там, където са достъпни и договорени.</li>
-                <li><strong>Упражнете възстановяването:</strong> свържете response плана с clean recovery и защитени, тествани backup копия.</li>
+                <li><strong>Determine coverage:</strong> Inventory of endpoint and servers, exclusions, agent health, ownership and systems that cannot be monitored.</li>
+                <li><strong>Set policy:</strong> configure prevention/detection controls, updates, tammer protection and acceptances according to tests and vendor guide.</li>
+                <li><strong>Contact allerts response:</strong> set the severity running, on-call contacts, triage steps and criteria for manual or automatic content.</li>
+                <li><strong>Check safety:</strong> test policies and isolation in a controlled environment, including the effect on critical applications and admin workflows.</li>
+                <li><strong>Corell sources:</strong> complete endpoint telemetry with identity, email, network, cloud and backup sobs where available and agreed.</li>
+                <li><strong>Exercise recovery:</strong> connect the response plan to clean recall and protected, tested backup copies.</li>
             </ol>
 
-            <h2>EDR и SOC работят на различни нива</h2>
-            <p>EDR е endpoint технология и източник на telemetry/actions; <a href="/en/resources/glossary/soc">SOC</a> е оперативна функция, която може да анализира и корелира EDR сигнали с identity, network, cloud и други данни според договорения обхват. EDR може да е внедрен без SOC, а SOC може да работи с различни endpoint платформи. Изяснете кой наблюдава alerts, кога се ескалират и кой има право да изолира устройство.</p>
-            <p>При потвърден или вероятен инцидент решенията за изолация, evidence preservation и recovery трябва да следват вътрешния incident response plan и съгласуваните роли; образователната статия не замества конкретна incident response процедура.</p>
+            <h2>EDR and SOC operate at different levels</h2>
+            <p>EDR is an endpoint technology and source of telemetry/actions; <a href="/en/resources/glossary/soc">SOC</a> is an operating function that can analyse and correct EDR signals with identity, network, cloud and other data according to the agreed range. EDR can be installed without SOC and SOC can operate with different endpoint platforms. Explain who monitors allerts, when escalated and who has the right to isolate a device.</p>
+            <p>In the event of a confirmed or probable incident, isolation decisions, surveillance and recovery must follow the internal incident response plan and agreed roles; the educational article does not replace a specific incident response procedure.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>EDR блокира ли автоматично всяко ransomware?</h3>
-            <p>Не. Някои продукти могат да блокират определено поведение, но ефективността зависи от покритие, конфигурация, telemetry и сценария. Не приемайте EDR като гаранция за предотвратяване на инцидент.</p>
-            <h3>Нужен ли е EDR, ако фирмата има backup-и?</h3>
-            <p>Те адресират различни части от риска. EDR подпомага endpoint detection/response; backup стратегията подпомага възстановяването. Нито едното не заменя другото или останалите контроли.</p>
-            <h3>Може ли EDR сам да реши дали да изолира сървър?</h3>
-            <p>Това зависи от конфигурацията и договорените права. Автоматичната изолация трябва да отчита service criticality, safety/availability impact, exception handling и escalation process.</p>
-            <h3>Как да разберем дали EDR покрива фирмата?</h3>
-            <p>Сравнете asset inventory с agent deployment и health status, проверете exclusions и неподдържаните системи и изпълнете контролирани проверки на alert-to-response процеса.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does EDR automatically block every ransomware?</h3>
+            <p>No. Some products can block certain behaviors, but efficiency depends on coverage, configuration, telemetry and scenario. Do not take EDR as an accident prevention guarantee.</p>
+            <h3>Is EDR necessary if the company has backups?</h3>
+            <p>They address different parts of the risk. EDR supports endpoint detection/response; backup strategy supports recovery. Neither is replacing the other or the other controls.</p>
+            <h3>Can EDR decide on its own whether to isolate a server?</h3>
+            <p>This depends on configuration and agreed rights. Automatic insulation shall take into account service criticality, safety/availability impact, acceptance handling and calculation process.</p>
+            <h3>How do we know if EDR covers the company?</h3>
+            <p>Compare asset inventory with agent delegation and health status, check exclusions and unsupported systems and perform controlled checks on the allert-to-replynce process.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/endpoint-isolation">Endpoint isolation: кога и как се изолира устройство?</a></li>
-                <li><a href="/en/blog/what-is-edr">Какво е EDR? Endpoint Detection and Response</a></li>
-                <li><a href="/en/blog/what-is-ransomware">Какво е ransomware? Криптиране, изнудване и риск за бизнеса</a></li>
-                <li><a href="/en/blog/how-ransomware-works">Как работи ransomware? Етапи на една атака</a></li>
-                <li><a href="/en/blog/how-to-protect-business-from-ransomware">Как да защитим фирма от ransomware?</a></li>
-                <li><a href="/en/blog/how-soc-detects-ransomware">Как SOC открива ransomware? Ранни сигнали и реакция</a></li>
-                <li><a href="/en/blog/soc-vs-ransomware">SOC срещу ransomware: мониторинг, ескалации и response роли</a></li>
-                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: разлики и как работят заедно</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR услуги на DefComs</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
-                <li><a href="/en/services/ransomware-protection">Ransomware защита</a></li>
+                <li><a href="/en/blog/endpoint-isolation">Endpoint isolation: when and how is a device isolated?</a></li>
+                <li><a href="/en/blog/what-is-edr">What's an EDR? Endpoint Determination and Response</a></li>
+                <li><a href="/en/blog/what-is-ransomware">What is ransomware? Encryption, extortion and risk to business</a></li>
+                <li><a href="/en/blog/how-ransomware-works">How does ransomware work? Stages of an attack</a></li>
+                <li><a href="/en/blog/how-to-protect-business-from-ransomware">How to protect a company from ransomware?</a></li>
+                <li><a href="/en/blog/how-soc-detects-ransomware">How does SOC detect ransomware? Early signals and reaction</a></li>
+                <li><a href="/en/blog/soc-vs-ransomware">SOC versus ransomware: monitoring, escalations and response roles</a></li>
+                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: differences and how they work together</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR services of DefComs</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
+                <li><a href="/en/services/ransomware-protection">Ransomware Protection</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
-                <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA, FBI, NSA и MS-ISAC — #StopRansomware Guide</a></li>
+                <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA, FBI, NSA and MS-ISAC #StopRansomware Guide</a></li>
                 <li><a href="https://attack.mitre.org/techniques/T1486/" target="_blank" rel="noopener noreferrer">MITRE ATT&amp;CK T1486 — Data Encrypted for Impact</a></li>
                 <li><a href="https://attack.mitre.org/mitigations/M1040/" target="_blank" rel="noopener noreferrer">MITRE ATT&amp;CK M1040 — Behavior Prevention on Endpoint</a></li>
                 <li><a href="https://csrc.nist.gov/pubs/ir/8374/r1/final" target="_blank" rel="noopener noreferrer">NIST IR 8374 Rev. 1 — Ransomware Risk Management</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Проверете EDR покритието и response процеса</h2>
-                <p>Съпоставете endpoint inventory, telemetry, отговорностите за triage и правата за containment.</p>
-                <a class="btn btn-primary" href="/en/services/edr-xdr">Endpoint Security и EDR</a>
-                <a class="btn btn-secondary" href="/en/services/soc-monitoring">SOC мониторинг</a>
+                <h2>Check the EDR coating and response process</h2>
+                <p>Compute endpoint inventory, telemetry, triage responsibilities and content rights.</p>
+                <a class="btn btn-primary" href="/en/services/edr-xdr">Endpoint Security and EDR</a>
+                <a class="btn btn-secondary" href="/en/services/soc-monitoring">SOC monitoring</a>
             </aside>
         </article>
     </main>

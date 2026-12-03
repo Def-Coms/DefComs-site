@@ -8,7 +8,9 @@ const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
 
 const exists = (p) => {
   p = decodeURIComponent(p);
-  if (p === '/' || p === '/bg' || p === '/bg/' || p === '/en' || p === '/en/') return fs.existsSync(path.join(DIST, 'bg/index.html'));
+  if (p === '/') return fs.existsSync(path.join(DIST, 'bg.html'));
+  if (p === '/bg' || p === '/bg/') return fs.existsSync(path.join(DIST, 'bg.html'));
+  if (p === '/en' || p === '/en/') return fs.existsSync(path.join(DIST, 'en.html'));
   // Check with locale prefix (both bg and en)
   const candidates = [p, p + '.html'];
   // Also check with locale prefix for paths without locale

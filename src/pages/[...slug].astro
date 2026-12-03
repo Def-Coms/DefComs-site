@@ -73,7 +73,9 @@ if (entry.data.framework) {
 }
 
 const locale = entry.data.locale ?? 'bg';
-const path = entry.id === 'index' ? `/${locale}` : `/${entry.id}`;
+const path = entry.id === 'index' || entry.id.endsWith('/index')
+  ? `/${locale}`
+  : `/${entry.id}`;
 const html = entry.rendered?.html ?? '';
 const parts = html.split(/<!--@listing:([\w:-]+)-->/);
 const [before, after] = html.split('<!--@listing-->');

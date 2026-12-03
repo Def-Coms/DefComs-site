@@ -2,41 +2,56 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: CVSS — определение | Речник по киберсигурност | DefComs
-description: CVSS е стандартна скала (0–10) за оценка на тежестта на уязвимост; помага за приоритизация, но не измерва риска за вашата конкретна среда.
+title: "CVSS "
+description: CVSS is a standard scale (0
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: CVSS — Речник по киберсигурност | DefComs
+ogTitle: "CVSS "
 card:
   list: glossary
   order: 20
   title: CVSS (Common Vulnerability Scoring System)
-  text: <strong>Дефиниция:</strong> Стандартна скала (0–10) за оценка на тежестта на уязвимост; помага за приоритизация, но не измерва риска за вашата среда.
-  cta: Пълна дефиниция за CVSS →
+  text: <strong>Definition:</strong> Standard scale (0-10) to assess the severity
+    of vulnerability; helps prioritize, but does not measure the risk to your
+    environment.
+  cta: Full definition of CVSS →
 term:
   name: CVSS (Common Vulnerability Scoring System)
   short: CVSS
-  badge: Уязвимости
-  subtitle: "CVSS: стандартна оценка на тежестта на уязвимост — полезна за сравнение, не за сляпо приоритизиране."
-  definition: CVSS (Common Vulnerability Scoring System) е отворен стандарт за оценка на тежестта на уязвимост по скала от 0 до 10, изчислена от метрики като вектор на атака, сложност, необходими привилегии и влиянието върху поверителността, целостта и наличността.
-  importance: "CVSS дава последователна, сравнима мярка за тежестта, която помага при приоритизиране между много уязвимости. Тя обаче е обща, не специфична за средата: реалният риск зависи от това дали засегнатата система е достъпна и как е конфигурирана."
-  how: Оценителят попълва базови метрики (вектор на атака, сложност, привилегии, потребителско взаимодействие, влияние), от които се получава базова оценка; добавят се временна (експлоатируемост) и екологична (контекст на средата) корекция.
-  example: Уязвимост с оценка 9.8, но на система, достъпна само през вътрешен интерфейс, може да е с по-нисък реален приоритет от 7.5 на интернет-експониран сервис.
+  badge: Vulnerability
+  subtitle: "CVSS: standard assessment of vulnerability severity "
+  definition: CVSS (Common Vulnerability Scoring System) is an open standard for
+    assessing the severity of vulnerability on a scale of 0 to 10 calculated
+    from metrics as a vector of attack, complexity, necessary privileges and
+    impact on confidentiality, integrity and availability.
+  importance: "CVSS provides a consistent, comparable burden measure that helps
+    prioritize between many vulnerability. However, it is general, not
+    environmental specific: the real risk depends on whether the affected system
+    is available and how it is configured."
+  how: The valuer shall fill in basic metrics (vector of attack, complexity,
+    privileges, consumer interaction, influence) from which a reference
+    assessment is obtained; temporary (exploitability) and environmental
+    (context of environment) correction are added.
+  example: Vulnerability with an assessment of 9.8, but of a system accessible
+    only through an internal interface may have a lower real priority than 7.5
+    per Internet-exposed serve.
   risks:
-    - Сляното следване на оценките води до грешни приоритети; висок CVSS не винаги означава висок риск за вас.
-    - Различни оценители могат да дадат различни оценки за една и съща CVE.
+    - The merged follow-up of assessments leads to wrong priorities; high CVSS
+      does not always mean a high risk to you.
+    - Different valuers can give different estimates for the same CVE.
   practices:
-    - Използвайте CVSS като вход за приоритизация, не като финална дума.
-    - "Добавете контекст: достъпност, експлоатируемост, стойност на актива."
-    - Следете временната и екологичната оценка, които отразяват нови данни и вашата среда.
+    - Use CVSS as a prioritization input, not as a final word.
+    - "Add context: accessibility, exploitability, asset value."
+    - Follow the temporary and environmental assessment that reflects new data
+      and your environment.
   related:
-    - text: CVSS обяснено
+    - text: CVSS Explained
       href: /blog/cvss-explained
-    - text: Доклад след penetration testing
+    - text: Report after penetration testing
       href: /blog/pentest-report
   sources:
-    - text: FIRST — CVSS работна група
+    - text: "FIRST "
       href: https://www.first.org/cvss/
       external: true
   updated: 21.10.2026

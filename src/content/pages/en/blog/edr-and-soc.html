@@ -1,13 +1,17 @@
 ---
 lastmod: 2026-10-10
-title: "EDR и SOC: как работят заедно и кой за какво отговаря | DefComs"
-description: Как EDR сигналите стигат до SOC triage и реакция. Разграничение между технология, мониторинг и отговорности на доставчика, вътрешния IT екип и incident lead.
+title: "EDR and SOC: how they work together and who's responsible for what?"
+description: How EDR signals reach SOC triage and reaction. A distinction
+  between technology, monitoring and responsibilities of the supplier, internal
+  IT team and incident lead.
 ogType: article
 image: https://defcoms.eu/images/Webp/Incident_Management.webp
-imageAlt: Илюстративен incident management интерфейс за проследяване на сигнали и случаи
-ogDescription: Практически workflow за EDR alerts, SOC triage, клиентска ескалация и предварително договорени response правомощия.
-twitterTitle: "EDR и SOC: workflow и отговорности | DefComs"
-twitterDescription: "От EDR сигнал до triage, ескалация и договорена response мярка: какво трябва да уточнят екипите."
+imageAlt: Illustrated incident management interface for tracking signals and cases
+ogDescription: Practical workflow for EDR allerts, SOC triage, client escalation
+  and previously agreed response powers.
+twitterTitle: "EDR and SOC: workflow and responsibilities "
+twitterDescription: "From EDR signal to triage, escalation and agreed response
+  measure: what should the teams specify."
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +25,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/edr-and-soc#webpage
         url: https://defcoms.eu/blog/edr-and-soc
-        name: "EDR и SOC: как работят заедно и кой за какво отговаря"
-        inLanguage: bg
+        name: "EDR and SOC: how they work together and who is responsible for what"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +39,20 @@ schema:
           "@id": https://defcoms.eu/blog/edr-and-soc#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/edr-and-soc#article
-        headline: "EDR и SOC: как работят заедно и кой за какво отговаря"
-        description: Ръководство за свързване на endpoint EDR telemetry със SOC monitoring, triage, escalation и response роли между доставчик, клиент и incident lead.
+        headline: "EDR and SOC: how they work together and who is responsible for what"
+        description: Guide to connecting endpoint EDR telemetry with SOC monitoring,
+          triage, calculation and response roles between supplier, client and
+          incident lead.
         image: https://defcoms.eu/images/Webp/Incident_Management.webp
         datePublished: 2026-10-10
         dateModified: 2026-10-10
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/edr-and-soc#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -57,41 +63,49 @@ schema:
         "@id": https://defcoms.eu/blog/edr-and-soc#faq
         mainEntity:
           - "@type": Question
-            name: EDR същото ли е като SOC?
+            name: Is EDR the same as SOC?
             acceptedAnswer:
               "@type": Answer
-              text: Не. EDR е endpoint технология за telemetry и detection/response функции; SOC е оперативна функция, която може да обработва EDR сигнали заедно с други източници според обхвата.
+              text: No. EDR is an endpoint technology for telemetry and detection/repension
+                functions; SOC is an operational function that can process EDR
+                signals along with other sources according to the range.
           - "@type": Question
-            name: Може ли EDR да работи без SOC?
+            name: Can EDR work without SOC?
             acceptedAnswer:
               "@type": Answer
-              text: Да, ако организацията има определен собственик и процес за преглед, triage, ескалация и реакция на сигналите. Самото внедряване не осигурява наблюдение.
+              text: Yes, if the organization has a certain owner and review process, triage,
+                escalation and response to signals. The implementation itself
+                does not provide surveillance.
           - "@type": Question
-            name: SOC може ли автоматично да изолира endpoint?
+            name: Can SOC automatically isolate endpoint?
             acceptedAnswer:
               "@type": Answer
-              text: Само ако инструментът го поддържа и договорът, runbook-ът и правата изрично разрешават действието. При критични активи трябва да са ясни одобренията и stop conditions.
+              text: Only if the instrument supports it and the contract, the runbook and
+                rights explicitly allow the action. For critical assets,
+                approval and stop conditions shall be clear.
           - "@type": Question
-            name: SOC услугата гарантира ли, че всеки EDR alert ще бъде разрешен?
+            name: Does the SOC service ensure that any EDR alert will be authorised?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Обхватът, часовете, източниците, SLA и действията зависят от договора, качеството на telemetry и достъпа. Уточнете какво се наблюдава, какво се ескалира и кой изпълнява remediation и recovery.
+              text: No. The range, hours, sources, SLA and actions depend on the contract, the
+                quality of telemetry and access. Specify what is observed, what
+                is escalated and who performs remediation and repeaty.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/edr-and-soc#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: EDR и SOC
+            name: EDR and SOC
             item: https://defcoms.eu/blog/edr-and-soc
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -120,137 +134,138 @@ blog:
     - <a href="/en/resources/glossary/soc">SOC</a>
   date: 2026-10-10
   order: 5
-  title: "EDR и SOC: как работят заедно?"
-  summary: "От endpoint alert до triage и ескалация: покритие, роли и договорени response правомощия."
+  title: "EDR and SOC: how do they work together?"
+  summary: "From endpoint alert to triage and escalation: coverage, roles and
+    agreed response powers."
   image: /images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp
-  imageAlt: Илюстративен incident management интерфейс за проследяване на сигнали и случаи
+  imageAlt: Illustrated incident management interface for tracking signals and cases
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: EDR и SOC"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: EDR and SOC"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page"><a href="/en/resources/glossary/edr">EDR</a> и <a href="/en/resources/glossary/soc">SOC</a></span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page"><a href="/en/resources/glossary/edr">EDR</a> and <a href="/en/resources/glossary/soc">SOC</a></span>
         </nav>
         <article>
             <p class="blog-kicker">Endpoint Security · Security Operations · Incident Response</p>
-            <h1>EDR и SOC: как работят заедно?</h1>
-            <p class="blog-deck">EDR събира endpoint telemetry и предоставя detection и response функции; SOC организира обработката на сигнали чрез хора, процеси и договорено технологично покритие. За да работят заедно, трябва да е ясно кой получава EDR alerts, кой ги проверява, кога уведомява клиента и кой може да предприеме действие.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-10">10 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-10">10 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/Incident_Management.webp" alt="Илюстративен incident management интерфейс за проследяване на сигнали и случаи" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>EDR and SOC: how do they work together?</h1>
+            <p class="blog-deck">EDR collects endpoint telemetry and provides detection and response functions; SOC organizes the processing of signals through humans, processes and agreed technological coverage. In order to work together, it must be clear who receives EDR Alerts, who checks them, when notifying the client and who can take action.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-10">10 October 2026</time> · Updated: <time datetime="2026-10-10">10 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/Incident_Management.webp" alt="Illustrated incident management interface for tracking signals and cases" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> EDR е технология; SOC е оперативна функция. Свързването им може да подпомогне alert triage, разследване и ескалация, но не означава автоматично 24/7 наблюдение, containment или пълно incident response. Проверете договорения обхват, източниците, SLA, клиентските контакти и response правомощията.</p>
+            <p class="blog-callout"><strong>In short:</strong> EDR is technology; SOC is an operating function. Connecting them may help alert triage, investigation and escalation, but does not automatically mean 24/7 observation, maintenance or complete incident response. Check the agreed scope, sources, SLA, customer contacts and response powers.</p>
 
-            <h2>EDR и SOC изпълняват различни роли</h2>
+            <h2>EDR and SOC perform different roles</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Елемент</th><th>Основна роля</th><th>Какво не следва автоматично</th></tr></thead>
+                    <thead><tr><th>Element</th><th>Main role</th><th>What does not automatically follow</th></tr></thead>
                     <tbody>
-                        <tr><th>EDR</th><td>Endpoint agent/platform събира поддържана telemetry, създава сигнали и може да предлага prevention или response действия.</td><td>Наличието на agent не означава, че сигналите се преглеждат от анализатор или че устройствата са изцяло покрити.</td></tr>
-                        <tr><th>SOC</th><td>Хора, процеси и технологии за мониторинг на договорени източници, triage, разследване, ескалация и определени response дейности.</td><td>Името SOC не гарантира конкретно EDR покритие, 24/7 дежурство, forensic обхват или право за containment.</td></tr>
-                        <tr><th>Клиентски IT/security owners</th><td>Осигуряват asset и бизнес контекст, потвърждават легитимни промени, изпълняват или одобряват договорени remediation задачи.</td><td>Външен SOC не може сам да вземе всички бизнес решения или да възстанови услуга без достъп, контекст и одобрение.</td></tr>
-                        <tr><th>Incident lead</th><td>Координира response при инцидент според организацията, критичността, плана и определените роли.</td><td>Оперативното alert triage не е непременно incident command или пълно управление на инцидента.</td></tr>
+                        <tr><th>EDR</th><td>Endpoint agent/platform collects supported telemetry, creates signals and may offer prevention or response actions.</td><td>The presence of an agent does not mean that the signals are reviewed by an analyst or that the devices are fully covered.</td></tr>
+                        <tr><th>SOC</th><td>People, processes and technologies to monitor agreed sources, triage, investigation, escalation and certain response activities.</td><td>The name SOC does not guarantee specific EDR coverage, 24/7 duty, forensic range or content right.</td></tr>
+                        <tr><th>Client IT/security owners</th><td>Provide asset and business context, confirm legitimate changes, perform or approve agreed remediation tasks.</td><td>External SOC cannot make all business decisions itself or restore a service without access, context and approval.</td></tr>
+                        <tr><th>Incident lead</th><td>Coordinate response in an accident according to organisation, criticality, plan and defined roles.</td><td>Operating alert triage is not necessarily incident command or full management of the incident.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>От EDR сигнал до координирана реакция</h2>
+            <h2>From EDR signal to coordinated response</h2>
             <ol>
-                <li><strong>Сензорът наблюдава endpoint:</strong> агентът изпраща поддържани събития според OS, policy, connectivity и конфигурацията.</li>
-                <li><strong>Платформата генерира alert:</strong> правило или аналитика маркира поведение за проверка; сигналът може да е валиден, benign или да изисква допълнителен контекст.</li>
-                <li><strong>SOC извършва triage:</strong> аналитикът проверява наличните данни, asset/user контекста, времевата линия и related alerts в договорения scope.</li>
-                <li><strong>Случаят се ескалира:</strong> SOC изпраща severity, наблюдавани факти, неизвестни, препоръка и срок/канал за действие към предварително определените контакти.</li>
-                <li><strong>Одобрява се и се изпълнява response:</strong> клиентът, SOC или друг упълномощен responder действа според договора, runbook-а и критичността на актива.</li>
-                <li><strong>Случаят се документира и подобрява:</strong> записват се решенията и резултатите; подходящи lessons learned могат да доведат до промяна в coverage, detections или процедура.</li>
+                <li><strong>The sensor monitors endpoint:</strong> the agent sends supported events according to OS, policy, connectivity and configuration.</li>
+                <li><strong>The platform generates alert:</strong> a rule or analysis mark conduct for verification; the signal may be valid, benign or require additional context.</li>
+                <li><strong>SOC performs triage:</strong> The analyst shall check the data available, asset/user context, timeline and related allerts in the agreed scope.</li>
+                <li><strong>The case escalated:</strong> SOC sends severity, observed facts, unknown, recommendation and time-limit for action to pre-defined contacts.</li>
+                <li><strong>Response is approved and implemented:</strong> the client, SOC or other authorised replyer acts according to the contract, runbook and criticality of the asset.</li>
+                <li><strong>The case shall be documented and improved:</strong> the decisions and results are recorded; appropriate lessons learned may lead to a change in coverage, detections or procedure.</li>
             </ol>
-            <p>Някои стъпки могат да бъдат автоматизирани, но автоматизацията зависи от продукта и договорените права. Интеграцията трябва да се тества: дали alerts действително стигат до SOC, как се съпоставя asset identity и кой получава известие при прекъсната telemetry.</p>
+            <p>Some steps can be automated, but automation depends on the product and agreed rights. Integration should be tested: whether alerts actually reach SOC, how to compare asset identity and who receives notice when telemetry is interrupted.</p>
 
-            <h2>Модели на работа</h2>
+            <h2>Models of work</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Модел</th><th>Как се разпределя работата</th><th>Какво трябва да е ясно</th></tr></thead>
+                    <thead><tr><th>Model</th><th>How to distribute work</th><th>What should be clear</th></tr></thead>
                     <tbody>
-                        <tr><th>EDR с вътрешен екип</th><td>Организацията управлява платформата, agent coverage и дежурствата; собствените analysts преглеждат и ескалират сигналите.</td><td>Има ли капацитет за извънработно време, покритие на отпуски, tuning и непрекъснато поддържане на integrations?</td></tr>
-                        <tr><th>EDR плюс външен SOC</th><td>Клиентът запазва EDR ownership, а SOC обработва определени alerts и изпълнява договорени ескалации.</td><td>Кои endpoints и alert types са включени, кой управлява агентите и кой одобрява containment?</td></tr>
-                        <tr><th>Managed EDR/SOC услуга</th><td>Външен доставчик може да поеме част от платформата, мониторинга или и двете според услугата.</td><td>Проверете точния scope, достъпите, ownership, data handling, SLA, изключенията и начина за изход/предаване.</td></tr>
-                        <tr><th>Хибриден модел</th><td>Външният екип triage-ва или наблюдава, а вътрешните owners решават бизнес действията и remediation при критични услуги.</td><td>Има ли актуален контакт, заместник, канал за спешна ескалация и достатъчно asset/service context?</td></tr>
+                        <tr><th>EDR with internal team</th><td>The organization manages the platform, agent coverage and shifts; the own analysts review and escalate signals.</td><td>Is there a capacity for overtime, coverage of holidays, tunning and continuous maintenance of integrations?</td></tr>
+                        <tr><th>EDR plus external SOC</th><td>The client retains EDR ownship and SOC processes certain allerts and executes agreed escalations.</td><td>Which endpoints and allert types are included, who manages the agents and who approves the content?</td></tr>
+                        <tr><th>Managed EDR/SOC service</th><td>An external supplier may take part of the platform, monitoring or both according to the service.</td><td>Check the exact scope, access, ownship, data handling, SLA, exceptions and way out/transmit.</td></tr>
+                        <tr><th>Hybrid model</th><td>The external team triage or observe, and the internal owners decide business actions and remediation in critical services.</td><td>Is there an up-to-date contact, deputy, emergency escalation channel and enough asset/service content?</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Кой за какво отговаря?</h2>
-            <p>Точната RACI матрица се договаря според средата и услугата. Следната таблица е отправна точка, не универсално разпределение:</p>
+            <h2>Who's in charge of what?</h2>
+            <p>The exact RACI matrix is negotiated according to the environment and service. The following table is a starting point, not a universal distribution:</p>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Задача</th><th>EDR/SOC доставчик</th><th>Клиентски owner</th><th>Incident lead</th></tr></thead>
+                    <thead><tr><th>Task</th><th>EDR/SOC supplier</th><th>Client owner</th><th>Incident lead</th></tr></thead>
                     <tbody>
-                        <tr><th>Agent/connector health</th><td>Проверява в договорения обхват, докладва прекъсвания.</td><td>Осигурява инсталация, достъп, промени и asset inventory според модела.</td><td>Получава информация за gaps с incident impact.</td></tr>
-                        <tr><th>Alert triage</th><td>Проверява и документира сигналите, които са в scope.</td><td>Предоставя контекст и потвърждава планирани промени.</td><td>Определя дали е активиран incident process според вътрешните критерии.</td></tr>
-                        <tr><th>Containment</th><td>Изпълнява само предварително разрешено действие или препоръчва/ескалира.</td><td>Одобрява или изпълнява бизнес-критични промени, когато това е договорено.</td><td>Координира приоритети, зависимости и комуникация по IR плана.</td></tr>
-                        <tr><th>Remediation и recovery</th><td>Подпомага в границите на договора и наличните данни.</td><td>Обикновено управлява системната корекция, възстановяване и service sign-off.</td><td>Следи incident objectives и handoff към recovery.</td></tr>
+                        <tr><th>Agent/connector health</th><td>Checks the agreed range, reports interruptions.</td><td>Provides installation, access, changes and asset inventory according to the model.</td><td>Gets information about gaps with incident impact.</td></tr>
+                        <tr><th>Alert triage</th><td>Checks and documents the signals that are in scope.</td><td>Provides context and confirms planned changes.</td><td>Determine whether an incident process is activated according to the internal criteria.</td></tr>
+                        <tr><th>Containment</th><td>Perform only pre-authorized action or recommended/escalated.</td><td>Approves or implements business-critical changes where agreed.</td><td>Coordinate priorities, dependencies and communication on the IR plan.</td></tr>
+                        <tr><th>Remediation and repeaty</th><td>Supports within the limits of the contract and available data.</td><td>Usually manages system correction, recovery and service sign-off.</td><td>Follow incident objects and handoff to repeaty.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Какво да уточните в договора и runbook-а?</h2>
+            <h2>What can you specify in the contract and runbook?</h2>
             <ul>
-                <li>обхват на endpoints, servers, OS, sites и alert categories; включени и изключени активи;</li>
-                <li>работно покритие, дефиниции на severity, време за triage и ескалация, канал и резервен контакт;</li>
-                <li>дали услугата само наблюдава, препоръчва действия или има предварително разрешен containment;</li>
-                <li>конкретни действия, които изискват клиентско одобрение, включително изолация на критичен endpoint;</li>
-                <li>кой управлява EDR deployment, policies, exclusions, tuning, retention и agent health;</li>
-                <li>как се предават доказателства, incident notes и данни за разследване; кой отговаря за forensic scope и recovery;</li>
-                <li>как се измерва услугата и какво става при загуба на telemetry, integration или доставчик.</li>
+                <li>scope of endpoints, servers, OS, sites and allert categories; included and excluded assets;</li>
+                <li>working cover, definitions of time, triage and escalation time, channel and backup contact;</li>
+                <li>whether the service only monitors, recommends actions or has a previously authorised content;</li>
+                <li>specific actions requiring customer approval, including isolation of critical endpoint;</li>
+                <li>who manages the EDR delegation, policies, exclusions, tunning, retention and agent health;</li>
+                <li>how evidence, incident notes and investigative data are transmitted; who is in charge of forensic scope and reconvery;</li>
+                <li>how the service is measured and what happens when losing telemetry, integration or supplier.</li>
             </ul>
-            <p>Не приемайте, че „EDR интеграция“ сама по себе си включва наблюдение на всички сигнали или че „24/7 SOC“ включва containment и remediation. Услугите и правомощията трябва да са описани конкретно.</p>
+            <p>Do not assume that  Services and powers must be described specifically.</p>
 
-            <h2>Показатели за работещо взаимодействие</h2>
+            <h2>Interaction indicators</h2>
             <ul>
-                <li>дял на критичните endpoints с работещ агент и актуално reporting;</li>
-                <li>пълнота на alert forwarding и наличие на правила за прекъснат source;</li>
-                <li>време до triage и уведомяване според еднакви дефиниции и severity;</li>
-                <li>дял на ескалациите с owner, препоръка, факти и следваща стъпка;</li>
-                <li>резултат от упражненията за contact/escalation и тестовете на одобрени response действия;</li>
-                <li>повтарящи се blind spots, false positives и приключени corrective actions.</li>
+                <li>share of critical endpoints with working agent and up-to-date reporting;</li>
+                <li>completeness of alert forwarding and the existence of rules for interrupting source;</li>
+                <li>time to triage and notification according to the same definitions and severity;</li>
+                <li>share of escalations with owner, recommendation, facts and next step;</li>
+                <li>result of the contact/escalation exercises and tests of approved response actions;</li>
+                <li>repeated blindspots, false positives and completed corrective actions.</li>
             </ul>
-            <p>Броят на събраните alerts сам по себе си не показва качество. Полезните метрики са дефинирани, ограничени до договора и свързани с подобрение или решение.</p>
+            <p>The number of alerts collected in itself does not show quality. Useful metrics are defined, limited to the contract and related to improvement or solution.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>EDR същото ли е като SOC?</h3>
-            <p>Не. EDR е endpoint технология за telemetry и detection/response функции; SOC е оперативна функция, която може да обработва EDR сигнали заедно с други източници според обхвата.</p>
-            <h3>Може ли EDR да работи без SOC?</h3>
-            <p>Да, ако организацията има определен собственик и процес за преглед, triage, ескалация и реакция на сигналите. Самото внедряване не осигурява наблюдение.</p>
-            <h3>SOC може ли автоматично да изолира endpoint?</h3>
-            <p>Само ако инструментът го поддържа и договорът, runbook-ът и правата изрично разрешават действието. При критични активи трябва да са ясни одобренията и stop conditions.</p>
-            <h3>SOC услугата гарантира ли, че всеки EDR alert ще бъде разрешен?</h3>
-            <p>Не. Обхватът, часовете, източниците, SLA и действията зависят от договора, качеството на telemetry и достъпа. Уточнете какво се наблюдава, какво се ескалира и кой изпълнява remediation и recovery.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Is EDR the same as SOC?</h3>
+            <p>No. EDR is an endpoint technology for telemetry and detection/repension functions; SOC is an operational function that can process EDR signals along with other sources according to the range.</p>
+            <h3>Can EDR work without SOC?</h3>
+            <p>Yes, if the organization has a certain owner and review process, triage, escalation and response to signals. The implementation itself does not provide surveillance.</p>
+            <h3>Can SOC automatically isolate endpoint?</h3>
+            <p>Only if the instrument supports it and the contract, the runbook and rights explicitly allow the action. For critical assets, approval and stop conditions shall be clear.</p>
+            <h3>Does the SOC service ensure that any EDR alert will be authorised?</h3>
+            <p>No. The range, hours, sources, SLA and actions depend on the contract, the quality of telemetry and access. Specify what is observed, what is escalated and who performs remediation and repeaty.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-edr">Какво е EDR? Endpoint Detection and Response</a></li>
-                <li><a href="/en/blog/what-is-soc">Какво е SOC и как помага на бизнеса?</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/blog/soc-as-a-service">SOC as a Service: външен SOC мониторинг за бизнеса</a></li>
-                <li><a href="/en/blog/endpoint-isolation">Endpoint isolation: кога и как се изолира устройство?</a></li>
-                <li><a href="/en/blog/edr-vs-ransomware">EDR срещу ransomware: как помага и къде са границите?</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR услуги на DefComs</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/what-is-edr">What's an EDR? Endpoint Determination and Response</a></li>
+                <li><a href="/en/blog/what-is-soc">What is SOC and how does it help business?</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/blog/soc-as-a-service">SOC as a Service: external SOC business monitoring</a></li>
+                <li><a href="/en/blog/endpoint-isolation">Endpoint isolation: when and how is a device isolated?</a></li>
+                <li><a href="/en/blog/edr-vs-ransomware">EDR vs ransomware: how does it help and where are the borders?</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR services of DefComs</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официален източник</h2>
+            <h2>Official source</h2>
             <ul class="blog-source-list">
-                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 — incident response в контекста на cybersecurity risk management</a></li>
+                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Свържете EDR сигналите с ясен отговорник</h2>
-                <p>Уточнете coverage, сроковете за ескалация и кои response действия са разрешени за всеки тип актив.</p>
-                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC мониторинг</a>
-                <a class="btn btn-secondary" href="/en/services/edr-xdr">Endpoint Security и EDR</a>
+                <h2>Connect EDR signals to a clear handler</h2>
+                <p>Specify coverage, escalation deadlines and which response actions are permitted for each type of asset.</p>
+                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC monitoring</a>
+                <a class="btn btn-secondary" href="/en/services/edr-xdr">Endpoint Security and EDR</a>
             </aside>
         </article>
     </main>

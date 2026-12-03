@@ -2,33 +2,38 @@
 lastmod: 2026-08-15
 changefreq: monthly
 priority: 0.8
-title: MikroTik мрежи за летища | Критична свързаност | DefComs
-description: Проектиране на MikroTik мрежи за летища с резервирана свързаност, VLAN сегментация, защитен Wi-Fi, мониторинг и отделни зони за оператори, пътници и критични системи.
-imageAlt: Сигурна мрежова инфраструктура за летища
-ogTitle: MikroTik мрежи за летища | DefComs
-ogDescription: Устойчива мрежова инфраструктура за летища с MikroTik RouterOS, сегментация, резервираност и NOC/SOC мониторинг.
-twitterDescription: Сегментирани и резервирани MikroTik мрежи за летищни оператори, терминали, партньори и публичен достъп.
+title: "MikroTik Airport Networks "
+description: Design of MikroTik airport networks with reserved connectivity,
+  VLAN segmenting, protected Wi-Fi, monitoring and separate areas for operators,
+  passengers and critical systems.
+imageAlt: Secure network infrastructure for airports
+ogTitle: MikroTik Airport Networks
+ogDescription: Sustainable network infrastructure for airports with MikroTik
+  RouterOS, segmenting, reservation and NOC/SOC monitoring.
+twitterDescription: Selected and reserved MikroTik networks for airport
+  operators, terminals, partners and public access.
 meta:
   theme-color: "#050811"
 schema:
   - "@context": https://schema.org
     "@graph":
       - "@type": Service
-        name: MikroTik мрежи за летища
+        name: MikroTik Airport Networks
         provider:
           "@id": https://defcoms.eu/#organization
           "@type": Organization
           name: DefComs
           url: https://defcoms.eu/
         serviceType: Airport corporate network design
-        description: Проектиране и изграждане на сегментирани и резервирани MikroTik мрежи за летища.
+        description: Design and construction of segmented and reserved MikroTik networks
+          for airports.
         areaServed:
           "@type": Country
           name: Bulgaria
       - "@type": WebPage
-        name: MikroTik мрежи за летища
+        name: MikroTik Airport Networks
         url: https://defcoms.eu/mikrotik-airports
-        inLanguage: bg
+        inLanguage: en
         isPartOf:
           "@type": WebSite
           url: https://defcoms.eu/
@@ -36,39 +41,44 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: MikroTik мрежи за летища
+            name: MikroTik Airport Networks
             item: https://defcoms.eu/mikrotik-airports
       - "@type": FAQPage
         mainEntity:
           - "@type": Question
-            name: Как се разделят публичните и критичните летищни мрежи?
+            name: How are public and critical airport networks divided?
             acceptedAnswer:
               "@type": Answer
-              text: Чрез VLAN сегментация, защитни политики и отделни зони за пътници, оператори, партньори, видеонаблюдение и критични системи.
+              text: Through VLAN segmenting, protective policies and separate areas for
+                passengers, operators, partners, video surveillance and critical
+                systems.
           - "@type": Question
-            name: Как се осигурява непрекъсваемост на връзката?
+            name: How to ensure continuity of the connection?
             acceptedAnswer:
               "@type": Answer
-              text: Използваме резервирани WAN връзки, автоматично превключване и мониторинг на ключовите мрежови устройства.
+              text: We use reserved WAN connections, automatic switching and monitoring of key
+                network devices.
           - "@type": Question
-            name: Може ли решението да се внедрява поетапно?
+            name: Can the decision be implemented gradually?
             acceptedAnswer:
               "@type": Answer
-              text: Да. Изготвяме приоритетен план, който позволява внедряване по терминали, зони или сгради без ненужно прекъсване на дейността.
-headExtra: |-
+              text: Yeah. We are preparing a priority plan that allows deployment by
+                terminals, zones or buildings without unnecessary disruption of
+                activity.
+headExtra: >-
   <style>
           .landing-page { background: var(--background-primary); } .landing-hero { padding: 150px 0 90px; background: radial-gradient(circle at 78% 28%, rgba(0,240,255,.12), transparent 38%), var(--background-primary); } .landing-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:var(--space-2xl); align-items:center; } .landing-kicker { color:var(--secondary-cyan); text-transform:uppercase; letter-spacing:.14em; font-size:var(--font-size-xs); font-weight:800; margin-bottom:var(--space-md); } .landing-hero h1 { font-size:clamp(2.5rem,5vw,4.5rem); line-height:1.05; margin-bottom:var(--space-lg); } .landing-lead { color:var(--text-secondary); font-size:var(--font-size-lg); margin-bottom:var(--space-xl); } .landing-actions { display:flex; flex-wrap:wrap; gap:var(--space-sm); } .landing-visual { min-height:360px; border:1px solid var(--border-hover); background:linear-gradient(145deg,rgba(0,240,255,.1),rgba(255,56,56,.08)),var(--background-card); padding:var(--space-xl); border-radius:var(--radius-xl); box-shadow:var(--shadow-glow); } .landing-visual img { width:180px; margin-bottom:var(--space-xl); } .nodes { display:grid; grid-template-columns:repeat(2,1fr); gap:var(--space-sm); } .node { border:1px solid var(--border-color); padding:var(--space-sm); color:var(--text-secondary); background:rgba(5,8,17,.65); border-radius:var(--radius-md); } .node strong { display:block; color:white; margin-bottom:4px; } .landing-section { padding:90px 0; } .landing-section.alt { background:var(--background-secondary); border-block:1px solid var(--border-color); } .landing-section h2 { font-size:var(--font-size-3xl); margin-bottom:var(--space-md); } .landing-section p { color:var(--text-secondary); } .landing-list { display:grid; grid-template-columns:repeat(2,1fr); gap:var(--space-md); margin-top:var(--space-xl); } .landing-list li { border-left:3px solid var(--primary-red); background:var(--background-card); padding:var(--space-md); color:var(--text-secondary); } .landing-list strong { display:block; color:white; margin-bottom:4px; } .faq { max-width:900px; margin:auto; } .faq details { border-bottom:1px solid var(--border-color); padding:var(--space-md) 0; } .faq summary { cursor:pointer; font-weight:700; color:white; } .faq p { margin-top:var(--space-sm); } @media (max-width:800px) { .landing-grid { grid-template-columns:1fr; } .landing-list { grid-template-columns:1fr; } }
       </style>
 bodyClass: landing-page
 ---
 <main>
-        <section class="landing-hero"><div class="container landing-grid"><div><p class="landing-kicker">Критична инфраструктура с MikroTik</p><h1>Мрежова устойчивост за летища</h1><p class="landing-lead">Проектираме високонадеждни корпоративни мрежи за терминали, оператори, партньори и публични зони с ясни граници на достъп и резервирана свързаност.</p><div class="landing-actions"><a href="/en/#contact" class="btn btn-primary">Заяви мрежов анализ</a><a href="/en/#services" class="btn btn-secondary">Всички услуги</a></div></div><div class="landing-visual"><img src="/images/Logos/mikrotik.svg" alt="MikroTik RouterOS за летищни мрежи"><div class="nodes"><div class="node"><strong>Терминали</strong>Пътнически и оперативни зони</div><div class="node"><strong>Оператори</strong>Контролиран служебен достъп</div><div class="node"><strong>Партньори</strong>Изолирани външни връзки</div><div class="node"><strong>Критични системи</strong>Мониторинг и резервираност</div></div></div></div></section>
-        <section class="landing-section"><div class="container"><p class="landing-kicker">Контрол върху всяка зона</p><h2>Сигурност и наличност за натоварена среда</h2><p>Летищната инфраструктура съчетава публичен достъп, множество оператори и системи, които не могат да спират. Архитектурата се изгражда с минимално доверие между зоните и ясни правила за трафика.</p><ul class="landing-list"><li><strong>Сегментация по роли</strong>Отделни VLAN и firewall политики за терминали, оператори, партньори и администрация.</li><li><strong>Резервирана свързаност</strong>Dual-WAN, failover и наблюдение на връзките за ограничаване на прекъсванията.</li><li><strong>Контролиран публичен Wi-Fi</strong>Безопасен достъп за пътници, отделен от вътрешните системи.</li><li><strong>NOC/SOC интеграция</strong>Ескалация при мрежови аномалии, откази и събития по сигурността.</li></ul></div></section>
-        <section class="landing-section alt"><div class="container landing-grid"><div><p class="landing-kicker">Проектиране и експлоатация</p><h2>Мрежата е готова за растеж</h2></div><div><p>Започваме с обследване на обекта, карта на зависимостите и план за поетапно внедряване. Документираме конфигурациите и оставяме ясна основа за бъдещи терминали, сгради и услуги.</p><div class="landing-actions landing-actions--spaced"><a href="/en/#contact" class="btn btn-primary">Свържи се с експерт</a><a href="/en/wizard" class="btn btn-secondary">Направи оценка</a></div></div></div></section>
-        <section class="landing-section"><div class="container faq"><p class="landing-kicker">Често задавани въпроси</p><h2>Летищни MikroTik мрежи</h2><details open=""><summary><h3 class="landing-faq-question">Как се разделят публичните и критичните летищни мрежи?</h3></summary><p>Чрез VLAN сегментация, защитни политики и отделни зони за пътници, оператори, партньори, видеонаблюдение и критични системи.</p></details><details><summary><h3 class="landing-faq-question">Как се осигурява непрекъсваемост на връзката?</h3></summary><p>Използваме резервирани WAN връзки, автоматично превключване и мониторинг на ключовите мрежови устройства.</p></details><details><summary><h3 class="landing-faq-question">Може ли решението да се внедрява поетапно?</h3></summary><p>Да. Изготвяме приоритетен план, който позволява внедряване по терминали, зони или сгради без ненужно прекъсване на дейността.</p></details></div></section>
-        <section class="landing-section alt"><div class="container"><p class="landing-kicker">Свързани страници</p><h2>Мрежа, решения и управление</h2><div class="landing-actions"><a href="/en/technology/mikrotik" class="btn btn-secondary">MikroTik киберсигурност — общ преглед</a><a href="/en/solutions/airports" class="btn btn-secondary">Решения за летища</a><a href="/en/services/soc-monitoring" class="btn btn-secondary">SOC мониторинг на мрежата</a></div></div></section>
+        <section class="landing-hero"><div class="container landing-grid"><div><p class="landing-kicker">Critical infrastructure with MikroTik</p><h1>Network sustainability for airports</h1><p class="landing-lead">We design highly reliable corporate networks for terminals, operators, partners and public areas with clear access limits and reserved connectivity.</p><div class="landing-actions"><a href="/en/#contact" class="btn btn-primary">Request network analysis</a><a href="/en/#services" class="btn btn-secondary">All services</a></div></div><div class="landing-visual"><img src="/images/Logos/mikrotik.svg" alt="MikroTik RouterOS for airport networks"><div class="nodes"><div class="node"><strong>Terminals</strong>Passenger and operational areas</div><div class="node"><strong>Operator</strong>Controlled office access</div><div class="node"><strong>Partners</strong>Insulated external connections</div><div class="node"><strong>Critical systems</strong>Monitoring and reservation</div></div></div></div></section>
+        <section class="landing-section"><div class="container"><p class="landing-kicker">Control of each area</p><h2>Security and availability for a busy environment</h2><p>Airport infrastructure combines public access, multiple operators and systems that cannot stop. Architecture is built with minimal trust between zones and clear traffic rules.</p><ul class="landing-list"><li><strong>Role Segmentation</strong>Separate VLAN and firewall policies for terminals, operators, partners and administration.</li><li><strong>Reserved connectivity</strong>Dual-WAN, failover and monitoring the interruptions.</li><li><strong>Controlled public Wi-Fi</strong>Safe access for passengers separated from internal systems.</li><li><strong>NOC/SOC integration</strong>Escalation of network anomalies, failures and security events.</li></ul></div></section>
+        <section class="landing-section alt"><div class="container landing-grid"><div><p class="landing-kicker">Design and operation</p><h2>Network ready for growth</h2></div><div><p>We start with an investigation of the object, a map of addictions and a phased deployment plan. We document configurations and leave a clear basis for future terminals, buildings and services.</p><div class="landing-actions landing-actions--spaced"><a href="/en/#contact" class="btn btn-primary">Contact an expert.</a><a href="/en/wizard" class="btn btn-secondary">Make an assessment</a></div></div></div></section>
+        <section class="landing-section"><div class="container faq"><p class="landing-kicker">Frequently Asked Questions</p><h2>Airport MikroTik Networks</h2><details open=""><summary><h3 class="landing-faq-question">How are public and critical airport networks divided?</h3></summary><p>Through VLAN segmenting, protective policies and separate areas for passengers, operators, partners, video surveillance and critical systems.</p></details><details><summary><h3 class="landing-faq-question">How to ensure continuity of the connection?</h3></summary><p>We use reserved WAN connections, automatic switching and monitoring of key network devices.</p></details><details><summary><h3 class="landing-faq-question">Can the decision be implemented gradually?</h3></summary><p>Yeah. We are preparing a priority plan that allows deployment by terminals, zones or buildings without unnecessary disruption of activity.</p></details></div></section>
+        <section class="landing-section alt"><div class="container"><p class="landing-kicker">Linked Pages</p><h2>Network, solutions and management</h2><div class="landing-actions"><a href="/en/technology/mikrotik" class="btn btn-secondary">MikroTik cybersecurity </a><a href="/en/solutions/airports" class="btn btn-secondary">Airport decisions</a><a href="/en/services/soc-monitoring" class="btn btn-secondary">SOC Network Monitoring</a></div></div></section>
     </main>

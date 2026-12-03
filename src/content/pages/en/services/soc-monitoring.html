@@ -2,13 +2,17 @@
 lastmod: 2026-10-10
 changefreq: monthly
 priority: 0.9
-title: SOC мониторинг 24/7/365 в България | DefComs
-description: "SOC мониторинг 24/7/365 от DefComs за българския бизнес: непрекъснато наблюдение, анализ на сигнали и координирана реакция при киберинциденти."
+title: "SOC monitoring 24/7/365 in Bulgaria "
+description: "SOC monitoring 24/7/365 by DefComs for the Bulgarian business:
+  continuous monitoring, analysis of signals and coordinated response to cyber
+  incidents."
 image: https://defcoms.eu/images/Webp/Команден_център_за_киберсигурност.webp
-imageAlt: SOC мониторинг и реакция при киберинциденти
-ogDescription: Постоянно наблюдение, анализ и координирана реакция при киберзаплахи със SIEM, EDR и NDR.
-twitterTitle: SOC мониторинг 24/7/365 | DefComs
-twitterDescription: "Управляван SOC: наблюдение, детекция и реакция при киберинциденти за бизнеса."
+imageAlt: SOC monitoring and response to cyber-incidents
+ogDescription: Permanent monitoring, analysis and coordinated response to cyber
+  threats with SIEM, EDR and NDR.
+twitterTitle: "SOC monitoring 24/7/365 "
+twitterDescription: "Managed SOC: monitoring, detection and response to cyber
+  incidents for business."
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -20,7 +24,7 @@ schema:
         "@id": https://defcoms.eu/services/soc-monitoring#webpage
         url: https://defcoms.eu/services/soc-monitoring
         name: SOC Monitoring 24/7/365
-        inLanguage: bg
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -29,7 +33,7 @@ schema:
           "@id": https://defcoms.eu/#organization
       - "@type": Service
         "@id": https://defcoms.eu/services/soc-monitoring#service
-        name: SOC мониторинг 24/7/365
+        name: SOC monitoring 24/7/365
         serviceType: Managed Security Operations Center
         url: https://defcoms.eu/services/soc-monitoring
         provider:
@@ -37,23 +41,24 @@ schema:
         areaServed:
           "@type": Country
           name: Bulgaria
-        description: Денонощен мониторинг, детекция и реакция при киберзаплахи със SIEM, EDR и NDR.
+        description: 24/7 monitoring, detection and response to cyber threats with SIEM,
+          EDR and NDR.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/services/soc-monitoring#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Услуги
+            name: Services
             item: https://defcoms.eu/#services
           - "@type": ListItem
             position: 3
-            name: SOC мониторинг
+            name: SOC monitoring
             item: https://defcoms.eu/services/soc-monitoring
-headExtra: |-
+headExtra: >-
   <style>
           .soc-page { max-width: 1120px; margin: 0 auto; padding: 145px 24px 80px; }
           .soc-breadcrumbs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; color:var(--text-secondary); }
@@ -79,64 +84,83 @@ card:
   list: services
   group: core
   order: 0
-  title: SOC мониторинг 24/7/365
-  text: Денонощен мониторинг, детекция и реакция при киберзаплахи със SIEM, EDR и NDR.
-  cta: Виж подробности
+  title: SOC monitoring 24/7/365
+  text: 24/7 monitoring, detection and response to cyber threats with SIEM, EDR
+    and NDR.
+  cta: See details
 service:
   layout: soc
-  name: SOC мониторинг 24/7/365
-  breadcrumbName: SOC мониторинг
+  name: SOC monitoring 24/7/365
+  breadcrumbName: SOC monitoring
   breadcrumbServicesHref: /#services
   category: Managed Security Operations Center
-  lead: Вашият външен security operations екип за постоянно наблюдение, детекция и координирана реакция при киберзаплахи — без изграждане на собствен денонощен SOC.
+  lead: "Your external security operations team for constant surveillance,
+    detection and coordinated response to cyber threats "
   actions:
-    - text: Заяви SOC консултация
+    - text: Request SOC consultation
       href: /#contact
-    - text: Предварителна оценка
+    - text: Preliminary assessment
       href: /wizard
-  note: <strong>Важно:</strong> обхватът, интеграциите, правата за реакция, SLA и отчетите се определят според активите, риска и нуждите на организацията. SOC не е автоматична гаранция за предотвратяване на всеки инцидент.
+  note: <strong>Important:</strong> the scope, integrations, reaction rights, SLAs
+    and reports shall be determined according to the assets, risk and needs of
+    the organisation. SOC is not an automatic guarantee to prevent any incident.
   sections:
     - type: cards
-      kicker: Как работи
-      title: От сигнал към решение с контекст
-      intro: SOC комбинира telemetry, правила, threat intelligence и човешки анализ, за да отдели реалните рискове от шума. Процесът трябва да има ясни отговорности между SOC доставчика, клиента и евентуалния incident lead.
+      kicker: How does it work?
+      title: From signal to decision with context
+      intro: SOC combines telemetry, rules, death intelligence and human analysis to
+        separate real risks from noise. The process must have clear
+        responsibilities between the SOC supplier, the customer and the possible
+        incident lead.
       cards:
         - title: Detect
-          text: Събиране и корелация на сигнали от endpoints, identity, мрежи, облак и логове.
+          text: Collect and correlation signals from endpoints, identity, networks, cloud
+            and logs.
         - title: Analyze
-          text: Триаж, обогатяване, проверка на контекста и приоритизиране според въздействието.
+          text: Triage, enrichment, background check and impact prioritization.
         - title: Respond
-          text: Ескалация и договорени действия за ограничаване, възстановяване и следващи стъпки.
+          text: Escalation and agreed actions to limit, restore and further steps.
         - title: Report
-          text: Ясни оперативни и управленски отчети, тенденции, препоръки и lessons learned.
+          text: Clear operational and management reports, trends, recommendations and
+            lessons learned.
     - type: cards
-      kicker: Технологии и обхват
-      title: Покритието започва с правилно определени източници
+      kicker: Technology and scope
+      title: The coating starts with correctly defined sources
       cards:
         - title: SIEM
-          text: Централизиране и корелация на релевантни събития с внимание към coverage, качество, retention и разходи.
+          text: Centralization and correlation of relevant events with attention to
+            coverage, quality, retention and costs.
         - title: EDR / XDR
-          text: Endpoint telemetry, investigation и контролирана реакция според правата и процесите на клиента.
-        - title: NDR и мрежови сигнали
-          text: Наблюдение на комуникации, аномалии и сегментация, когато източниците и архитектурата го позволяват.
-        - title: Cloud и identity
-          text: Сигнали от облачни control/data planes, акаунти, роли и authentication потоци според нужния обхват.
+          text: Endpoint telemetry, investment and controlled response according to the
+            client's rights and processes.
+        - title: NDR and network signals
+          text: Monitoring communications, anomalies and segmenting when sources and
+            architecture allow it.
+        - title: Cloud and identity
+          text: Signals from cloud control/data plans, accounts, roles and automatic flows
+            according to the required range.
     - type: steps
-      kicker: Внедряване
-      title: Практична последователност за onboarding
+      kicker: Introduction
+      title: Practical sequence for onboarding
       items:
-        - <strong>Определяне на обхвата.</strong> Критични активи, бизнес услуги, users, cloud accounts, логове, endpoints и комуникационни канали.
-        - <strong>Интеграция и baseline.</strong> Свързване на източниците, проверка на coverage, нормализиране и настройка на приоритети.
-        - <strong>Use cases и триаж.</strong> Сценарии за identity abuse, ransomware, malware, suspicious network activity и други реални рискове.
-        - <strong>Ескалация и response.</strong> Кой се уведомява, кой одобрява containment и как се пазят доказателства и контекст.
-        - <strong>Метрики и подобрение.</strong> Signal quality, MTTD/MTTR, coverage, response ownership и периодичен преглед на процеса.
+        - <strong>Determination of range.</strong> Critical assets, business
+          services, users, cloud accounts, logs, endpoints and communication
+          channels.
+        - <strong>Integration and baseline.</strong> Connecting sources,
+          checking coverage, normalizing and setting priorities.
+        - <strong>Use cases and triage.</strong> Scenarios for identity abuse,
+          ransomware, malware, suspicious network activity and other real risks.
+        - <strong>Escalation and response.</strong> Who is notified who approves
+          the content and how evidence and context are kept.
+        - <strong>Metrics and improvement.</strong> Signal quality, MTTD/MTTR,
+          coverage, response ownership and periodic process review.
     - type: links
-      kicker: Практически материали
-      title: Ръководства за SOC и мониторинг
+      kicker: Practical materials
+      title: SOC Guides and Monitoring
       items:
-        - text: Какво е SOC?
+        - text: What's SOC?
           href: /blog/what-is-soc
-        - text: Как работи SOC мониторингът?
+        - text: How does SOC monitor work?
           href: /blog/how-soc-monitoring-works
         - text: SOC vs SIEM
           href: /blog/soc-vs-siem
@@ -144,47 +168,56 @@ service:
           href: /blog/soc-vs-mssp
         - text: SOC as a Service
           href: /blog/soc-as-a-service
-        - text: Има ли нужда малкият бизнес от SOC?
+        - text: Does the little business need SOC?
           href: /blog/does-smb-need-soc
-        - text: Колко струва SOC?
+        - text: How much is SOC?
           href: /blog/how-much-does-soc-cost
-        - text: Какво наблюдава SOC?
+        - text: What's SOC watching?
           href: /blog/what-does-soc-monitor
-        - text: Как SOC открива ransomware?
+        - text: How does SOC detect ransomware?
           href: /blog/how-soc-detects-ransomware
-        - text: SOC и NIS2
+        - text: SOC and NIS2
           href: /blog/soc-and-nis2
     - type: links
-      kicker: Свързани topic clusters
-      title: Допълнителни ресурси
+      kicker: Connected topic clusters
+      title: Additional resources
       items:
-        - text: NIS2 съответствие
+        - text: NIS2 compliance
           href: /compliance/nis2
-        - text: Защита от ransomware
+        - text: Protection from ransomware
           href: /services/ransomware-protection
         - text: Penetration testing
           href: /services/penetration-testing
     - type: faq
-      kicker: Често задавани въпроси
-      title: SOC мониторинг
+      kicker: Frequently Asked Questions
+      title: SOC monitoring
       items:
-        - q: Нужно ли е SOC на малък бизнес?
-          a: Зависи от риска, критичността на услугите, регулаторния контекст и наличния вътрешен екип. Външен SOC може да добави постоянен monitoring капацитет, но обхватът трябва да бъде пропорционален.
-        - q: Нужно ли е да имаме SIEM, за да използваме SOC?
-          a: Не приемайте една технология като универсално условие. Решението зависи от източниците, интеграциите, качеството на telemetry, нужния retention и модела на работа.
-        - q: Как SOC помага при ransomware?
-          a: SOC може да корелира сигнали от endpoint, identity, network, backup и cloud източници, да подпомогне triage и да ескалира действията според договорения response процес.
-        - q: Как се измерва SOC услугата?
-          a: Използват се показатели като coverage, качество на сигналите, MTTD, MTTR, време за ескалация, потвърдени инциденти и изпълнение на договорените процеси.
+        - q: Is SOC necessary for small businesses?
+          a: Depends on the risk, criticality of services, regulatory context and the
+            available internal team. External SOC may add constant monitoring
+            capacity, but the scope must be proportionate.
+        - q: Do we have to have SIEM to use SOC?
+          a: Don't take technology as a universal condition. The solution depends on the
+            sources, integrations, the quality of telemetry, the necessary
+            retention and the model of work.
+        - q: How does SOC help with ransomware?
+          a: SOC can replicate signals from endpoint, identity, network, backup and cloud
+            sources, help triage and escalate actions according to the agreed
+            response process.
+        - q: How is the SOC service measured?
+          a: Indicators such as coverage, signal quality, MTTD, MTTR, escalation time,
+            confirmed incidents and implementation of agreed processes shall be
+            used.
     - type: cta
-      kicker: Следваща стъпка
-      title: Проверете дали managed SOC е подходящ за вашата организация
-      text: Започнете с разговор за критичните активи, наличните telemetry източници, нужния response модел и регулаторния контекст.
+      kicker: Next step
+      title: Check if managed SOC is suitable for your organization
+      text: Start by talking about critical assets, available telemetry sources, the
+        necessary response model and regulatory context.
       actions:
-        - text: Заяви SOC консултация
+        - text: Request SOC consultation
           href: /#contact
-        - text: NIS2 подготовка
+        - text: NIS2 preparation
           href: /compliance/nis2
-        - text: DORA подготовка
+        - text: DORA Preparation
           href: /compliance/dora
 ---

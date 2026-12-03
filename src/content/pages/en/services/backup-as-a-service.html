@@ -2,12 +2,12 @@
 lastmod: 2026-10-23
 changefreq: monthly
 priority: 0.9
-title: Backup като услуга с Proxmox Backup Server | DefComs
-description: "Резервни копия като услуга: изпращане на копия към нашия Proxmox Backup Server — шифровани, версийни копия и проверено възстановяване."
+title: Backup as a service with Proxmox Backup Server
+description: "Spare copies as a service: sending copies to our Proxmox Backup Server "
 image: https://defcoms.eu/images/Webp/Екосистема_за_киберсигурност_на_бизнеса.webp
-imageAlt: Backup като услуга
-ogDescription: Клиентите изпращат резервни копия към нашия PBS сървър — шифроване, версии и възстановяване.
-twitterTitle: Backup като услуга | DefComs
+imageAlt: Backup as a service
+ogDescription: "Customers send backups to our PBS server "
+twitterTitle: "Backup as a service "
 meta:
   theme-color: "#050811"
 bodyClass: service-landing
@@ -15,51 +15,71 @@ card:
   list: services
   group: business
   order: 27
-  title: Backup като услуга
-  text: Клиентите изпращат резервни копия към нашия Proxmox Backup Server (PBS) за сигурно съхранение и възстановяване.
-  cta: Виж подробности
+  title: Backup as a service
+  text: Customers send backups to our Proxmox Backup Server (PBS) for safe storage
+    and recovery.
+  cta: See details
 service:
-  name: Backup като услуга (Proxmox Backup Server)
-  short: Backup като услуга
+  name: Backup as a service (Proxmox Backup Server)
+  short: Backup as a service
   category: Business Services
-  lead: "Резервните копия на вашите системи идват при нас: изпращат се към нашия Proxmox Backup Server, съхраняват се шифровани и с версии, а възстановяването се тества, когато е нужно."
+  lead: "The backups of your systems come to us: they are sent to our Proxmox
+    Backup Server, stored encrypted with versions, and recovery is tested when
+    necessary."
   actions:
-    - text: Заяви backup услуга
+    - text: Request backup service
       href: /contact
-    - text: Всички услуги
+    - text: All services
       href: /services
   image:
     src: /images/Webp/%D0%95%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%B7%D0%B0_%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.webp
-    alt: Backup като услуга
+    alt: Backup as a service
     width: 2739
     height: 1496
   nodes:
     - title: PBS
       text: Proxmox Backup
     - title: Encrypt
-      text: Шифроване
+      text: Encrypt
     - title: Versions
-      text: Версии на копията
+      text: Versions of copies
     - title: Restore
-      text: Възстановяване
+      text: Recovery
   serviceType: Backup as a Service
-  summary: Приемане и съхранение на резервни копия на клиенти в Proxmox Backup Server (PBS).
+  summary: Accept and store backups of clients in Proxmox Backup Server (PBS).
   sections:
     - type: content
-      kicker: Копия, които могат да се върнат
-      title: Второто място за вашите данни
-      body: <p>Използвате собствения си backup софтуер или вградените инструменти; ние осигуряваме приемащия PBS сървър, капацитет, контрол на целостта и достъп за възстановяване. Стратегията 3-2-1 и плана за възстановяване описваме в <a href="/en/services/backup-disaster-recovery">Backup и Disaster Recovery</a> и в статията <a href="/en/blog/3-2-1-backup">3-2-1 backup правило</a>.</p><ul class="service-landing-list"><li><strong>Приемане от вашите системи</strong>Linux и Windows сървъри, виртуални машини и бази данни.</li><li><strong>Шифровани версийни копия</strong>Инкрементални, дедупликирани копия с възможност за бързо връщане.</li><li><strong>Тествано възстановяване</strong>Проверяваме копията с реален restore при договорен график.</li><li><strong>Отчети</strong>История на изпълнените копия и статус на защита.</li></ul>
+      kicker: Copies That Can Return
+      title: The second place for your data
+      body: <p>Use your own backup software or built-in tools; we provide the
+        receiving PBS server, capacity, integrity control and access for
+        recovery. Strategy 3-2-1 and recovery plan describe in <a
+        href="/en/services/backup-disaster-recovery">Backup and Disaster
+        Recovery</a> and in the article <a href="/en/blog/3-2-1-backup">3-2-1
+        backup rule</a>.</p><ul
+        class="service-landing-list"><li><strong>Accepting from your
+        systems</strong>Linux and Windows servers, virtual machines and
+        databases.</li><li><strong>Encrypted versified
+        copies</strong>Incremented, deducted copies with the possibility of a
+        quick return.</li><li><strong>Tested Recovery</strong>We check copies
+        with real restore on an agreed
+        schedule.</li><li><strong>Reporting</strong>History of completed copies
+        and status of protection.</li></ul>
     - type: faq
-      kicker: Често задавани въпроси
-      title: Backup като услуга
+      kicker: Frequently Asked Questions
+      title: Backup as a service
       items:
-        - q: Какви системи могат да се бекъпват?
-          a: Linux и Windows сървъри, виртуални машини, бази данни и потребителски файлове — чрез PBS клиента или вградените инструменти за архивиране на системата.
+        - q: What kind of systems can be backed up?
+          a: "Linux and Windows servers, virtual machines, databases and user files "
           open: true
-        - q: Колко дълго се съхраняват копията?
-          a: Задържането на версиите се договаря изрично спрямо вашите изисквания за RPO и RTO.
+        - q: How long are the copies stored?
+          a: The retention of the versions shall be expressly agreed against your RPO and
+            RTO requirements.
     - type: content
-      kicker: Обхват и оферта
-      title: Как се формира офертата за backup като услуга
-      body: <p>Офертата се договаря писмено според обема на данните, честотата на копията, срока на задържане и изискванията за възстановяване (RPO/RTO).</p><p>За индивидуална оценка — <a href="/en/contact">заявете консултация</a>.</p>
+      kicker: Scope and tender
+      title: How to form the offer for backup as a service
+      body: <p>The offer shall be negotiated in writing according to the data volume,
+        frequency of copies, retention period and recovery requirements
+        (RPO/RTO).</p><p>For individual assessment  <a
+        href="/en/contact">Request consultation</a>.</p>
 ---

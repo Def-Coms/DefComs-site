@@ -2,38 +2,51 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: IOC — определение | Речник по киберсигурност | DefComs
-description: IOC е артефакт от телеметрия (адрес, хеш, домейн, подпис), който сочи към вероятен компромис на системата.
+title: "IOC "
+description: IOC is an artifact of telemetry (address, hash, domain, signature)
+  that points to a possible compromise of the system.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: IOC — Речник по киберсигурност | DefComs
+ogTitle: "IOC "
 card:
   list: glossary
   order: 17
   title: IOC (Indicator of Compromise)
-  text: <strong>Дефиниция:</strong> Артефакт от телеметрия (адрес, хеш, домейн, подпис), който сочи към вероятен компромис на системата.
-  cta: Пълна дефиниция за IOC →
+  text: <strong>Definition:</strong> An artifact of telemetry (address, hash,
+    domain, signature) that points to a possible compromise of the system.
+  cta: Full definition of IOC →
 term:
   name: IOC (Indicator of Compromise)
   short: IOC
-  badge: Данни
-  subtitle: "Индикатор за компромис: цифрова следа, която казва „тук е бил нападател“."
-  definition: IOC (Indicator of Compromise) е измерим артефакт от мрежовата или системната телеметрия — например зловреден IP адрес, хеш на файл, зловреден домейн или подпис — чиято наличност показва вероятен или потенциален компромис на системата.
-  importance: "IOC позволяват бързо откриване и съвместно предупреждение: след като един индикатор е потвърден, други организации могат да го потърсят в средата си. Те са конкретни и лесни за споделяне и автоматизиране."
-  how: IOC се съпоставят с логове, EDR и firewall данни за минали и настоящи съвпадения; открита връзка се изследва, за да се разбере дали е истинска заплаха или фалшива тревога.
-  example: Хеш на файл, свързан с известна ransomware фамилия, се появява в скан на средата — екипът проверява дали файлът реално е изпълнен, или е само остатък.
+  badge: Data
+  subtitle: "Compromise indicator: a digital clue that says here was an attacker."
+  definition: The IOC (Indicator of Compromise) is a measurable artifact from
+    network or system telemetry, e.g. malware IP address, file hash, malicious
+    domain or signature, whose availability shows a possible or potential
+    compromise of the system.
+  importance: "IOC allows rapid detection and joint warning: once one indicator
+    has been confirmed, other organisations can look for it in their
+    environment. They are specific and easy to share and automate."
+  how: IOC shall be compared with logs, EDR and firewall data for past and present
+    coincidences; open link shall be examined to determine whether it is a real
+    threat or false alarm.
+  example: Hesh's file related to a known ransomware family appears in a middle
+    scandal . The team checks whether the file is actually executed or is only a
+    remainder.
   risks:
-    - IOC се сменят бързо от нападателите, затова са недостатъчни поотделно.
-    - Фалшивите съвпадения (споделена инфраструктура) могат да доведат до невярна тревога.
+    - IOC is quickly changed by attackers, therefore they are insufficient
+      separately.
+    - False coincidences (shared infrastructure) can lead to false alarm.
   practices:
-    - Комбинирайте IOC с IOA и поведенчески анализи, не разчитайте само на тях.
-    - Използвайте потвърдени, пресни източници и проследявайте произхода на индикаторите.
-    - Автоматизирайте търсенето на IOC в телеметрията, но запазете човешка преценка при реакцията.
+    - Combine IOC with IOA and behavioral analyses, do not rely only on them.
+    - Use confirmed, fresh sources and trace the origin of the indicators.
+    - Automate the search for IOC in telemetry, but keep human judgment in
+      response.
   related:
     - text: Threat hunting
       href: /blog/threat-hunting
-    - text: SOC мониторинг
+    - text: SOC monitoring
       href: /services/soc-monitoring
   sources:
     - text: MITRE ATT&amp;CK

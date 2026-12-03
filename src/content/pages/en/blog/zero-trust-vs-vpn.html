@@ -1,13 +1,17 @@
 ---
 lastmod: 2026-10-09
-title: "Zero Trust vs VPN: разлики, избор и съвместна употреба | DefComs"
-description: "Zero Trust vs VPN: сравнение между защитената мрежова връзка и ресурсно-базирания контрол на достъпа, кога VPN остава полезен и как да преминете постепенно."
+title: "Zero Trust vs VPN: Differences, Choice and Co-operation"
+description: "Zero Trust vs VPN: a comparison between secure network connection
+  and resource-based access control, when VPN remains useful and how to pass
+  gradually."
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
-imageAlt: Сигурен remote достъп до бизнес приложения и ресурси
-ogDescription: Сравнете VPN тунелите с Zero Trust контрола на достъпа до ресурси; вижте случаи за съвместно използване и плавна миграция.
-twitterTitle: "Zero Trust vs VPN: каква е разликата? | DefComs"
-twitterDescription: VPN и Zero Trust решават различни задачи и могат да работят заедно; сравнете обхвата, политиките и достъпа до ресурси.
+imageAlt: Secure remote access to business applications and resources
+ogDescription: Compare the VPN tunnels with Zero Trust control of access to
+  resources; see cases of joint use and smooth migration.
+twitterTitle: "Zero Trust vs VPN: what is the difference? DefComs"
+twitterDescription: VPN and Zero Trust solve different tasks and can work
+  together; compare the scope, policies and access to resources.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +25,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/zero-trust-vs-vpn#webpage
         url: https://defcoms.eu/blog/zero-trust-vs-vpn
-        name: "Zero Trust vs VPN: разлики, избор и съвместна употреба"
-        inLanguage: bg
+        name: "Zero Trust vs VPN: differences, choice and joint use"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +39,20 @@ schema:
           "@id": https://defcoms.eu/blog/zero-trust-vs-vpn#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/zero-trust-vs-vpn#article
-        headline: "Zero Trust vs VPN: разлики, избор и съвместна употреба"
-        description: Сравнява VPN като механизъм за защитена свързаност с Zero Trust като архитектурен подход за ресурсно-базиран достъп, включително възможностите за съвместна употреба.
+        headline: "Zero Trust vs VPN: differences, choice and joint use"
+        description: Compares VPN as a mechanism for secure connectivity with Zero Trust
+          as an architectural approach to resource-based access, including
+          opportunities for joint use.
         image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/zero-trust-vs-vpn#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -58,41 +64,48 @@ schema:
         "@id": https://defcoms.eu/blog/zero-trust-vs-vpn#faq
         mainEntity:
           - "@type": Question
-            name: Zero Trust заменя ли VPN?
+            name: Does Zero Trust replace VPN?
             acceptedAnswer:
               "@type": Answer
-              text: Не автоматично. VPN може да продължи да осигурява криптиран транспорт; Zero Trust определя ресурсно-базирани решения за достъп и може да работи заедно с VPN, според нуждите и архитектурата.
+              text: Not automatically. VPN can continue to provide encrypted transport; Zero
+                Trust defines resource-based access solutions and can work
+                together with VPN, according to needs and architecture.
           - "@type": Question
-            name: VPN винаги ли дава достъп до цялата мрежа?
+            name: Does VPN always give access to the entire network?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Обхватът зависи от конфигурацията; VPN може да ограничава маршрути и ресурси. Сравнете действителните правила, не само названието на технологията.
+              text: No. The range depends on the configuration; VPN may restrict routes and
+                resources. Compare the actual rules, not just the name of the
+                technology.
           - "@type": Question
-            name: "Кое е по-сигурно: VPN или Zero Trust?"
+            name: "Which is safer: VPN or Zero Trust?"
             acceptedAnswer:
               "@type": Answer
-              text: Няма универсален победител. Рискът зависи от реалните политики, идентичности, устройства, сегментация, конфигурация, покритие и наблюдение; неправилно внедряване може да отслаби и двата подхода.
+              text: There's no universal winner. The risk depends on real policies,
+                identities, devices, segmenting, configuration, coverage and
+                monitoring; incorrect implementation may weaken both approaches.
           - "@type": Question
-            name: Може ли VPN да бъде част от Zero Trust архитектура?
+            name: Can VPN be part of Zero Trust architecture?
             acceptedAnswer:
               "@type": Answer
-              text: Да. VPN може да осигурява защитен транспорт, докато други компоненти проверяват identity, device/context и разрешенията за конкретни ресурси.
+              text: Yeah. VPN may provide secure transport, while other components verify
+                identity, device/text and permissions for specific resources.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/zero-trust-vs-vpn#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Zero Trust vs VPN
             item: https://defcoms.eu/blog/zero-trust-vs-vpn
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -121,107 +134,108 @@ blog:
     - VPN
   date: 2026-10-09
   order: 15
-  title: "Zero Trust vs VPN: разлики, избор и съвместна употреба"
-  summary: Сравнение между защитената свързаност и ресурсно-базирания контрол на достъпа, с варианти за съвместна употреба.
+  title: "Zero Trust vs VPN: differences, choice and joint use"
+  summary: Comparison between secure connectivity and resource-based access
+    control, with options for joint use.
   image: /images/PR_image/Protecting_the_Connected_Factory.webp
-  imageAlt: Сигурен достъп до приложения и бизнес ресурси
+  imageAlt: Secure access to applications and business resources
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Zero Trust vs VPN"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Zero Trust vs VPN"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/zero-trust">Zero Trust</a> vs VPN</span>
         </nav>
         <article>
             <p class="blog-kicker">Zero Trust · VPN · Remote access</p>
-            <h1>Zero Trust vs VPN: каква е разликата и могат ли да работят заедно?</h1>
-            <p class="blog-deck">VPN и Zero Trust решават различни задачи. VPN обикновено осигурява защитен мрежов транспорт между устройство и gateway; Zero Trust е архитектурен подход, който взема решения за достъп до ресурси според идентичност, устройство, контекст и политика. Много организации могат да използват и двете, ако обхватът и правилата са ясни.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Сигурен достъп до приложения и бизнес ресурси" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>Zero Trust vs VPN: what is the difference and can they work together?</h1>
+            <p class="blog-deck">VPN and Zero Trust solve different problems. VPN usually provides secure network transport between device and gateway; Zero Trust is an architectural approach that takes decisions to access resources according to identity, device, context and policy. Many organisations can use both if the scope and rules are clear.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Secure access to applications and business resources" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Кратък отговор:</strong> Zero Trust не е име на един продукт, а VPN не е задължително широк мрежов достъп. Сравнявайте конкретно как се удостоверява субектът, до кои ресурси има маршрут и разрешение, кои device/context сигнали се оценяват и как достъпът се ограничава и наблюдава. NIST SP 800-207 разглежда Zero Trust Architecture като промяна от статичен мрежов периметър към защита на потребители, активи и ресурси.</p>
+            <p class="blog-callout"><strong>Short answer:</strong> Zero Trust is not a product name and VPN is not necessarily wide network access. Compare specifically how the entity is certified, which resources are routed and authorised, which devices/text signals are assessed and how access is restricted and monitored. NIST SP 800-207 views Zero Trust Architecture as a change from static network perimeter to consumer protection, assets and resources.</p>
 
-            <h2>Какво осигурява VPN?</h2>
-            <p>Remote-access VPN обикновено създава криптиран тунел между устройство и VPN gateway. След автентикация политиките могат да разрешат достъп до маршрути, мрежови зони или приложения. Реалният обхват зависи от продукта и конфигурацията: split/full tunnel, route filters, per-app rules, MFA, device checks и segmentation могат да променят поведението съществено.</p>
-            <p>VPN е полезен за защита на транспорта през недоверена мрежа, свързване към частни адреси или поддържане на legacy приложения, които очакват мрежова достижимост. Самото установяване на тунела обаче не отговаря автоматично на въпроса дали конкретният потребител и устройство трябва да имат достъп до всеки вътрешен ресурс.</p>
+            <h2>What does VPN provide?</h2>
+            <p>Remote-access VPN usually creates an encrypted tunnel between a device and a VPN gateway. After authentication policies may allow access to routes, network areas or applications. The real range depends on the product and configuration: split/full tunel, route filters, per-app rules, MFA, device checks and segmentation can change behavior materially.</p>
+            <p>VPN is useful for protecting transport through an untrustworthy network, connecting to private addresses or maintaining legacy applications that expect network accessibility. However, establishing the tunnel itself does not automatically answer the question of whether the specific user and device should have access to any internal resource.</p>
 
-            <h2>Какво добавя Zero Trust?</h2>
-            <p>Zero Trust е модел за проектиране на достъпа, а не тунелен протокол. Политиката се фокусира върху субекта и конкретния ресурс: кой заявява достъп, какъв ресурс и действие са поискани, какви данни за идентичност/устройство/контекст са налични и какво разрешение е подходящо. Enforcement point прилага решението; logging и наблюдение подпомагат прегледа и промяната на политиката.</p>
-            <p>Това може да се реализира чрез identity-aware gateway или proxy, cloud access controls, endpoint/network enforcement и други съчетани технологии. Няма единствена реализация, която автоматично да покрива всички users, applications, workloads и data paths.</p>
+            <h2>What does Zero Trust add?</h2>
+            <p>Zero Trust is a model for designing access, not tunnel protocol. The policy focuses on the entity and the specific resource: who declares access, what resource and action are requested, what identity/design/text data are available and what permission is appropriate. Enforcement point applies the decision; logging and monitoring support the review and policy change.</p>
+            <p>This can be realized through identity-aware gateway or proxy, cloud access controls, endpoint/network activation and other combined technologies. There is no single realization that automatically covers all users, applications, workloads and datapaths.</p>
 
-            <h2>Сравнение по функция</h2>
+            <h2>Comparison by function</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Въпрос</th><th>VPN</th><th>Zero Trust подход</th></tr></thead>
+                    <thead><tr><th>Question</th><th>VPN</th><th>Zero Trust approach</th></tr></thead>
                     <tbody>
-                        <tr><th>Основна задача</th><td>Осигурява криптиран транспорт и свързаност през gateway според configured routes/policies.</td><td>Определя ресурсно-базиран access policy според субект, ресурс и наличен контекст.</td></tr>
-                        <tr><th>Граница на достъпа</th><td>Може да е мрежа, subnet или приложение; зависи от конкретната конфигурация.</td><td>Цели достъп до конкретен ресурс и действие с минимални необходими права.</td></tr>
-                        <tr><th>Идентичност и устройство</th><td>Може да включва MFA, сертификати и posture проверки; възможностите зависят от продукта.</td><td>Identity/device сигнали са част от по-широко policy decision, когато архитектурата ги интегрира.</td></tr>
-                        <tr><th>Мрежов транспорт</th><td>Самият VPN tunnel е транспортен канал.</td><td>Zero Trust не предписва един транспорт; VPN, TLS, private connectivity и други механизми могат да се използват.</td></tr>
-                        <tr><th>Наблюдение</th><td>Може да предоставя gateway/session logs и събития за свързаност.</td><td>Архитектурата може да корелира сигнали от identity, device, application, resource и network enforcement points.</td></tr>
-                        <tr><th>Типична роля</th><td>Remote access, site-to-site свързаност или достъп до legacy/private network ресурси.</td><td>Последователна политика за достъп до ресурси в cloud, on-premises и хибридни среди.</td></tr>
+                        <tr><th>Main task</th><td>Provides encrypted transport and connectivity via gateway according to configured routes/policys.</td><td>Determine resource-based access policy according to subject, resource and available context.</td></tr>
+                        <tr><th>Access limit</th><td>Could be a network, subnet or application; depends on the specific configuration.</td><td>Targets access to a specific resource and action with minimally necessary rights.</td></tr>
+                        <tr><th>Identity and device</th><td>May include MFA, certificates and posture checks; possibilities depend on the product.</td><td>Identity/device signals are part of a wider policy decision when architecture integrates them.</td></tr>
+                        <tr><th>Network transport</th><td>The VPN tunnel itself is a transport channel.</td><td>Zero Trust does not prescribe one transport; VPN, TLS, private connectivity and other mechanisms may be used.</td></tr>
+                        <tr><th>Monitoring</th><td>It can provide gateway/session logics and connectivity events.</td><td>Architecture can replicate signals from identity, device, application, resource and network activation points.</td></tr>
+                        <tr><th>Typical role</th><td>Remote access, site-to-site connectivity or access to legacy/private network resources.</td><td>A consistent policy for access to resources in cloud, on-premises and hybrid environments.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Таблицата сравнява типични роли, не оценява конкретни продукти. Съвременен VPN може да има granular application policies и posture checks; Zero Trust внедряване също може да има пропуски, прекомерни права или недостатъчно logging.</p>
+            <p>The table compares typical roles, does not evaluate specific products. Contemporary VPN may have granular application policies and posture checks; Zero Trust deployment may also have gaps, excessive rights or insufficient logging.</p>
 
-            <h2>Могат ли да се използват заедно?</h2>
-            <p>Да. VPN може да запази ролята си за транспорт или за специфични legacy/site-to-site потоци, докато Zero Trust политики стесняват достъпа до чувствителни приложения и ресурси. Например gateway може да осигури тунела, а отделни identity/resource controls да решават кои приложения и действия са разрешени.</p>
-            <p>Съвместното използване изисква ясно определяне къде свършва VPN route policy и къде започва application/resource authorization. Проверете дали има алтернативни директни пътища, дали сегментацията се прилага еднакво за всички входове и какво се случва при недостъпна identity или policy услуга.</p>
+            <h2>Can they be used together?</h2>
+            <p>Yeah. VPN can retain its role for transport or for specific legacy/site-to-site flows, while Zero Trust policies narrow access to sensitive applications and resources. For example, Gateway can provide the tunnel and individual identity/source controls can decide which applications and actions are permitted.</p>
+            <p>Joint use requires a clear definition of where VPN route policy ends and where application/resource automation begins. Check if there are alternative direct routes, whether the segment applies equally to all inputs and what happens with an unavailable identity or policy service.</p>
 
-            <h2>Кога има смисъл да запазите VPN?</h2>
+            <h2>When does it make sense to keep a VPN?</h2>
             <ul>
-                <li>Има legacy приложения или административни потоци, които изискват частна мрежова достижимост.</li>
-                <li>Нужен е site-to-site тунел между среди или доставчици с ясно ограничени маршрути.</li>
-                <li>VPN вече осигурява подходящ MFA, route filtering, device posture, logging и има собственик за lifecycle management.</li>
-                <li>Премахването му би прекъснало бизнес процеси, преди да има валидирана алтернатива.</li>
+                <li>There are legacy applications or administrative flows that require private network accessibility.</li>
+                <li>A site-to-site tunnel is needed between environments or suppliers with clearly limited routes.</li>
+                <li>VPN already provides an appropriate MFA, route filtering, device posture, logging and has owner for lifecycle management.</li>
+                <li>Its removal would disrupt business processes before there was a validated alternative.</li>
             </ul>
-            <p>Запазването не означава „оставете както е“: проверявайте exposed gateways, accounts, patching, device posture, route scope, split-tunnel policy, администраторски достъп и логване според риска и средата.</p>
+            <p>Save doesn't mean </p>
 
-            <h2>Как да преминете към resource-based access?</h2>
+            <h2>How to move to resource-based access?</h2>
             <ol>
-                <li><strong>Инвентаризирайте зависимостите.</strong> Свържете VPN users/groups/routes с реалните приложения и собственици, включително machine-to-machine и emergency access.</li>
-                <li><strong>Приоритизирайте ресурси.</strong> Започнете с чувствителни приложения, административни конзоли и външни потребители, където по-тесният достъп носи ясен ефект.</li>
-                <li><strong>Определете условията.</strong> Съгласувайте identity, MFA, device posture, допустими actions, сесии, логове и exception owner.</li>
-                <li><strong>Пилотирайте паралелно.</strong> Проверете успешни и отказани сценарии, latency, support flows и fallback-а, преди да променяте общия VPN достъп.</li>
-                <li><strong>Стеснявайте по доказателства.</strong> Премахвайте излишни routes или групи след потвърждение от application/service owners; следете за bypass paths и неочаквани блокирания.</li>
-                <li><strong>Преглеждайте постоянно.</strong> Съпоставяйте access logs, device/identity changes, service incidents и неизползвани permissions, като актуализирате политиките и документацията.</li>
+                <li><strong>Invent addictions.</strong> Connect VPN users/groups/rootes with real applications and owners including machine-to-machine and emergency access.</li>
+                <li><strong>Prioritize resources.</strong> Start with sensitive applications, administrative consoles and external users where closer access has a clear effect.</li>
+                <li><strong>Set the terms.</strong> Agree identity, MFA, device posture, eligible actions, sessions, logs and exhibition owner.</li>
+                <li><strong>Pilot in parallel.</strong> Check successful and canceled scenarios, latency, support flows and fallback before changing total VPN access.</li>
+                <li><strong>Close the evidence.</strong> Remove unnecessary routes or groups after confirmation from application/service owners; watch for bypass paths and unexpected blockings.</li>
+                <li><strong>Keep looking.</strong> Compare access logs, device/idency changes, service agents and unused permissions by updating policies and documentation.</li>
             </ol>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Zero Trust заменя ли VPN?</h3>
-            <p>Не автоматично. VPN може да продължи да осигурява криптиран транспорт; Zero Trust определя ресурсно-базирани решения за достъп и може да работи съвместно с VPN според нуждите и архитектурата.</p>
-            <h3>VPN винаги ли дава достъп до цялата мрежа?</h3>
-            <p>Не. Обхватът зависи от конфигурацията; VPN може да ограничава маршрути и ресурси. Сравнете действителните правила, не само названието на технологията.</p>
-            <h3>Кое е по-сигурно: VPN или Zero Trust?</h3>
-            <p>Няма универсален победител. Рискът зависи от реалните политики, идентичности, устройства, сегментация, конфигурация, покритие и наблюдение; неправилно внедряване може да отслаби и двата подхода.</p>
-            <h3>Може ли VPN да бъде част от Zero Trust архитектура?</h3>
-            <p>Да. VPN може да осигурява защитен транспорт, докато други компоненти проверяват identity, device/context и разрешенията за конкретни ресурси.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does Zero Trust replace VPN?</h3>
+            <p>Not automatically. VPN can continue to provide encrypted transport; Zero Trust defines resource-based access solutions and can work together with VPN according to needs and architecture.</p>
+            <h3>Does VPN always give access to the entire network?</h3>
+            <p>No. The range depends on the configuration; VPN may restrict routes and resources. Compare the actual rules, not just the name of the technology.</p>
+            <h3>Which is safer: VPN or Zero Trust?</h3>
+            <p>There's no universal winner. The risk depends on real policies, identities, devices, segmenting, configuration, coverage and monitoring; incorrect implementation may weaken both approaches.</p>
+            <h3>Can VPN be part of Zero Trust architecture?</h3>
+            <p>Yeah. VPN may provide secure transport, while other components verify identity, device/text and permissions for specific resources.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-zero-trust">Какво е Zero Trust? Принципи и практическо приложение</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust Architecture: компоненти и поток на достъп</a></li>
-                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: мрежова сегментация и достъп до ресурси</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust архитектура и внедряване на DefComs</a></li>
+                <li><a href="/en/blog/what-is-zero-trust">What's Zero Trust? Principles and practical application</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust Architecture: components and access flow</a></li>
+                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: network segmenting and access to resources</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust architecture and implementation of DefComs</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207 — Zero Trust Architecture</a></li>
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/a/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207A — Zero Trust access control for cloud-native, multi-cloud applications</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Сравнете реалните access paths</h2>
-                <p>Картографирайте VPN маршрути, приложения, identities и enforcement точки, преди да избирате миграционен модел.</p>
-                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust анализ</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Compare the real access path</h2>
+                <p>Map VPN routes, applications, identities and employment points before choosing a migration model.</p>
+                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust Analysis</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

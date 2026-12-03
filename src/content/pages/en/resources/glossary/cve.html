@@ -2,36 +2,53 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: CVE — определение | Речник по киберсигурност | DefComs
-description: CVE е стандартно означение на публично известна уязвимост; номерата CVE позволяват споделено проследяване на корекциите.
+title: "CVE "
+description: CVE is a standard indication of publicly known vulnerability; CVE
+  numbers allow shared tracking of adjustments.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: CVE — Речник по киберсигурност | DefComs
+ogTitle: "CVE "
 card:
   list: glossary
   order: 19
   title: CVE (Common Vulnerabilities and Exposures)
-  text: <strong>Дефиниция:</strong> Стандартно означение на публично известна уязвимост; номерата CVE позволяват споделено проследяване на корекциите.
-  cta: Пълна дефиниция за CVE →
+  text: <strong>Definition:</strong> Standard indication of publicly known
+    vulnerability; CVE numbers allow shared tracking of adjustments.
+  cta: Full definition of CVE →
 term:
   name: CVE (Common Vulnerabilities and Exposures)
   short: CVE
-  badge: Уязвимости
-  subtitle: "CVE: общият „пътен номер“ на всяка публично известна уязвимост — езикът, по който светът говори за дупките."
-  definition: CVE (Common Vulnerabilities and Exposures) е система за уникално именуване на публично разкрити уязвимости във формат CVE-година-номер. Всеки запис описва конкретна уязвимост и позволява на различните инструменти и бази данни да се позовават на нея по един и същи начин.
-  importance: "CVE номерата създават общ език: скенери, кръпки, доставчици и екипи по сигурността говорят за една и съща уязвимост, което прави проследяването и приоритизирането възможни в мащаб."
-  how: Изследовател подава уязвимостта към орган за номериране (CVE Numbering Authority), тя получава идентификатор и се описва с детайли; съответната оценка по CVSS и препратките се добавят в бази като NVD.
-  example: Критична уязвимост в широко използван софтуер получава номер, след което организацията я търси във всички свои системи по този CVE и следи дали е налична кръпка.
+  badge: Vulnerability
+  subtitle: "CVE: the common travel number of each public known vulnerability the
+    language in which the world speaks about holes."
+  definition: CVE (Common Vulnerabilities and Expositions) is a system for unique
+    naming of publicly exposed vulnerability in CVE-year-number format. Each
+    record describes specific vulnerability and allows different tools and
+    databases to refer to it in the same way.
+  importance: "CVE numbers create a common language: scanners, patches, providers
+    and security teams speak of the same vulnerability, making tracking and
+    prioritization possible on a scale."
+  how: An investigator shall submit vulnerability to a numbering authority (CVE
+    Numbering Authority), it shall receive an identifier and shall be described
+    in detail; the corresponding CVSS assessment and references shall be added
+    to bases such as NVD.
+  example: Critical vulnerability in widely used software receives a number, then
+    the organization searches for it in all its systems on this CVE and monitors
+    whether a patch is available.
   risks:
-    - Наличието на CVE не означава, че системата е уязвима в конкретната конфигурация — рискът зависи и от достъпността, и от компенсаторните контроли.
-    - Само по номер, без контекст и оценка, приоритетите стават на сляпо.
+    - The existence of a CVE does not mean that the system is vulnerable to the
+      specific configuration, the risk depends on both accessibility and
+      compensatory controls.
+    - Only by number, without context and evaluation, priorities become blind.
   practices:
-    - Използвайте CVE като ключ за свързване между скенера, регистъра на активите и процеса за кръпки.
-    - Добавяйте контекст (CVSS, експлоатруемост, стойност на актива) за реална приоритизация.
-    - Връзвайте CVE с процеса за управление на уязвимостите и със сроковете за отстраняване.
+    - Use CVE as a key to connecting the scanner, the asset register and the
+      patch process.
+    - Add context (CVSS, exploitation, asset value) for real prioritization.
+    - Connect CVE to the vulnerability management process and to the elimination
+      deadlines.
   related:
-    - text: CVSS обяснено
+    - text: CVSS Explained
       href: /blog/cvss-explained
     - text: Penetration Testing
       href: /services/penetration-testing

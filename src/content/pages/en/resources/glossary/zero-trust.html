@@ -2,45 +2,62 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: Zero Trust — определение | Речник по киберсигурност | DefComs
-description: Zero Trust е модел, при който никой потребител или устройство не се доверява по подразбиране; достъпът се проверява непрекъснато според контекста.
+title: "Zero Trust "
+description: Zero Trust is a model where no user or device trusts by default;
+  access is continuously checked according to context.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: Zero Trust — Речник по киберсигурност | DefComs
+ogTitle: "Zero Trust "
 card:
   list: glossary
   order: 5
-  title: Zero Trust (Нулево Доверие)
-  text: <strong>Дефиниция:</strong> Стратегия за сигурност, основана на принципа "никога не се доверявай, винаги проверявай", при която всеки потребител и устройство се автентикират непрекъснато.
-  cta: Пълна дефиниция за Zero Trust →
+  title: Zero Trust
+  text: <strong>Definition:</strong> A security strategy based on the principle
+    "Never trust, always check" where every user and device is automatically
+    authenticated.
+  cta: Full definition of Zero Trust →
 term:
-  name: Zero Trust (архитектура с нула доверие)
+  name: Zero Trust
   short: Zero Trust
-  badge: Архитектура
-  subtitle: "Модел за сигурност: „никога не се доверявай, винаги проверявай“ — достъпът се потвърждава всеки път, не по позиция в мрежата."
-  definition: Zero Trust е архитектурен подход, при който доверието не се дава по подразбиране нито на потребители, нито на устройства, нито на локация. Всеки опит за достъп до ресурс се удостоверява, оторизира и непрекъснато преоценява според контекста — самоличност, устройство, поведение и риск.
-  importance: Класическата граница „вътре/вън“ не работи, когато заплахите вече са вътре в мрежата и служителите работят отвън. Zero Trust ограничава страничното движение и щетите от компрометирана самоличност, като предоставя минималния необходим достъп.
-  how: Самоличността се управлява със силно удостоверяване (MFA) и политика; устройствата се оценяват по състояние; достъпът до приложения се предоставя поотделно, с най-малки привилегии и със сесии, базирани на риск; трафикът се наблюдава и се записва.
-  example: Служител иска достъп до финансова система от ново устройство и локация; Zero Trust изисква MFA, проверява състоянието на устройството и предоставя само нужния ресурс, със запис за одит — вместо автоматичен пълен достъп „защото е във вътрешната мрежа“.
+  badge: Architecture
+  subtitle: "Security Model: "
+  definition: Zero Trust is an architectural approach where trust is not given by
+    default to either users or devices or location. Any attempt to access a
+    resource shall be certified, authorised and continuously re-evaluated
+    according to the context of the identity, device, behaviour and risk.
+  importance: The classic border is not working when the threats are already
+    inside the network and the employees are working outside. Zero Trust
+    restricts lateral movement and damage to compromised identity by providing
+    the minimum necessary access.
+  how: Identity is managed with strong verification (MFA) and policy; devices are
+    assessed by state; access to applications is provided separately, with the
+    smallest privileges and with risk-based sessions; traffic is monitored and
+    recorded.
+  example: "An employee requests access to a financial system from a new device
+    and location; Zero Trust requires an MFA, checks the condition of the device
+    and provides only the necessary resource, with an audit record "
   risks:
-    - Zero Trust не е продукт, а процес; купуването на „zero trust“ лиценз без промяна на достъпите носи малко.
-    - Прекалено строгите ранни политики спират бизнес процесите и подтикват заобикаляне чрез неоторизирани инструменти.
+    - "Zero Trust is not a product, it is a process; buying a "
+    - Too strict early policies stop business processes and drive circumvention
+      through unauthorized instruments.
   practices:
-    - Започнете от самоличността и MFA, после минимални привилегии, после сегментация на достъпа до данни.
-    - Прилагайте стъпаловидно (експеримент, после разширяване) вместо голям еднократен залп.
-    - Наблюдавайте и измервайте — Zero Trust разчита на непрекъснат контекст и телеметрия.
+    - Start with identity and MFA, then minimal privileges, then segmenting data
+      access.
+    - Apply stepwise (experiment, then enlargement) instead of a large one-time
+      salvo.
+    - "Watch and measure "
   related:
-    - text: Какво е Zero Trust?
+    - text: What's Zero Trust?
       href: /blog/what-is-zero-trust
-    - text: Zero Trust архитектура
+    - text: Zero Trust Architecture
       href: /blog/zero-trust-architecture
-    - text: Zero Trust услуги
+    - text: Zero Trust Services
       href: /services/zero-trust
     - text: NIST SP 800-207
       href: /blog/nist-sp-800-207
   sources:
-    - text: NIST SP 800-207 — Zero Trust архитектура
+    - text: "NIST SP 800-207 "
       href: https://csrc.nist.gov/publications/detail/sp/800-207/final
       external: true
   updated: 21.10.2026

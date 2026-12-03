@@ -1,14 +1,20 @@
 ---
 lastmod: 2026-10-10
-title: "Cloud incident response: подготовка и реакция | DefComs"
-description: "Cloud incident response: подготовка, scoping, evidence, containment и recovery в AWS, Azure и други cloud среди с ясни роли и граници."
+title: "Cloud incident response: preparation and response"
+description: "Cloud incident response: preparation, scoping, observation,
+  content and reconvery in AWS, Azure and other cloud environments with clear
+  roles and boundaries."
 ogType: article
 image: https://defcoms.eu/images/Webp/Incident_Management.webp
-imageAlt: Демонстрационен incident management interface, не cloud provider console или реални инцидентни данни
-ogTitle: "Cloud incident response: подготовка и реакция при cloud инцидент | DefComs"
-ogDescription: Cloud-specific рамка за scope, compromised identities, control/data plane, логове, containment решения, provider escalation и безопасно възстановяване.
-twitterTitle: "Cloud incident response: практическо ръководство | DefComs"
-twitterDescription: Подготовка, scoping, evidence, cloud containment и recovery с ясни owner-и и provider boundaries.
+imageAlt: Demonstration incident management interface, not cloud provider
+  console or actual accidental data
+ogTitle: "Cloud incident response: preparation and response to cloud incident "
+ogDescription: Cloud-specific framework for skope, compromised identities,
+  control/data plane, logs, content solutions, providedr calculation and safe
+  recovery.
+twitterTitle: "Cloud incident response: practical guide"
+twitterDescription: Preparation, scoping, observation, cloud content and
+  reconvery with clear owner-ies and provider boundaries.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -22,12 +28,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/cloud-incident-response#webpage
         url: https://defcoms.eu/blog/cloud-incident-response
-        name: "Cloud incident response: подготовка и реакция при cloud инцидент"
-        inLanguage: bg
+        name: "Cloud incident response: preparation and response to cloud incident"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -36,18 +42,20 @@ schema:
           "@id": https://defcoms.eu/blog/cloud-incident-response#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/cloud-incident-response#article
-        headline: "Cloud incident response: подготовка и реакция при cloud инцидент"
-        description: Ръководство за cloud incident response с preparation, scope/impact, evidence, identity и control-plane containment, provider coordination, recovery и post-incident improvement.
+        headline: "Cloud incident response: preparation and response to cloud incident"
+        description: A guide for cloud incident response with preparation, scale/impact,
+          awareness, identity and control-plane content, provided coordinates,
+          repeat and post-incident enhancement.
         image: https://defcoms.eu/images/Webp/Incident_Management.webp
         datePublished: 2026-10-10
         dateModified: 2026-10-10
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/cloud-incident-response#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -60,46 +68,63 @@ schema:
         "@id": https://defcoms.eu/blog/cloud-incident-response#faq
         mainEntity:
           - "@type": Question
-            name: Какво е различното при cloud incident response?
+            name: What is different about cloud response?
             acceptedAnswer:
               "@type": Answer
-              text: Трябва да се обхванат cloud identities, control-plane операции, ресурси в няколко accounts/subscriptions/projects, provider logs и услугите на доставчика. Конкретните достъп, evidence и containment възможности зависят от услугата и deployment модела.
+              text: Cloud identities, control-plane operations, resources in several
+                accounts/subscriptions/projects, provider loges and supplier
+                services must be covered. Specific access, awareness and content
+                capabilities depend on the service and deployment model.
           - "@type": Question
-            name: Трябва ли да изтрия компрометиран cloud ресурс веднага?
+            name: Should I delete a compromised cloud resource right away?
             acceptedAnswer:
               "@type": Answer
-              text: Не като универсална първа стъпка. Изтриването може да унищожи volatile evidence или да прекъсне зависими услуги. Оценете спешността, запазете нужните доказателства и вземете containment решение според IR плана и отговорните специалисти.
+              text: Not as a universal first step. Delete can destroy volatile awareness or
+                break dependent services. Appreciate the urgency, save the
+                necessary evidence and take a maintenance decision according to
+                IR plan and responsible specialists.
           - "@type": Question
-            name: Достатъчни ли са default cloud audit logs за разследване?
+            name: Is default cloud audio log enough to investigate?
             acceptedAnswer:
               "@type": Answer
-              text: Не непременно. Default coverage и retention се различават по provider и service; data-plane, workload или application logs може да изискват отделно включване и routing. Проверете действителната конфигурация и наличните периоди.
+              text: Not necessarily. Default coverage and retraction vary according to
+                provider and service; data-plane, workload or application logs
+                may require separate switching and routing. Check the actual
+                configuration and available periods.
           - "@type": Question
-            name: Кога да се свържа с cloud provider?
+            name: When do I contact cloud provider?
             acceptedAnswer:
               "@type": Answer
-              text: Ескалирайте към provider support или security channel, когато случаят засяга provider-managed service, подозирате проблем извън клиентския control plane или са нужни provider-side данни/действия. Следвайте договорените support процедури и не приемайте, че provider ще управлява клиентските identities и workloads.
+              text: Escalate to provider support or security channel when the case concerns
+                provider-managed service, suspect a problem outside the customer
+                control plane or need provider-side data/actions. Follow agreed
+                support procedures and do not accept that provider will manage
+                client identities and workloads.
           - "@type": Question
-            name: Кой отговаря за cloud incident response?
+            name: Who's in charge of cloud response?
             acceptedAnswer:
               "@type": Answer
-              text: Отговорността е споделена според услугата и модела. Provider управлява определени инфраструктурни слоеве; клиентът координира собствените identities, конфигурации, приложения, данни и бизнес решения, в съответствие с договора и приложимите правила.
+              text: Responsibility is shared according to the service and model. Provider
+                manages certain infrastructure layers; the client coordinates
+                its own identity, configurations, applications, data and
+                business solutions, in accordance with the contract and
+                applicable rules.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/cloud-incident-response#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Cloud incident response
             item: https://defcoms.eu/blog/cloud-incident-response
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -128,132 +153,134 @@ blog:
     - Incident Response
   date: 2026-10-10
   order: 0
-  title: "Cloud incident response: как да подготвите и координирате реакцията?"
-  summary: Cloud-specific подготовка, evidence, identity и resource containment, provider escalation и recovery.
+  title: "Cloud incident response: how to prepare and coordinate the reaction?"
+  summary: Cloud-specific preparation, observation, identity and resource content,
+    provideder calculation and recovery.
   image: /images/Webp/Incident_Management.webp
-  imageAlt: Демонстрационен incident management interface, не cloud provider console или реални инцидентни данни
+  imageAlt: Demonstration incident management interface, not cloud provider
+    console or actual accidental data
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Cloud incident response"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Cloud incident response"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page">Cloud incident response</span>
         </nav>
         <article>
             <p class="blog-kicker">Cloud Security · Incident Response · Recovery</p>
-            <h1>Cloud incident response: как да подготвите и координирате реакцията?</h1>
-            <p class="blog-deck">Cloud incident response съчетава установяване на обхвата в tenants/accounts/subscriptions/projects, запазване на provider и workload telemetry, оценка на identities и control-plane промени, containment и безопасно възстановяване. Решенията зависят от конкретните услуги, shared responsibility, бизнес impact и наличните logs — няма еднакъв playbook за всяка cloud среда.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-10">10 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-10">10 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/Incident_Management.webp" alt="Демонстрационен incident management interface, не cloud provider console или реални инцидентни данни" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
-            <p class="blog-meta">Изображението е mock incident dashboard за визуален контекст; не показва реални cloud събития или доставчик.</p>
+            <h1>Cloud incident response: how to prepare and coordinate the reaction?</h1>
+            <p class="blog-deck">Cloud incident response combines the identification of the range in tenants/accounts/subscriptions/projects, the preservation of provider and workload telemetry, evaluation of identity and control-plane changes, content and safe recovery. The solutions depend on the specific services, shared responsibility, business impact and available loggs </p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-10">10 October 2026</time> · Updated: <time datetime="2026-10-10">10 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/Incident_Management.webp" alt="Demonstration incident management interface, not cloud provider console or actual accidental data" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
+            <p class="blog-meta">The image is mock incident dashboard for visual context; it shows no real cloud events or supplier.</p>
 
-            <p class="blog-callout"><strong>Първо:</strong> активирайте incident lead и проверен канал за координация; уточнете tenant/account/resource scope и вероятно бизнес въздействие; запазете достъпните audit logs и evidence; оценете compromised identities и продължаващ достъп; вземете containment решение с правилните owners; след това проверете eradication и recovery по одобрен план.</p>
+            <p class="blog-callout"><strong>One:</strong> activate incident lead and verified coordination channel; specify tenant/account/source scale and possibly business impact; save the available audio logs and observation; evaluate compromised identities and continuing access; take a maintenance solution with the right owners; then check edication and repeat according to approved plan.</p>
 
-            <h2>Какво е специфично при cloud incident?</h2>
+            <h2>What is specific about cloud incident?</h2>
             <ul>
-                <li><strong>Control plane и data plane са различни.</strong> Audit event за промяна в <a href="/en/resources/glossary/iam">IAM</a> policy не е същото като data access log от storage/database или application log.</li>
-                <li><strong>Обхватът може да пресича граници.</strong> Една identity, automation pipeline или trust relationship може да докосва няколко accounts, subscriptions, projects или Regions.</li>
-                <li><strong>Resources са динамични.</strong> Ephemeral instances/containers, serverless executions и autoscaling могат да променят обхвата бързо; image, deployment и orchestration logs са важни за timeline.</li>
-                <li><strong>Visibility има provider-specific gaps.</strong> Default audit history може да е кратък или да не включва data events; част от logs трябва да бъдат изрично включени и routed.</li>
-                <li><strong>Containment има API/control-plane последствия.</strong> Revocation, role changes, quarantine, network policies или resource stop/delete могат да прекъснат услуги, pipelines или logging itself.</li>
-                <li><strong>Provider и customer responsibilities се различават.</strong> Provider support може да помогне при provider-managed layer или account abuse, но клиентът управлява собствените identities, data, configurations и business decisions според услугата и договора.</li>
+                <li><strong>Control plane and data plane are different.</strong> Audit event for change in <a href="/en/resources/glossary/iam">IAM</a> policy is not the same as data access log from storage/database or application log.</li>
+                <li><strong>Range can cross borders.</strong> One identity, automation pipeline or trust relationship can touch several accounts, subscriptions, projects or Regions.</li>
+                <li><strong>Resources are dynamic.</strong> Ephemeral installations/contents, serverless exhibitions and autoscaling can change the range quickly; image, definition and orchestration logs are important for timeline.</li>
+                <li><strong>Visibility has providedr-specific gaps.</strong> Default audience history may be short or may not include data events; part of logs must be explicitly included and routed.</li>
+                <li><strong>Content has API/control-plane consequences.</strong> Revolution, role changes, quarantine, network policies or resource stop/delete may interrupt services, pipelines or logging itself.</li>
+                <li><strong>Provider and customer responses differ.</strong> Provider support can help with providedr-managed layer or account abuse, but the customer manages its own identities, data, configurations and business decisions according to the service and contract.</li>
             </ul>
 
-            <h2>Подгответе достъп, хора и процедури преди инцидент</h2>
-            <p>Облачната подготовка трябва да покрива People, Process и Technology: incident roles, provider escalation, usable playbooks, evidence capability, достъп до нужните consoles/logs и упражняване на сценарии. Предварително осигурете responder access, който е защитен, auditable и достъпен дори ако обичайните workforce identities или federation са засегнати. Не разчитайте на един администратор или един sign-in път.</p>
+            <h2>Prepare access, people and procedures before incident</h2>
+            <p>Cloud preparation should cover People, Process and Technology: incident rolls, provider calculation, viable playsbooks, observation capacity, access to necessary consoles/logs and script exercise. Pre-provide response access that is protected, accessible and accessible even if the usual workforce identities or federation are affected. Do not rely on an administrator or a sign-in path.</p>
             <ul>
-                <li>Поддържайте актуални account/subscription/project inventory, Region/tenant relationships, service owners и dependency maps.</li>
-                <li>Определете incident lead, cloud platform owners, workload/data owners, <a href="/en/resources/glossary/soc">SOC</a>/IR contacts, legal/privacy и communication roles.</li>
-                <li>Запишете как се активира provider support и какви account IDs, timestamps, request IDs и доказателства са нужни.</li>
-                <li>Уточнете emergency access, MFA/device requirements, vault/recovery process и кой може да одобрява privilege elevation.</li>
-                <li>Подгответе log sources, destination permissions, retention, time synchronization, evidence access controls и pipeline health alarms.</li>
-                <li>Упражнявайте identity compromise, malicious resource deployment, exposed data и logging/configuration tampering сценарии.</li>
+                <li>Keep up-to-date account/subscription/project inventory, Region/tenant relationships, service owners and dependency maps.</li>
+                <li>Determine incident lead, cloud platform owners, workload/data owners, <a href="/en/resources/glossary/soc">SOC</a>/IR contacts, legal/privacy and communication rolls.</li>
+                <li>Save how to activate provider support and what account IDs, timestemps, request IDs and evidence are needed.</li>
+                <li>Specify emergency access, MFA/device requirements, valt/recovery process and who may approve private investment.</li>
+                <li>Prepare log sources, definition permissions, retention, time synchronization, observation access controls and pipeline health alarms.</li>
+                <li>Exercise identity compromise, malicious resource deduction, exposed data and logging/configuration Tempering scenarios.</li>
             </ul>
 
-            <h2>Workflow по време на cloud инцидент</h2>
+            <h2>Workflow during a cloud incident</h2>
             <ol>
-                <li><strong>Координирайте и запишете началната картина.</strong> Активирайте incident process, направете timeline и определете канал за сигурна комуникация. Разделяйте потвърдени факти, вероятности и неизвестни.</li>
-                <li><strong>Определете scope и impact.</strong> Идентифицирайте accounts/tenants/subscriptions/projects, identities, Regions, resources, данни и зависими услуги; потърсете related resources и persistence пътища.</li>
-                <li><strong>Запазете наличните evidence.</strong> Експортирайте релевантните provider audit logs, resource/data-plane logs, workload/OS/application records и deployment history според плана. Запишете source, timestamps, time zone, query/filter, export и access chain.</li>
-                <li><strong>Ограничете достъпа и активността.</strong> Отнемете или ограничете потвърдени compromised credentials/sessions, role assignments или trust relationships; изолирайте network/resource access или спрете workload само след оценка на зависимости и доказателства.</li>
-                <li><strong>Потвърдете containment.</strong> Проверете дали командата се е приложила в правилния scope, дали останали credentials/Regions/automation пътища не дават достъп и дали log routing продължава.</li>
-                <li><strong>Премахнете persistence и уязвимия вход.</strong> Изследвайте policy changes, federated trust, keys/secrets, scheduled automation, deployment pipelines и новосъздадени resources; remediation трябва да бъде одобрено и документирано.</li>
-                <li><strong>Възстановете от известна добра конфигурация.</strong> Използвайте проверени images/IaC/configurations и clean data/recovery points; rotate засегнатите secrets/tokens, validate workloads със service owners и наблюдавайте повторна активност.</li>
-                <li><strong>Затворете цикъла.</strong> Запишете въздействие, решения, provider involvement, logging gaps, отклонения от плана и owners/deadlines за подобрения.</li>
+                <li><strong>Coordinate and record the initial picture.</strong> Activate incident process, make timeline and determine a secure communication channel. Divide confirmed facts, probabilities and unknowns.</li>
+                <li><strong>Determine scope and impact.</strong> Identify accounts/tenants/subscriptions/projects, identities, Regions, resources, data and dependent services; look for related resources and persistence roads.</li>
+                <li><strong>Keep the available information.</strong> Export relevant provider audio log, resource/data-plane log, workload/OS/application records and delegation history as planned. Save source, timetemps, time zone, cury/filter, export and access chain.</li>
+                <li><strong>Limit access and activity.</strong> Remove or limit confirmed compromised credits/sessions, role indications or trust relationships; isolate network/resource access or stop workload only after assessing dependencies and evidence.</li>
+                <li><strong>Confirm content.</strong> Check if the command has been applied in the correct scope, whether remaining credits/Regions/automation pathways do not give access and whether log routing continues.</li>
+                <li><strong>Remove persistence and vulnerable entrance.</strong> Explore policy changes, fed trust, keys/secrets, schedulated automation, delegation pipelines and newly created resources; remediation must be approved and documented.</li>
+                <li><strong>Restore from some good configuration.</strong> Use verified images/IaC/configurations and clean data/recovery points; rotate affected secrets/tokens, validate workloads with service owners and monitor reactivity.</li>
+                <li><strong>Close the cycle.</strong> Save impact, solutions, provider innovation, logging gaps, deviations from plan and owner/deadlines for improvements.</li>
             </ol>
-            <p>Това е рамка за подготовка и координация, не команди за изпълнение по време на активен инцидент. Следвайте вътрешния playbook и насоките на qualified responders, които познават засегнатите услуги.</p>
+            <p>This is a framework for preparation and coordination, not implementation commands during an active incident. Follow the internal playbook and the guidelines of qualified recipients who know the services concerned.</p>
 
-            <h2>Containment: identity, resource или account?</h2>
+            <h2>Content: identity, resources or account?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Обект</th><th>Възможни варианти за оценка</th><th>Риск, който трябва да се прецени</th></tr></thead>
+                    <thead><tr><th>Object</th><th>Possible valuation options</th><th>Risk to be assessed</th></tr></thead>
                     <tbody>
-                        <tr><th>Identity / credential</th><td>Revocation на sessions/tokens, disabled principal/key, корекция на role/trust binding.</td><td>Може да прекъсне production workload, automation или recovery path; проверете dependencies и alternate credentials.</td></tr>
-                        <tr><th>Resource / workload</th><td>Network restriction, quarantine/isolation, scale/stop или друга услуга-specific мярка.</td><td>Може да прекъсне бизнес услуга, да премахне volatile state или да засегне съседни resources.</td></tr>
-                        <tr><th>Account / subscription / project</th><td>Ограничаване на privileged actions, guardrails и централизирана координация между owner-и.</td><td>Широк action може да засегне множество системи; организационни/policy changes изискват точен scope и authority.</td></tr>
-                        <tr><th>Provider-managed service</th><td>Запазване на provider references и ескалация към contractual support/security channels.</td><td>Customer visibility може да е ограничена; provider scope и customer evidence трябва да се съгласуват.</td></tr>
+                        <tr><th>Identity / credential</th><td>Revocation of sessions/tokens, disabled primary/key, correction of roll/trust closing.</td><td>You can interrupt product workload, automation or repeaty path; check definitions and alternative credits.</td></tr>
+                        <tr><th>Resource / workload</th><td>Network distribution, quarantine/isolation, scale/stop or other service-specific measure.</td><td>It can interrupt business service, remove volatile state or affect adjacent resources.</td></tr>
+                        <tr><th>Account / subscription / project</th><td>Restriction of private actions, guardrails and centralised coordination between owners.</td><td>Wide action can affect multiple systems; organizational/policy changes require accurate scope and authority.</td></tr>
+                        <tr><th>Provider-managed service</th><td>Maintain provider references and escalate to contract support/security channels.</td><td>Customer visibility may be limited; provider scale and customer visibility must be agreed.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Няма универсално правилно ниво на containment. Балансирайте active risk, evidence, availability, safety и recovery; запишете who/what/when/why и проверете effect след действието.</p>
+            <p>There is no universal correct level of content. Balance active risk, awareness, availability, safety and recovery; save who/what/when/why and check effect after action.</p>
 
-            <h2>Provider escalation и shared responsibility</h2>
-            <p>Запазете provider support case/reference IDs и изпратете конкретни timestamps, resource identifiers, Regions, correlation/request IDs и observed impact през одобрения канал. Не включвайте ненужно sensitive data и не предполагайте, че provider има достъп до customer logs или може да предприеме действие без customer authorization.</p>
-            <p>Отговорността зависи от услугата: provider infrastructure, managed control plane, guest OS, application, identities и customer data имат различни owners при IaaS/PaaS/SaaS. По време на incident response използвайте service-specific shared responsibility и договора, а не обща диаграма, за да определите кой може да изследва, containment-ва и възстановява всеки слой.</p>
+            <h2>Provider escalation and shared responsibility</h2>
+            <p>Save provider support case/reference IDs and send specific timestamps, resources identities, Regions, correlation/request IDs and acquired impact through the approved channel. Do not include unnecessary sensitive data and do not assume that provider has access to customer logs or can take action without customer automation.</p>
+            <p>Responsibility depends on the service: provider infrastructure, manage control plane, guest OS, application, identities and customer data have different owners at IaaS/PaaS/SaaS. During the incident response, use service-specific shared response and the contract rather than a common chart to determine who can investigate, containment and restore each layer.</p>
 
-            <h2>Чести грешки</h2>
+            <h2>Common errors</h2>
             <ul>
-                <li>Разчитане на provider Activity History без проверка на срока, Region/account scope и missing data-plane sources.</li>
-                <li>Изтриване на compromised resource или rotation на credentials преди да са запазени нужните logs/context, когато времето и рискът позволяват preservation.</li>
-                <li>Незабавно disable на workload identity без проверка на production dependencies и rollback/access path.</li>
-                <li>Containment в един account, докато trust relationships, federated credentials или automation са валидни другаде.</li>
-                <li>Изключване на audit pipeline или logs през remediation policy и липса на independent alert за logging changes.</li>
-                <li>Приемане, че provider support замества customer incident command, notification, recovery и правна оценка.</li>
-                <li>Възстановяване на workload без проверка на identity, IaC, deployment pipeline, secrets и initial access path.</li>
+                <li>Reading provider Activity History without checking the time limit, Region/account scale and missing data-plane sources.</li>
+                <li>Delete the compromised resource or rotation of creditals before the required log/text is saved when time and risk allow for preservation.</li>
+                <li>Immediately disable to workload identity without checking the production definitions and rollback/access path.</li>
+                <li>Content in one account, while trust relationships, federalized credits or automation are valid elsewhere.</li>
+                <li>Disable audience pipeline or logs through remediation policy and lack of independent alert for logging changes.</li>
+                <li>Accept that providedr support replaces customer incident command, notification, refund and legal assessment.</li>
+                <li>Restore workload without checking identity, IaC, delegation pipeline, secrets and initial access path.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво е различното при cloud incident response?</h3>
-            <p>Трябва да се обхванат cloud identities, control-plane операции, ресурси в няколко accounts/subscriptions/projects, provider logs и услугите на доставчика. Конкретните достъп, evidence и containment възможности зависят от услугата и deployment модела.</p>
-            <h3>Трябва ли да изтрия компрометиран cloud ресурс веднага?</h3>
-            <p>Не като универсална първа стъпка. Изтриването може да унищожи volatile evidence или да прекъсне зависими услуги. Оценете спешността, запазете нужните доказателства и вземете containment решение според IR плана и отговорните специалисти.</p>
-            <h3>Достатъчни ли са default cloud audit logs за разследване?</h3>
-            <p>Не непременно. Default coverage и retention се различават по provider и service; data-plane, workload или application logs може да изискват отделно включване и routing. Проверете действителната конфигурация и наличните периоди.</p>
-            <h3>Кога да се свържа с cloud provider?</h3>
-            <p>Ескалирайте към provider support или security channel, когато случаят засяга provider-managed service, подозирате проблем извън клиентския control plane или са нужни provider-side данни/действия. Следвайте договорените support процедури и не приемайте, че provider ще управлява клиентските identities и workloads.</p>
-            <h3>Кой отговаря за cloud incident response?</h3>
-            <p>Отговорността е споделена според услугата и модела. Provider управлява определени инфраструктурни слоеве; клиентът координира собствените identities, конфигурации, приложения, данни и бизнес решения, в съответствие с договора и приложимите правила.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What is different about cloud response?</h3>
+            <p>Cloud identities, control-plane operations, resources in several accounts/subscriptions/projects, provider loges and supplier services must be covered. Specific access, awareness and content capabilities depend on the service and deployment model.</p>
+            <h3>Should I delete a compromised cloud resource right away?</h3>
+            <p>Not as a universal first step. Delete can destroy volatile awareness or break dependent services. Appreciate the urgency, save the necessary evidence and take a maintenance decision according to IR plan and responsible specialists.</p>
+            <h3>Is default cloud audio log enough to investigate?</h3>
+            <p>Not necessarily. Default coverage and retraction vary according to provider and service; data-plane, workload or application logs may require separate switching and routing. Check the actual configuration and available periods.</p>
+            <h3>When do I contact cloud provider?</h3>
+            <p>Escalate to provider support or security channel when the case concerns provider-managed service, suspect a problem outside the customer control plane or need provider-side data/actions. Follow agreed support procedures and do not accept that provider will manage client identities and workloads.</p>
+            <h3>Who's in charge of cloud response?</h3>
+            <p>Responsibility is shared according to the service and model. Provider manages certain infrastructure layers; the client coordinates its own identity, configurations, applications, data and business solutions, in accordance with the contract and applicable rules.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: как да координирате реакцията</a></li>
-                <li><a href="/en/blog/endpoint-isolation">Endpoint isolation: кога и как се изолира устройство?</a></li>
-                <li><a href="/en/blog/cloud-logging">Cloud logging: как да събирате, пазите и използвате cloud logs</a></li>
-                <li><a href="/en/blog/aws-security">AWS Security: account governance и logging</a></li>
-                <li><a href="/en/blog/azure-security">Azure Security: logging, identity и response</a></li>
-                <li><a href="/en/blog/what-is-soc">Какво е SOC и как помага на бизнеса?</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги на DefComs</a></li>
-                <li><a href="/en/services/cloud-security">Cloud Security услуги на DefComs</a></li>
+                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: how to coordinate the reaction</a></li>
+                <li><a href="/en/blog/endpoint-isolation">Endpoint isolation: when and how is a device isolated?</a></li>
+                <li><a href="/en/blog/cloud-logging">Cloud logging: how to collect, keep and use cloud loggs</a></li>
+                <li><a href="/en/blog/aws-security">AWS Security: account government and logging</a></li>
+                <li><a href="/en/blog/azure-security">Azure Security: logging, identity and response</a></li>
+                <li><a href="/en/blog/what-is-soc">What is SOC and how does it help business?</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services of DefComs</a></li>
+                <li><a href="/en/services/cloud-security">Cloud Security Services of DefComs</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/incident-response.html" target="_blank" rel="noopener noreferrer">AWS Well-Architected — Incident response</a></li>
                 <li><a href="https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/preparation.html" target="_blank" rel="noopener noreferrer">AWS Well-Architected — Preparation</a></li>
                 <li><a href="https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/operations.html" target="_blank" rel="noopener noreferrer">AWS Well-Architected — Operations</a></li>
                 <li><a href="https://learn.microsoft.com/en-us/security/operations/incident-response-overview" target="_blank" rel="noopener noreferrer">Microsoft Learn — Incident response overview</a></li>
-                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 — incident response в контекста на cybersecurity risk management</a></li>
+                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Подгответе cloud response преди първия сигнал</h2>
-                <p>Уточнете scope, emergency access, log preservation, containment authority и recovery owners по provider и workload.</p>
-                <a class="btn btn-primary" href="/en/services/incident-response">Incident Response услуги</a>
+                <h2>Prepare cloud response before first signal</h2>
+                <p>Define scope, emergency access, log preservation, content authority and retrieve owners under provider and workload.</p>
+                <a class="btn btn-primary" href="/en/services/incident-response">Incident Response Services</a>
                 <a class="btn btn-secondary" href="/en/services/cloud-security">Cloud Security</a>
             </aside>
         </article>

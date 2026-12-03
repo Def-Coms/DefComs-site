@@ -2,41 +2,59 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: SASE — определение | Речник по киберсигурност | DefComs
-description: SASE обединява мрежовите функции (напр. SD-WAN) и облачната сигурност (уеб шлюз, CASB, ZTNA, файрвол) в еднаква, облачно доставяна услуга.
+title: "SASE "
+description: The SASE combines network functions (e.g. SD-WAN) and cloud
+  security (weblock, CASB, ZTNA, firewall) into the same, cloud-provided
+  service.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: SASE — Речник по киберсигурност | DefComs
+ogTitle: "SASE "
 card:
   list: glossary
   order: 23
   title: SASE (Secure Access Service Edge)
-  text: <strong>Дефиниция:</strong> Обединява мрежовите функции и облачната сигурност в еднаква, облачно доставяна услуга за всеки потребител и локация.
-  cta: Пълна дефиниция за SASE →
+  text: <strong>Definition:</strong> It combines network functions and cloud
+    security into the same cloud service for each user and location.
+  cta: Full definition of SASE →
 term:
   name: SASE (Secure Access Service Edge)
   short: SASE
-  badge: Мрежа
-  subtitle: "SASE: мрежа и сигурност, обединени в една облачна граница за всеки потребител и локация."
-  definition: SASE (Secure Access Service Edge) е архитектурен модел, който обединява мрежовите функции (като SD-WAN) и облачно доставяните сигурностни услуги (защитен уеб шлюз, CASB, достъп с нула доверие, файрвол) в еднаква, глобално разпределена услуга, достъпна от всяка точка.
-  importance: Когато служителите и приложенията са в облака и работят отвън, класическата периметърна архитектура става тромава. SASE осигурява последователна политика за достъп и защита на трафика, независимо от локация, без да препраща всичко през централен датацентър.
-  how: Клиенти (чрез агент или чрез насочен достъп) се свързват към най-близката точка на наличност; SASE прилага удостоверяване, проверка на устройството, филтриране на съдържанието и достъп според контекста, преди трафикът да стигне до ресурса.
-  example: "Служител работи от кафене: SASE го удостоверява, проверява състоянието на лаптопа и прилага същата политика за уеб достъп и приложения, както в офиса — без VPN тунел към централата."
+  badge: Network
+  subtitle: "SASE: network and security united in one cloud boundary for each user
+    and location."
+  definition: SASE (Secure Access Service Edge) is an architectural model that
+    combines network functions (such as SD-WAN) and cloud-supplied security
+    services (protected web lock, CASB, access with zero confidence, firewall)
+    into the same, globally distributed service available from any point.
+  importance: When employees and apps are in the cloud and they work outside,
+    classical perimeter architecture becomes clumsy. SASE provides a consistent
+    traffic access and protection policy, regardless of location, without
+    forwarding everything through a central date centre.
+  how: Clients (through an agent or through directed access) are connected to the
+    nearest availability point; SASE applies verification, verification of the
+    device, filtration of the content and access according to the context before
+    traffic reaches the resource.
+  example: "An employee works from a coffee shop: SASE certifications it, checks
+    the status of the laptop and applies the same web access policy and
+    applications as in the office without a VPN tunnel to the plant."
   risks:
-    - SASE е модел, не готов продукт; лошата интеграция със съществуващата мрежа създава прекъсвания.
-    - Разчитането на облачни точки на наличност изисква внимание към забавянията и отказоустойчивостта.
+    - SASE is a model, not a finished product; poor integration with the
+      existing network creates interruptions.
+    - The reading of cloud availability points requires attention to delays and
+      refusal of resistance.
   practices:
-    - Планете прехода стъпаловидно (уеб шлюз, после достъп с нула доверие, после CASB), не с еднократен залп.
-    - Задръжте ясна политика за достъп и наблюдимост като част от модела.
-    - Свържете SASE с принципите на нула доверие за минимални привилегии.
+    - Plan the transition stepwise (web hatch, then access with zero confidence,
+      then CASB), not with a one-time salvo.
+    - Hold a clear access and observation policy as part of the model.
+    - Connect SASE with the principles of zero trust for minimum privileges.
   related:
-    - text: Zero Trust услуги
+    - text: Zero Trust Services
       href: /services/zero-trust
-    - text: Zero Trust срещу VPN
+    - text: Zero Trust vs. VPN
       href: /blog/zero-trust-vs-vpn
   sources:
-    - text: NIST — център за ресурси по компютърна сигурност
+    - text: "NIST "
       href: https://csrc.nist.gov/
       external: true
   updated: 21.10.2026

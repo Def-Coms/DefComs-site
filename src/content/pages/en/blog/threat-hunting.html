@@ -1,14 +1,19 @@
 ---
 lastmod: 2026-10-10
-title: "Threat hunting: проактивно търсене на заплахи | DefComs"
-description: Какво е threat hunting и как се различава от SOC мониторинг и alert triage. Практичен цикъл за хипотези, телеметрия, анализ, ескалация и подобряване на detections.
+title: "Threat Hunting: Proactive Threat Search "
+description: What is death hunting and how is different from SOC monitoring and
+  allert triage. Practical cycle for hypotheses, telemetry, analysis, escalation
+  and improvement of detections.
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp
-imageAlt: Анализ на сигнали и заплахи в среда за киберсигурност
-ogTitle: "Threat hunting: какво е и как се провежда проактивно търсене | DefComs"
-ogDescription: Риск-базиран лов на заплахи чрез ясна хипотеза, налични данни, проверка на контекста и резултати за incident response и detection engineering.
-twitterTitle: "Threat hunting: практическо ръководство | DefComs"
-twitterDescription: "От хипотеза и telemetry до потвърден инцидент или по-добра детекция: как протича threat hunt."
+imageAlt: Analysis of signals and threats in a cybersecurity environment
+ogTitle: "Threat Hunting: what is and how is a pro-active search "
+ogDescription: Risk-based threat hunting through clear hypothesis, available
+  data, background check and results for incident response and detection
+  engineering.
+twitterTitle: "Threat hunting: practical guide "
+twitterDescription: "From hypothesis and telemetry to confirmed incident or
+  better detection: how the death hunt occurs."
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -22,12 +27,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/threat-hunting#webpage
         url: https://defcoms.eu/blog/threat-hunting
-        name: "Threat hunting: какво е и как се провежда проактивно търсене"
-        inLanguage: bg
+        name: "Threat Hunting: what is and how a proactive search is conducted"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -36,18 +41,20 @@ schema:
           "@id": https://defcoms.eu/blog/threat-hunting#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/threat-hunting#article
-        headline: "Threat hunting: какво е и как се провежда проактивно търсене"
-        description: Обяснение на threat hunting като хипотезно проактивно изследване на налична telemetry, с workflow за анализ, ескалация, документиране и подобряване на detections.
+        headline: "Threat Hunting: what is and how a proactive search is conducted"
+        description: An explanation of the thread hunting as a hypothetical pro-active
+          study of available telemetry, with workflow for analysis, escalation,
+          documentation and improvement of detections.
         image: https://defcoms.eu/images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp
         datePublished: 2026-10-10
         dateModified: 2026-10-10
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/threat-hunting#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/k-petrov
-          name: К. Петров
+          name: C. Petrov
           jobTitle: Founder and Chief Analyst Expert
           url: https://defcoms.eu/about/team/author/k-petrov
         publisher:
@@ -59,41 +66,51 @@ schema:
         "@id": https://defcoms.eu/blog/threat-hunting#faq
         mainEntity:
           - "@type": Question
-            name: Какво е threat hunting?
+            name: What is death hunting?
             acceptedAnswer:
               "@type": Answer
-              text: Threat hunting е проактивно и хипотезно изследване на налични security данни за признаци на подозрителна активност, която може да не е довела до alert. То допълва, но не заменя мониторинга и incident response.
+              text: Three hunting is a pro-active and hypothetical study of available security
+                data for signs of suspicious activity that may not have led to
+                alert. It complements but does not replace monitoring and
+                incident response.
           - "@type": Question
-            name: Threat hunting същото ли е като SOC мониторинг?
+            name: Is it the same as SOC monitoring?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Мониторингът обичайно обработва събития и alerts според постоянни правила и покритие; hunting е ограничено проучване, водено от конкретен въпрос или хипотеза. Екип може да извършва и двете дейности.
+              text: No. Monitoring usually processes events and alerts according to constant
+                rules and coverage; hunting is a limited study led by a
+                particular question or hypothesis. A team can perform both
+                activities.
           - "@type": Question
-            name: Какво е нужно, за да започне threat hunt?
+            name: What does it take to start a death hunt?
             acceptedAnswer:
               "@type": Answer
-              text: Нужни са ясен scope и хипотеза, отговорник, подходящо запазена и достъпна telemetry, инструменти за заявка и процес за ескалация, ако се открие вероятен инцидент.
+              text: A clear scope and hypothesis, responsible, appropriately preserved and
+                accessible telemetry, request tools and escalation process are
+                needed if a possible incident is detected.
           - "@type": Question
-            name: Ако hunt не намери заплаха, значи ли че няма компрометиране?
+            name: If Hunt doesn't find a threat, does that mean there's no compromise?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Резултатът важи за зададения scope, период и налични данни. Липсваща telemetry, retention ограничения или неизвестни поведения могат да оставят слепи петна.
+              text: No. The result applies to the specified scale, period and available data.
+                Missing telemetry, retention restrictions or unknown behaviors
+                may leave blind spots.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/threat-hunting#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Threat hunting
             item: https://defcoms.eu/blog/threat-hunting
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -122,120 +139,121 @@ blog:
     - <a href="/en/resources/glossary/threat-hunting">Threat Hunting</a>
   date: 2026-10-10
   order: 6
-  title: "Threat hunting: какво е и как се провежда?"
-  summary: Практичен цикъл от хипотеза и telemetry до валидиране, ескалация и подобряване на detections.
+  title: "Threat Hunting: what is and how is conducted?"
+  summary: Practical cycle from hypothesis and telemetry to validation, escalation
+    and improvement of detections.
   image: /images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp
-  imageAlt: Анализ на сигнали и заплахи в среда за киберсигурност
+  imageAlt: Analysis of signals and threats in a cybersecurity environment
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Threat hunting"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: What hunting"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/threat-hunting">Threat hunting</a></span>
         </nav>
         <article>
-            <p class="blog-kicker">Security Operations · Threat Hunting · Анализ</p>
-            <h1>Threat hunting: какво е и как се провежда?</h1>
-            <p class="blog-deck">Threat hunting е проактивно търсене в наличните security данни, водено от въпрос или хипотеза за активност, която може да не е задействала съществуваща детекция. Целта е да се провери дали има основание за разследване и да се подобри видимостта, а не да се обещае откриване на всяка скрита заплаха.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-10">10 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-10">10 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="Анализ на сигнали и заплахи в среда за киберсигурност" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <p class="blog-kicker">Security Operations · Thursday Hunting · Analysis</p>
+            <h1>Threat Hunting: what is and how is conducted?</h1>
+            <p class="blog-deck">Three hunting is a pro-active search in available security data led by a question or hypothesis of activity that may not have triggered an existing detection. The aim is to check whether there is grounds for investigation and to improve visibility, not to promise detection of any hidden threat.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-10">10 October 2026</time> · Updated: <time datetime="2026-10-10">10 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="Analysis of signals and threats in a cybersecurity environment" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> изберете риск или наблюдение, формулирайте проверима хипотеза, определете scope и нужната telemetry, потърсете и валидирайте следи, документирайте резултата и превърнете новите знания в incident escalation, detection или подобрение на покритието.</p>
+            <p class="blog-callout"><strong>In short:</strong> select a risk or observation, formulate a verifiable hypothesis, define a skope and the necessary telemetry, search and validate traces, document the result and convert new knowledge into incident calculation, detection or improvement of coverage.</p>
 
-            <h2>Какво е threat hunting?</h2>
-            <p>Threat hunting е целенасочено проучване на данни от endpoints, identity системи, мрежа, email, cloud или други източници, за да се потърсят признаци на поведение, което заслужава внимание. То може да започне от <a href="/en/resources/glossary/cti">threat intelligence</a>, промяна в средата, резултат от предишен инцидент, видима telemetry gap или въпрос за конкретна техника.</p>
-            <p><a href="/en/resources/glossary/mitre-attack">MITRE ATT&amp;CK</a> е knowledge base от тактики и техники, базирани на наблюдения от реалния свят. Екипите могат да го използват като речник за моделиране на хипотези и търсене, но ATT&amp;CK не е готова заявка, гаранция за покритие или единен threat hunting playbook.</p>
+            <h2>What is death hunting?</h2>
+            <p>Three hunting is a targeted study of data from endpoints, identity systems, network, email, cloud or other sources to seek signs of behavior that deserves attention. It may start at <a href="/en/resources/glossary/cti">threat intelligence</a>, change in the environment resulting from a previous incident, visible telemetry gap or question specific technique.</p>
+            <p><a href="/en/resources/glossary/mitre-attack">MITRE ATT&amp;CK</a> is Knowledge base from tactics and techniques based on sightings from the real world. Teams can use it as a dictionary to model hypotheses and search, but ATT&amp;CK is not a ready request, cover warranty or a single thread hunting playbook.</p>
 
-            <h2>Threat hunting и SOC мониторинг не са едно и също</h2>
+            <h2>Threat hunting and SOC monitoring are not the same</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Дейност</th><th>Как започва</th><th>Типичен фокус</th></tr></thead>
+                    <thead><tr><th>Activity</th><th>How does it start?</th><th>Typical Focus</th></tr></thead>
                     <tbody>
-                        <tr><th>Мониторинг</th><td>Постоянни източници, правила и аларми в договорения scope.</td><td>Обработка на събития и alerts, triage, ескалация и наблюдение на покритието.</td></tr>
-                        <tr><th>Threat hunting</th><td>Въпрос, хипотеза или конкретен риск, който екипът иска да провери в наличните данни.</td><td>Търсене на следи, проверка на контекста и намиране на telemetry или detection gaps.</td></tr>
-                        <tr><th>Incident response</th><td>Подозрение или потвърден инцидент, който изисква координирано управление.</td><td>Оценка, containment, комуникация, отстраняване и възстановяване според плана.</td></tr>
+                        <tr><th>Monitoring</th><td>Permanent sources, rules and alarms in the agreed scoop.</td><td>Events processing and allerts, triage, escalation and coverage monitoring.</td></tr>
+                        <tr><th>Threat hunting</th><td>Question, hypothesis or specific risk that the team wants to check in the available data.</td><td>Search for traces, check the context and find telemetry or detection gaps.</td></tr>
+                        <tr><th>Incident response</th><td>Suspicion or confirmed incident requiring coordinated management.</td><td>Assessment, maintenance, communication, removal and recovery according to plan.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Дейностите могат да се допълват и да се изпълняват от един <a href="/en/resources/glossary/soc">SOC</a> или security екип, но не са взаимозаменяеми. Threat hunt може да е насочен и към проверка на устойчивостта на detections, докато alert triage отговаря на конкретен сигнал.</p>
+            <p>Activities may be complemented and performed by one <a href="/en/resources/glossary/soc">SOC</a> or security team, but not interchangeable. The third hunt may also be aimed at checking the resistance to detections while the allert triage meets a specific signal.</p>
 
-            <h2>Пример: формулирайте проверима хипотеза</h2>
-            <p>Хипотеза: „На администраторски работни станции може да има необичайно изпълнение на скриптове извън очакваните maintenance прозорци, което не е свързано с познатите deployment инструменти.“</p>
-            <p>Преди заявка уточнете какво би подкрепило или отслабило тази хипотеза: кои endpoints са в scope, кой процес/родител и user context са релевантни, какъв период се изследва, кои deployment задачи са легитимни и какви данни са налични. ATT&amp;CK може да помогне при терминологията за техники, но конкретните критерии трябва да отговарят на средата и данните.</p>
+            <h2>Example: formulate a verifiable hypothesis</h2>
+            <p>Hypothesis: On admin workstations there may be an unusual execution of scripts outside the expected maintenance windows, which is not related to the known dployment tools.</p>
+            <p>Before requesting specify what would support or weaken this hypothesis: which endpoints are in scope, which process/parent and user context are relevant, what period is studied, which deployment tasks are legitimate and what data are available. ATT&amp;CK can help with terminology for techniques, but specific criteria must meet the environment and data.</p>
 
-            <h2>Работен цикъл за threat hunt</h2>
+            <h2>Working cycle for the thread hunt</h2>
             <ol>
-                <li><strong>Изберете приоритет.</strong> Тръгнете от риск, threat intelligence, инцидентен lesson learned, подозрителна аномалия или неизвестно покритие.</li>
-                <li><strong>Запишете хипотезата и scope-а.</strong> Определете какво проверявате, кои активи/потребители и период са включени, кой води работата и какво би довело до ескалация.</li>
-                <li><strong>Проверете наличните данни.</strong> Потвърдете източници, времеви обхват, retention, синхронизация на часовници, полета и достъп; документирайте пропуските преди да тълкувате липсата на резултати.</li>
-                <li><strong>Потърсете и обогатете.</strong> Използвайте одобрени заявки и сигнали от endpoint, identity, network, email или cloud системи, когато те са достъпни; добавяйте контекст за активи, owners и известни легитимни промени.</li>
-                <li><strong>Валидирайте кандидатите.</strong> Разгледайте timeline и свързани събития, проверете алтернативни обяснения и отделете наблюдаваните факти от работните хипотези.</li>
-                <li><strong>Определете резултата и следващото действие.</strong> Ескалирайте вероятен инцидент по IR процеса; ако дейността е легитимна, запишете основанието; ако покритието не позволява отговор, посочете нужната telemetry.</li>
-                <li><strong>Подобрете detections и повторете.</strong> При подходящи находки създайте или настройте детекция, добавете тестове, коригирайте logging/coverage и планирайте повторна проверка.</li>
+                <li><strong>Choose priority.</strong> Go from risk, death intelligence, accidental Lesson learned, suspicious anomaly or unknown coverage.</li>
+                <li><strong>Write down the hypothesis and scope.</strong> Determine what you check, which assets/consumers and period are included, who leads the work and what would lead to escalation.</li>
+                <li><strong>Check the available data.</strong> Confirm sources, time range, retention, synchronization of watches, fields and access; document gaps before you interpret the lack of results.</li>
+                <li><strong>Search and enrich.</strong> Use approved requests and signals from endpoint, identity, network, email or cloud systems when available; add context for assets, owners and known legitimate changes.</li>
+                <li><strong>Validate candidates.</strong> Explore timeline and related events, check alternative explanations and separate the observed facts from work hypotheses.</li>
+                <li><strong>Determine the result and the next action.</strong> Escalate a probable incident under the IR process; if the activity is legitimate, save the basis; if the coating does not allow a response, specify the telemetry needed.</li>
+                <li><strong>Improve detections and repeat.</strong> In case of suitable findings, create or set a detection, add tests, correct logging/coverage and plan a recheck.</li>
             </ol>
 
-            <h2>Какви данни могат да помогнат?</h2>
-            <p>Източниците зависят от хипотезата и средата; повече данни не гарантират по-добър резултат, ако контекстът, качеството или обхватът са неясни.</p>
+            <h2>What data can help?</h2>
+            <p>Sources depend on the hypothesis and environment; more data does not guarantee a better result if the context, quality or scope is unclear.</p>
             <ul>
-                <li><strong>Endpoint/<a href="/en/resources/glossary/edr">EDR</a>:</strong> процеси, command-line context, файлови и системни събития и agent health, според конфигурацията.</li>
-                <li><strong>Identity:</strong> authentication, account changes, роли и sign-in събития, когато се логват и са достъпни.</li>
-                <li><strong>Network:</strong> DNS, firewall, proxy или други наблюдения в рамките на наличното покритие и retention.</li>
-                <li><strong>Email и collaboration:</strong> сигнали за съобщения, attachments, URLs и последващи действия, ако инструментите ги предоставят.</li>
-                <li><strong>Cloud и приложения:</strong> control-plane, workload и application logs със съгласуван scope и достъп.</li>
-                <li><strong>Asset/configuration inventory:</strong> owners, критичност, роли и базова линия, които помагат да се различат очаквани промени от аномалии.</li>
+                <li><strong>Endpoint/<a href="/en/resources/glossary/edr">EDR</a>:</strong> processes, command-line content, file and system events and agent health, according to configuration.</li>
+                <li><strong>Identity:</strong> Authentication, account changes, roles and sign-in events when logged and available.</li>
+                <li><strong>Network:</strong> DNS, firewall, proxy or other observations within available coverage and retention.</li>
+                <li><strong>Email and collaboration:</strong> messages, attachments, URLs and follow-up if the instruments provide them.</li>
+                <li><strong>Cloud and Annexes:</strong> control-plane, workload and application logs with a coherent scale and access.</li>
+                <li><strong>Asset/configuration inventory:</strong> Owners, criticality, roles and baselines that help distinguish expected changes from anomalies.</li>
             </ul>
-            <p>Работете само с данни, до които организацията има право на достъп, и спазвайте вътрешните правила за privacy, retention и least privilege. Hunting заявките трябва да са scoped, документирани и пропорционални на конкретната цел.</p>
+            <p>Work only with data to which the organization is entitled to access, and follow the internal rules for privacy, retention and least privatege. Hunting requests must be scoped, documented and proportionate to the specific objective.</p>
 
-            <h2>Как да оцените резултата?</h2>
-            <p>Не измервайте качеството само с броя „намерени заплахи“. Полезни сигнали са колко хипотези са проверени, кои критични източници са липсвали, колко кандидат-събития са валидирани, какви detections или logging подобрения са внедрени и дали повторната проверка потвърждава промяната.</p>
-            <p>Записвайте обхвата, времевия период, заявките или логиката на търсене, източниците, ограниченията, наблюдаваните факти, заключенията и действията. Така резултатът може да бъде повторен и прегледан от друг анализатор.</p>
+            <h2>How to evaluate the result?</h2>
+            <p>Do not measure quality with the number of threats found. Useful signals are how many hypotheses have been checked, which critical sources have been missing, how many candidate events have been validated, what detections or logging improvements have been implemented and whether the re-check confirms the change.</p>
+            <p>Record the scope, time period, requests or search logic, sources, limitations, observed facts, conclusions and actions. Thus, the result can be repeated and reviewed by another analyst.</p>
 
-            <h2>Ограничения и чести грешки</h2>
+            <h2>Restrictions and frequent errors</h2>
             <ul>
-                <li><strong>Липса на telemetry:</strong> неоткрит резултат не доказва отсъствие на активност, ако нужните събития не се събират или retention периодът е изтекъл.</li>
-                <li><strong>Неясна хипотеза:</strong> твърде широко „потърси нещо подозрително“ трудно се проверява и документира.</li>
-                <li><strong>Потвърждаващо търсене:</strong> избиране само на данни, които подкрепят първоначалната версия, без проверка на легитимни алтернативи.</li>
-                <li><strong>Объркване между факт и извод:</strong> корелация или единичен индикатор сами по себе си не доказват компрометиране.</li>
-                <li><strong>Действия извън процеса:</strong> hunting не дава автоматично разрешение за изолиране, блокиране на акаунт или промяна в production.</li>
-                <li><strong>Липса на feedback:</strong> заключението не се превръща в detection, telemetry improvement или инцидентна ескалация.</li>
+                <li><strong>Lack of telemetry:</strong> an undiscovered result does not demonstrate lack of activity if the required events are not collected or retention period has expired.</li>
+                <li><strong>Unknown hypothesis:</strong> Too wide a search for something suspicious is hard to verify and document.</li>
+                <li><strong>Confirmed search:</strong> only data selection supporting the original version without checking legitimate alternatives.</li>
+                <li><strong>Confusion between fact and conclusion:</strong> The correlation or single indicator itself does not demonstrate any compromise.</li>
+                <li><strong>Actions outside the process:</strong> Hunting does not automatically give permission to isolate, block an account or change to a product.</li>
+                <li><strong>Lack of feedback:</strong> The conclusion does not become a detection, telemetry improvement or accidental escalation.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво е threat hunting?</h3>
-            <p>Threat hunting е проактивно и хипотезно изследване на налични security данни за признаци на подозрителна активност, която може да не е довела до alert. То допълва, но не заменя мониторинга и incident response.</p>
-            <h3>Threat hunting същото ли е като SOC мониторинг?</h3>
-            <p>Не. Мониторингът обичайно обработва събития и alerts според постоянни правила и покритие; hunting е ограничено проучване, водено от конкретен въпрос или хипотеза. Екип може да извършва и двете дейности.</p>
-            <h3>Какво е нужно, за да започне threat hunt?</h3>
-            <p>Нужни са ясен scope и хипотеза, отговорник, подходящо запазена и достъпна telemetry, инструменти за заявка и процес за ескалация, ако се открие вероятен инцидент.</p>
-            <h3>Ако hunt не намери заплаха, значи ли че няма компрометиране?</h3>
-            <p>Не. Резултатът важи за зададения scope, период и налични данни. Липсваща telemetry, retention ограничения или неизвестни поведения могат да оставят слепи петна.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What is death hunting?</h3>
+            <p>Three hunting is a pro-active and hypothetical study of available security data for signs of suspicious activity that may not have led to alert. It complements but does not replace monitoring and incident response.</p>
+            <h3>Is it the same as SOC monitoring?</h3>
+            <p>No. Monitoring usually processes events and alerts according to constant rules and coverage; hunting is a limited study led by a particular question or hypothesis. A team can perform both activities.</p>
+            <h3>What does it take to start a death hunt?</h3>
+            <p>A clear scope and hypothesis, responsible, appropriately preserved and accessible telemetry, request tools and escalation process are needed if a possible incident is detected.</p>
+            <h3>If Hunt doesn't find a threat, does that mean there's no compromise?</h3>
+            <p>No. The result applies to the specified scale, period and available data. Missing telemetry, retention restrictions or unknown behaviors may leave blind spots.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-edr">Какво е EDR? Endpoint Detection and Response</a></li>
-                <li><a href="/en/blog/what-is-xdr">Какво е XDR? Extended Detection and Response</a></li>
-                <li><a href="/en/blog/what-is-soc">Какво е SOC? Мониторинг, анализ и реакция</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/blog/how-soc-detects-ransomware">Как SOC открива ransomware? Ранни сигнали и реакция</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/what-is-edr">What's an EDR? Endpoint Determination and Response</a></li>
+                <li><a href="/en/blog/what-is-xdr">What's an XDR? Advanced Determination and Response</a></li>
+                <li><a href="/en/blog/what-is-soc">What's SOC? Monitoring, analysis and reaction</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/blog/how-soc-detects-ransomware">How does SOC detect ransomware? Early signals and reaction</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://attack.mitre.org/" target="_blank" rel="noopener noreferrer">MITRE ATT&amp;CK — knowledge base of adversary tactics and techniques</a></li>
-                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 — incident response в контекста на cybersecurity risk management</a></li>
+                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Свържете наблюденията с процес за действие</h2>
-                <p>Определете приоритетните източници, собствениците на сигналите и пътя за ескалация при вероятен инцидент.</p>
-                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC мониторинг</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Connect observations to an action process</h2>
+                <p>Identify the priority sources, owners of the signals and route of escalation in a possible incident.</p>
+                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC monitoring</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

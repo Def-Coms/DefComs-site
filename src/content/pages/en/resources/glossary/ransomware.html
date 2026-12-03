@@ -2,43 +2,62 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: Ransomware — определение | Речник по киберсигурност | DefComs
-description: Ransomware криптира данните на жертвата и изисква откуп за декриптиране; съвременните атаки включват и изтичане на данни и заплаха за публикуване.
+title: "Ransomware "
+description: Ransomware encrypted the victim's data and required a ransom for
+  decryption; modern attacks also include data leaking and a threat to
+  publication.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: Ransomware — Речник по киберсигурност | DefComs
+ogTitle: "Ransomware "
 card:
   list: glossary
   order: 6
-  title: Ransomware (Зловреден софтуер за изнудване)
-  text: <strong>Дефиниция:</strong> Вид зловреден софтуер, който криптира данните на жертвата и изисква откуп за предоставяне на ключ за декриптиране.
-  cta: Пълна дефиниция за Ransomware →
+  title: Ransomware
+  text: <strong>Definition:</strong> A type of malware that encrypted the victim's
+    data and required a ransom to provide a decryption key.
+  cta: Full definition of Ransomware →
 term:
-  name: Ransomware (зловреден софтуер за изнудване)
+  name: Ransomware
   short: Ransomware
-  badge: Заплаха
-  subtitle: Криптираща зловредна програма за изнудване — и как се предотвратява и как се оцелява без плащане.
-  definition: Ransomware е вид зловреден софтуер, който криптира данните на жертвата и изисква плащане за предоставяне на ключ за декриптиране. Съвременните атаки често добавят и извличане на данни със заплаха за публикуване (двойно изнудване).
-  importance: "Ransomware е сред най-скъпите и най-честите киберинциденти: спира операции, застрашава данни и създава регулаторни и репутационни рискове. Плащането не гарантира възстановяване и насърчава бъдещи атаки, затова защитата и възстановяването са по-важни от „откупа“."
-  how: Атаката обикновено влиза чрез фишинг, експлойтирана уязвимост или компрометиран отдалечен достъп, след което се движи странично, повишава привилегиите, криптира файлове и изключва backup, преди да остави съобщение с изнудване.
-  example: Фирма получава имейл с „фактура“, който изпълнява скрипт; ransomware криптира файловото хранилище. Възстановяването става от последното независимо, тествано копие, без плащане, а EDR и SOC са събрали доказателства за произхода.
+  badge: Threat
+  subtitle: A cryptic malware blackmail program and how to prevent and survive
+    without payment.
+  definition: Ransomware is a type of malware that encrypted the victim's data and
+    requires payment for providing a decryption key. Modern attacks often add
+    data extraction with a threat to publication (double blackmail).
+  importance: "Ransomware is among the most expensive and frequent
+    cyber-accidents: it stops operations, endangers data and creates regulatory
+    and reputational risks. The payment does not guarantee recovery and
+    encourages future attacks, so protection and recovery are more important
+    than the ransom."
+  how: The attack usually enters through phishing, exploitative vulnerability or
+    compromised remote access, then moves sideways, increases privileges,
+    encryption files and shuts down backup before leaving a blackmail message.
+  example: A company receives an e-mail with a  The refund comes from the last
+    independent, tested copy, without payment, and EDR and SOC have collected
+    evidence of origin.
   risks:
-    - Липсата на независими копия (изключени или незаменяеми backup) означава, че те също се криптират заедно с активните данни.
-    - Неупражненото възстановяване удължава престоя — „имам backup“ не означава „мога да рестартирам“.
-    - Плащането не гарантира декриптиране и увеличава риска от повторно изнудване.
+    - The absence of independent copies (excluding or non-replaceable backup)
+      means that they are also encrypted together with active data.
+    - "The non-exercised recovery prolongs the stay "
+    - Payment does not guarantee decryption and increases the risk of repeated
+      blackmail.
   practices:
-    - Прилагайте правило 3-2-1 за backup с поне едно копие извън мрежата или незаменяемо и с редовни тестове за връщане.
-    - "Закривайте векторите: MFA, кръпки, ограничен отдалечен достъп, EDR и намалени привилегии."
-    - Имайте документиран план за реакция при инцидент и ясно обозначена отговорност.
+    - Apply rule 3-2-1 for backup with at least one copy outside the network or
+      non-replaceable and regular return tests.
+    - "Close vectors: MFA, patches, limited remote access, EDR and reduced
+      privileges."
+    - Have a documented incident response plan and clearly identified
+      responsibility.
   related:
-    - text: Какво е ransomware?
+    - text: What is ransomware?
       href: /blog/what-is-ransomware
-    - text: Как работи ransomware
+    - text: How ransomware works
       href: /blog/how-ransomware-works
-    - text: Защита от ransomware
+    - text: Protection from ransomware
       href: /services/ransomware-protection
-    - text: Правилото 3-2-1 за backup
+    - text: The 3-2-1 backup rule.
       href: /blog/3-2-1-backup
   sources:
     - text: CISA — StopRansomware

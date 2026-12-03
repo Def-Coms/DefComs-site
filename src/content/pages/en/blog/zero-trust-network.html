@@ -1,12 +1,16 @@
 ---
 lastmod: 2026-10-09
-title: "Zero Trust Network: сегментация и достъп до ресурси | DefComs"
-description: Как Zero Trust Network ограничава достъпа до приложения и workloads чрез сегментация, identity-aware политики и наблюдение, без да се свежда до VPN или firewall.
+title: "Zero Trust Network: segmenting and access to resources "
+description: How Zero Trust Network restricts access to applications and
+  workloads by segmenting, identity-ware policies and monitoring without
+  narrowing it down to VPN or firewall.
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
-imageAlt: Защита на мрежовия достъп до приложения и бизнес ресурси
-ogDescription: "Network слоя на Zero Trust: картографиране на потоците, segmentation, enforcement points, наблюдение и поетапно внедряване."
-twitterDescription: Практически модел за ограничаване и наблюдение на мрежовия достъп в Zero Trust среда.
+imageAlt: Protection of network access to applications and business resources
+ogDescription: "Network layer of Zero Trust: mapping streams, segmentation,
+  activation points, monitoring and phased deployment."
+twitterDescription: Practical model for limiting and monitoring network access
+  in Zero Trust environment.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -20,12 +24,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/zero-trust-network#webpage
         url: https://defcoms.eu/blog/zero-trust-network
-        name: "Zero Trust Network: сегментация и контрол на достъпа"
-        inLanguage: bg
+        name: "Zero Trust Network: segmenting and access control"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -34,18 +38,20 @@ schema:
           "@id": https://defcoms.eu/blog/zero-trust-network#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/zero-trust-network#article
-        headline: "Zero Trust Network: сегментация и достъп до ресурси"
-        description: Разглежда network слоя на Zero Trust чрез карта на комуникационните потоци, сегментация, policy enforcement points, наблюдение и поетапно внедряване.
+        headline: "Zero Trust Network: segmenting and access to resources"
+        description: Considers the network layers of Zero Trust through a map of
+          communication flows, segmentation, policy enforcement points,
+          monitoring and phased deployment.
         image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/zero-trust-network#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -57,41 +63,50 @@ schema:
         "@id": https://defcoms.eu/blog/zero-trust-network#faq
         mainEntity:
           - "@type": Question
-            name: Zero Trust Network същото ли е като Zero Trust Architecture?
+            name: Is Zero Trust Network the same as Zero Trust Architecture?
             acceptedAnswer:
               "@type": Answer
-              text: Не точно. Zero Trust Network описва мрежовите контроли и комуникационните пътища в по-широка Zero Trust Architecture, която обхваща и идентичности, приложения, устройства, политики и данни.
+              text: Not exactly. Zero Trust Network describes network controls and
+                communication routes in a wider Zero Trust Architecture, which
+                also covers identities, applications, devices, policies and
+                data.
           - "@type": Question
-            name: Достатъчна ли е мрежовата сегментация за Zero Trust?
+            name: Is the network segmenting enough for Zero Trust?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Сегментацията може да ограничи пътищата и обхвата на достъп, но трябва да се свърже с identity-aware политики, управление на устройства, ресурсни права и наблюдение.
+              text: No. Segmentation can limit the roads and access range, but must be linked
+                to identity-aware policies, device management, resource rights
+                and monitoring.
           - "@type": Question
-            name: Zero Trust Network премахва ли нуждата от VPN?
+            name: Does Zero Trust Network eliminate the need for VPN?
             acceptedAnswer:
               "@type": Answer
-              text: Не непременно. VPN може да осигурява криптиран транспорт, но не определя самостоятелно кой има достъп до конкретен ресурс и при какви условия.
+              text: Not necessarily. VPN can provide encrypted transport but does not
+                independently determine who has access to a specific resource
+                and under what conditions.
           - "@type": Question
-            name: Как се прилага Zero Trust в legacy или OT среда?
+            name: How is Zero Trust used in legacy or OT environment?
             acceptedAnswer:
               "@type": Answer
-              text: Започнете с видимост, карта на зависимостите и ограничен пилот. Промените по legacy/OT сегменти изискват оценка на наличността, безопасността, съвместимостта и одобрение от собствениците на процесите.
+              text: Start with visibility, a map of addictions and a limited pilot. Changes in
+                legacy/OT segments require an assessment of availability,
+                safety, compatibility and approval by process owners.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/zero-trust-network#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Zero Trust Network
             item: https://defcoms.eu/blog/zero-trust-network
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -120,104 +135,104 @@ blog:
     - Network access
   date: 2026-10-09
   order: 16
-  title: "Zero Trust Network: мрежова сегментация и достъп до ресурси"
-  summary: Как се картографират потоците и прилагат сегментация, enforcement точки и наблюдение.
+  title: "Zero Trust Network: network segmenting and access to resources"
+  summary: How to map flows and apply segmentation, enforcement points and observation.
   image: /images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B2_%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D0%B0%D0%BB%D0%BD%D0%B0%D1%82%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%B0.webp
-  imageAlt: Zero Trust network контролира достъпа до мрежови ресурси
+  imageAlt: Zero Trust network controls access to network resources
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Zero Trust Network"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Zero Trust Network"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/zero-trust">Zero Trust</a> Network</span>
         </nav>
         <article>
             <p class="blog-kicker">Zero Trust · Network access · Segmentation</p>
-            <h1>Zero Trust Network: мрежова сегментация и достъп до ресурси</h1>
-            <p class="blog-deck">Zero Trust Network описва мрежовия слой на по-широка Zero Trust архитектура: кой може да комуникира с кой ресурс, по какъв път и при какви условия. Целта е да се ограничи доверието, което иначе може да следва само от вътрешна мрежова позиция, и да се намалят ненужните пътища между системите.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Мрежов достъп до приложения и ресурси с контекстни проверки и сегментация" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>Zero Trust Network: network segmenting and access to resources</h1>
+            <p class="blog-deck">Zero Trust Network describes the network layer of wider Zero Trust architecture: who can communicate with which resource, what path and under what conditions. The aim is to limit trust that can otherwise only be followed by an internal network position and reduce unnecessary pathways between systems.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Network access to applications and resources with context check and segmentation" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> Zero Trust Network не означава просто повече VLAN-и, нов firewall или задължително премахване на VPN. Това е целенасочено контролиране на комуникационните пътища към ресурси, съчетано с identity, device posture, policy enforcement и наблюдение. Сегментацията е един възможен контрол, не цялата архитектура.</p>
+            <p class="blog-callout"><strong>In short:</strong> Zero Trust Network does not just mean more VLANs, new firewall or mandatory removal of VPN. This is targeted control of communication pathways to resources combined with identity, device posture, policy enforcement and surveillance. Segmentation is one possible control, not the whole architecture.</p>
 
-            <h2>Какво покрива мрежовият слой?</h2>
-            <p>Мрежовите контроли определят кои пътища са възможни между потребителски устройства, администраторски среди, workloads и приложения. В Zero Trust дизайн те подпомагат достъпа до ресурс, вместо да приемат, че достижимостта от „вътрешната мрежа“ сама по себе си означава разрешение.</p>
-            <p>Това може да включва идентифициране на ресурси и комуникационни зависимости, ограничаване на ненужния east-west трафик, отделяне на management plane, контролирани access gateways и логване на позволени/отказани опити. Конкретната комбинация зависи от това къде са ресурсите и кои технически точки могат надеждно да прилагат политиките.</p>
+            <h2>What covers the web layer?</h2>
+            <p>Network controls determine which roads are possible between user devices, admin environments, workloads and applications. In Zero Trust design, they support access to resource rather than accept that reachability from the internal network is an authorisation.</p>
+            <p>This may include identifying resources and communication dependencies, limiting unnecessary east-west traffic, separation of management plane, controlled access gateways and login of allowed/disabled attempts. The specific combination depends on where resources are and which technical points can safely implement policies.</p>
 
-            <h2>Сегментация е полезна, но не е достатъчна</h2>
-            <p>Сегментацията разделя мрежа или workloads на по-малки области и ограничава кои системи могат да комуникират. Това може да затрудни ненужното странично придвижване и да намали обхвата на грешка или компрометиране. Zero Trust добавя въпросите кой/какво отправя заявката, кой ресурс е поискан и при какви условия политиката трябва да я разреши.</p>
+            <h2>Segmentation is useful, but not enough</h2>
+            <p>Segmentation divides network or workloads into smaller areas and limits which systems can communicate. This may hinder unnecessary lateral movement and reduce the scope of error or compromise. Zero Trust adds the questions who/what makes the request, which resource is requested and under what conditions the policy should resolve it.</p>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Подход</th><th>Основен принос</th><th>Какво самостоятелно не доказва</th></tr></thead>
+                    <thead><tr><th>Approach</th><th>Main contribution</th><th>What does not self-prove</th></tr></thead>
                     <tbody>
-                        <tr><th>VLAN/firewall zones</th><td>Разделят адресни пространства и задават правила между зони.</td><td>Че потребителят или workload-ът е идентифициран или разрешен за конкретното приложение.</td></tr>
-                        <tr><th>Microsegmentation</th><td>Ограничава комуникацията между избрани workloads/системи по по-фини правила.</td><td>Че са покрити всички ресурси, identities, device signals или бизнес контексти.</td></tr>
-                        <tr><th>VPN</th><td>Може да осигурява криптиран транспорт и контролиран отдалечен път.</td><td>Че след свързване достъпът е ограничен само до нужния ресурс и остава подходящ при промяна на риска.</td></tr>
-                        <tr><th>Identity-aware access proxy/gateway</th><td>Може да посредничи достъп до приложения и да прилага identity/context политика.</td><td>Че други пътища, service-to-service комуникация и локални мрежови потоци също са защитени.</td></tr>
+                        <tr><th>VLAN/firewall zones</th><td>They divide address spaces and lay down rules between zones.</td><td>That the user or workload has been identified or authorised for the specific application.</td></tr>
+                        <tr><th>Microsegmentation</th><td>Limits communication between selected workloads/systems under finer rules.</td><td>That all resources, identities, device signals or business contexts were covered.</td></tr>
+                        <tr><th>VPN</th><td>It can provide encrypted transport and a controlled remote route.</td><td>That access is limited to the necessary resource after connection and remains suitable when changing the risk.</td></tr>
+                        <tr><th>Identity-aware access proxy/gateway</th><td>It can mediate access to applications and implement identity/text policy.</td><td>That other roads, service-to-service communication and local network flows are also protected.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Тези механизми могат да се комбинират. Сравнението не е избор на една технология за всички случаи; то помага да се види кои пътища и решения остават извън покритието.</p>
+            <p>These mechanisms can be combined. The comparison is not a single choice of technology for all cases; it helps to see which roads and solutions remain outside the coverage.</p>
 
-            <h2>Как се проектира мрежовият достъп?</h2>
+            <h2>How is network access designed?</h2>
             <ol>
-                <li><strong>Открийте ресурсите и потоците.</strong> Съберете inventory на приложения, устройства, workloads и зависимости; проверете кои потоци са реално нужни.</li>
-                <li><strong>Определете границите и собствениците.</strong> Свържете ресурсите с бизнес услуга, критичност, собственик, данни и очаквани роли.</li>
-                <li><strong>Задайте policy по ресурс.</strong> Опишете субект, действие, ресурс и наличните identity/device/context сигнали; не използвайте мрежов адрес като единствен критерий за доверие.</li>
-                <li><strong>Изберете enforcement точки.</strong> Те могат да са host/workload controls, gateways, proxies, network controls или cloud-native политики според потока и платформата.</li>
-                <li><strong>Пилотирайте с наблюдение.</strong> Започнете с ограничен ресурсен обхват; регистрирайте legitimate flows и блокиранията, уточнете нужните изключения и тествайте отказите.</li>
-                <li><strong>Разширявайте и преглеждайте.</strong> Добавяйте сегменти и приложения постепенно, проверявайте policy drift, неизползвани правила, bypass paths и ефекта върху оперативните услуги.</li>
+                <li><strong>Find the resources and streams.</strong> Collect inventory of applications, devices, workloads and dependencies; check which streams are really needed.</li>
+                <li><strong>Define boundaries and owners.</strong> Connect resources to business service, criticality, owner, data and expected roles.</li>
+                <li><strong>Set a policy by resource.</strong> Describe subject, action, resource and available identity/device/text signals; do not use a network address as the only trust criterion.</li>
+                <li><strong>Select Enforcement Points.</strong> They may be host/workload controls, gateways, proxies, network controls or cloud-native policies according to flow and platform.</li>
+                <li><strong>Pilot with surveillance.</strong> Start with a limited resource range; register legitmate flows and blockings, specify the required exceptions and test the refusals.</li>
+                <li><strong>Extend and review.</strong> Add segments and applications gradually, check policy drift, unused rules, bypass paths and effect on operational services.</li>
             </ol>
 
-            <h2>Планирайте внимателно за legacy и OT</h2>
-            <p>В наследени или индустриални среди активите може да не поддържат модерни identity агенти или криптирани протоколи, а прекъсване на комуникация може да засегне процеси и безопасност. Първо документирайте зависимости, owners и ограничения; после тествайте в подходяща среда и съгласувайте промяната със собствениците на системите. Не прилагайте blanket deny правила без валидиране на необходимите потоци и аварийни процедури.</p>
-            <p>Когато директна интеграция не е възможна, може да се използват компенсиращи мрежови контроли и мониторинг, описани като ограничения и план за постепенно подобрение. Изключенията трябва да са ограничени, одобрени, логвани и периодично преглеждани.</p>
+            <h2>Plan carefully for legacy and OT</h2>
+            <p>In inherited or industrial environments, assets may not support modern identity agents or encrypted protocols, and interruption of communication may affect processes and safety. First document dependencies, owners and limitations; then test in an appropriate environment and coordinate change with system owners. Do not apply Blanket deny rules without validating the required flows and emergency procedures.</p>
+            <p>Where direct integration is not possible, compensation network controls and monitoring described as restrictions and a plan for gradual improvement may be used. The exemptions shall be limited, approved, logged and periodically reviewed.</p>
 
-            <h2>Как да измервате напредъка?</h2>
+            <h2>How to measure progress?</h2>
             <ul>
-                <li>дял на критичните приложения и потоци с известен owner и актуална карта на зависимостите;</li>
-                <li>пътища към ресурси, които вече минават през определени enforcement точки;</li>
-                <li>неизползвани или прекомерно широки правила и отворени exception-и;</li>
-                <li>видимост върху отказани заявки, policy changes и загуба на telemetry;</li>
-                <li>резултати от контролирани тестове за валидни и невалидни access paths;</li>
-                <li>оперативни откази, latency и service impact след промяна на политиките.</li>
+                <li>a share of critical applications and flows with a known owner and an up-to-date dependent card;</li>
+                <li>roads to resources that are already going through certain technologies points;</li>
+                <li>unused or excessively broad rules and open exclusions;</li>
+                <li>visibility on rejected requests, policy changes and loss of telemetry;</li>
+                <li>results of controlled tests for valid and invalid access paths;</li>
+                <li>operational failures, latency and service impact after policy change.</li>
             </ul>
-            <p>Метриките трябва да показват реално покритие и риск, не само брой внедрени сегменти или закупени продукти. Измервайте и изключенията, слепите зони и оперативното въздействие.</p>
+            <p>Metrics must show real coverage and risk, not only number of embedded segments or purchased products. Measure exceptions, blind areas and operational impact.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Zero Trust Network същото ли е като Zero Trust Architecture?</h3>
-            <p>Не точно. Zero Trust Network описва мрежовите контроли и комуникационните пътища в по-широка архитектура, която обхваща и идентичности, приложения, устройства, политики и данни.</p>
-            <h3>Достатъчна ли е мрежовата сегментация за Zero Trust?</h3>
-            <p>Не. Сегментацията може да ограничи пътищата и обхвата на достъп, но трябва да се свърже с identity-aware политики, управление на устройства, ресурсни права и наблюдение.</p>
-            <h3>Zero Trust Network премахва ли нуждата от VPN?</h3>
-            <p>Не непременно. VPN може да осигурява криптиран транспорт, но не определя самостоятелно кой има достъп до конкретен ресурс и при какви условия.</p>
-            <h3>Как се прилага Zero Trust в legacy или OT среда?</h3>
-            <p>Започнете с видимост, карта на зависимостите и ограничен пилот. Промените по legacy/OT сегменти изискват оценка на наличността, безопасността, съвместимостта и одобрение от собствениците на процесите.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Is Zero Trust Network the same as Zero Trust Architecture?</h3>
+            <p>Not exactly. Zero Trust Network describes network controls and communication pathways in a wider architecture that also covers identities, applications, devices, policies and data.</p>
+            <h3>Is the network segmenting enough for Zero Trust?</h3>
+            <p>No. Segmentation can limit the roads and access range, but must be linked to identity-aware policies, device management, resource rights and monitoring.</p>
+            <h3>Does Zero Trust Network eliminate the need for VPN?</h3>
+            <p>Not necessarily. VPN can provide encrypted transport but does not independently determine who has access to a specific resource and under what conditions.</p>
+            <h3>How is Zero Trust used in legacy or OT environment?</h3>
+            <p>Start with visibility, a map of addictions and a limited pilot. Changes in legacy/OT segments require an assessment of availability, safety, compatibility and approval by process owners.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-              <li><a href="/en/blog/zero-trust-vs-vpn">Zero Trust vs VPN: разлики, избор и съвместна употреба</a></li>
-                <li><a href="/en/blog/what-is-zero-trust">Какво е Zero Trust? Принципи и практическо приложение</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust Architecture: компоненти и поток на достъп</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust архитектура и внедряване на DefComs</a></li>
+              <li><a href="/en/blog/zero-trust-vs-vpn">Zero Trust vs VPN: differences, choice and joint use</a></li>
+                <li><a href="/en/blog/what-is-zero-trust">What's Zero Trust? Principles and practical application</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust Architecture: components and access flow</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust architecture and implementation of DefComs</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207 — Zero Trust Architecture</a></li>
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/a/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207A — Zero Trust access control in cloud-native, multi-cloud environments</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Планирайте network контроли около ресурсите</h2>
-                <p>Картографирайте потоците, собствениците и enforcement точките преди разширяване на сегментацията.</p>
-                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust анализ</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Plan network controls around resources</h2>
+                <p>Map the streams, owners and enforcement points before expansion of the segmentation.</p>
+                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust Analysis</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

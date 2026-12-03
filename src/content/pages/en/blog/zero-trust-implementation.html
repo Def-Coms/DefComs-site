@@ -1,13 +1,18 @@
 ---
 lastmod: 2026-10-09
-title: "Zero Trust implementation: поетапен план за внедряване | DefComs"
-description: "Практичен Zero Trust implementation roadmap: инвентар, protect surface, политики, пилот, постепенно разширяване и измерване според риска и NIST SP 800-207."
+title: "Zero Trust implementation: step-by-step implementation plan "
+description: "Practical Zero Trust implementation roadmap: inventory, protection
+  surface, policies, pilot, gradual expansion and risk measurement and NIST SP
+  800-207."
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
-imageAlt: Защита на бизнес ресурси чрез поетапно внедряване на Zero Trust контроли
-ogDescription: "Стъпки за риск-базирано Zero Trust внедряване: активи, identities, политики, пилот, разширяване и измерване."
-twitterTitle: "Zero Trust implementation: поетапно внедряване | DefComs"
-twitterDescription: Практична рамка за планиране, пилотиране и измерване на Zero Trust инициативи.
+imageAlt: Protection of business resources through the phased deployment of Zero
+  Trust controls
+ogDescription: "Risk-based steps Zero Trust deployment: assets, identities,
+  policies, pilot, expansion and measurement."
+twitterTitle: "Zero Trust implementation: "
+twitterDescription: Practical framework for planning, piloting and measuring
+  Zero Trust initiatives.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +26,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/zero-trust-implementation#webpage
         url: https://defcoms.eu/blog/zero-trust-implementation
-        name: "Zero Trust implementation: поетапен план за внедряване"
-        inLanguage: bg
+        name: "Zero Trust implementation: phased implementation plan"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +40,20 @@ schema:
           "@id": https://defcoms.eu/blog/zero-trust-implementation#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/zero-trust-implementation#article
-        headline: "Zero Trust implementation: поетапен план за внедряване"
-        description: Практична рамка за внедряване на Zero Trust чрез инвентаризация, определяне на protect surface, политики за достъп, пилот, постепенно разширяване и измерване.
+        headline: "Zero Trust implementation: phased implementation plan"
+        description: Practical framework for the introduction of Zero Trust through
+          inventory, identifying protection surface, access policies, pilot,
+          progressive expansion and measurement.
         image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/zero-trust-implementation#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -58,41 +65,49 @@ schema:
         "@id": https://defcoms.eu/blog/zero-trust-implementation#faq
         mainEntity:
           - "@type": Question
-            name: Има ли един правилен ред за Zero Trust внедряване?
+            name: Is there a correct line for Zero Trust implementation?
             acceptedAnswer:
               "@type": Answer
-              text: Не. NIST SP 800-207 описва принципи и архитектурни модели, а подходящият ред зависи от protect surface, рисковете, наличните технологии и оперативните зависимости.
+              text: No. NIST SP 800-207 describes principles and architectural models, and the
+                appropriate order depends on protection surface, risks,
+                available technologies and operational dependencies.
           - "@type": Question
-            name: Трябва ли да внедрим Zero Trust наведнъж?
+            name: Should we insert Zero Trust at once?
             acceptedAnswer:
               "@type": Answer
-              text: Обикновено е по-управляемо да се започне с ограничен ресурсен обхват, да се тества реалното поведение и после контролите да се разширяват поетапно.
+              text: It is usually more manageable to start with a limited resource range, test
+                real behavior and then expand controls gradually.
           - "@type": Question
-            name: Как да измерим напредъка?
+            name: How to measure progress?
             acceptedAnswer:
               "@type": Answer
-              text: Измервайте покритие на критични ресурси и access paths, актуалност на identities и signals, обхват на exceptions, наблюдаемост, успешни/отказани тестове и operational impact. Изберете метрики спрямо целите и началното състояние.
+              text: Measure coverage of critical resources and access paths, up-to-date
+                identities and signals, scope of observations, observation,
+                successful/disabled tests and operational impact. Select metrics
+                relative to targets and initial state.
           - "@type": Question
-            name: Нужен ли е специален Zero Trust продукт?
+            name: Does a special Zero Trust product need?
             acceptedAnswer:
               "@type": Answer
-              text: Не непременно. Zero Trust е архитектурен подход, който може да използва съществуващи или нови identity, endpoint, network, cloud и monitoring контроли, ако те работят заедно според политика.
+              text: Not necessarily. Zero Trust is an architectural approach that can use
+                existing or new identity, endpoint, network, cloud and
+                monitoring controls if they work together according to policy.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/zero-trust-implementation#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Zero Trust implementation
             item: https://defcoms.eu/blog/zero-trust-implementation
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -121,140 +136,141 @@ blog:
     - Implementation
   date: 2026-10-09
   order: 14
-  title: "Zero Trust implementation: поетапен план за внедряване"
-  summary: От инвентар и protect surface до пилот, постепенно разширяване и измерване на резултатите.
+  title: "Zero Trust implementation: phased implementation plan"
+  summary: From inventory and protection surface to pilot, gradually expanding and
+    measuring results.
   image: /images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0_%D0%BA%D0%B0%D1%82%D0%BE_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F.webp
-  imageAlt: Планиране на защитата около бизнес ресурси и достъп
+  imageAlt: Planning of protection around business resources and access
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Zero Trust implementation"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Zero Trust implementation"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/zero-trust">Zero Trust</a> implementation</span>
         </nav>
         <article>
             <p class="blog-kicker">Zero Trust · Implementation · Roadmap</p>
-            <h1>Zero Trust implementation: поетапен план за внедряване</h1>
-            <p class="blog-deck">Zero Trust внедряването е промяна в начина, по който организацията описва ресурси, взема решения за достъп и проверява дали политиките работят. Започнете от критичен бизнес поток и доказуем риск, после разширявайте обхвата постепенно. Няма задължителен универсален ред или един продукт, който самостоятелно реализира целия модел.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Планиране на Zero Trust контролите около бизнес ресурси и потребители" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>Zero Trust implementation: phased implementation plan</h1>
+            <p class="blog-deck">Zero Trust deployment is a change in how the organization describes resources, makes access decisions and checks that policies work. Start with a critical business stream and a proven risk, then expand the range gradually. There is no mandatory universal order or one product that independently realizes the whole model.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Planning of Zero Trust controls around business resources and users" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Кратък план:</strong> разберете кои ресурси и потоци да защитите, опишете текущото състояние и зависимости, задайте целеви access policies, пилотирайте върху ограничен обхват, измерете резултата и разширявайте след корекции. Поредността по-долу е практична отправна точка, не нормативно изискване или единствен NIST метод.</p>
+            <p class="blog-callout"><strong>Short plan:</strong> Find out which resources and streams to protect, describe current state and dependencies, set target access policies, pilot over limited scope, measure the result and expand after adjustments. The order below is a practical starting point, non-requirement or only NIST method.</p>
 
-            <h2>1. Определете целта и отговорните собственици</h2>
-            <p>Започнете с конкретен риск или бизнес цел: например ограничаване на достъпа до административен интерфейс, контрол на външен достъп до приложение или отделяне на критичен workload. Назначете собственици от security, IT, identity, network, application и бизнес екипите; уточнете кой може да одобрява политики, изключения и прекъсване на услуги.</p>
+            <h2>1. Determine the target and the responsible owners</h2>
+            <p>Start with a specific risk or business goal: e.g. limiting access to an administrative interface, controlling external access to an application or separating a critical workload. Hire owners from security, IT, identity, network, application and business teams; specify who can approve policies, exceptions and interruption of services.</p>
             <ul>
-                <li>Изберете резултат, който може да се провери, вместо обща цел „да внедрим Zero Trust“.</li>
-                <li>Определете критичността, приемливия operational impact и нужните stakeholders.</li>
-                <li>Запишете регулаторни, договорни, safety и privacy ограничения, ако са приложими.</li>
+                <li>Choose a result that can be checked instead of a common goal to implement Zero Trust.</li>
+                <li>Determine criticality, acceptable operational impact and the necessary stakeholders.</li>
+                <li>Save regulatory, contractual, safety and privacy restrictions if applicable.</li>
             </ul>
 
-            <h2>2. Направете инвентар и изберете protect surface</h2>
-            <p>Съберете информация за identities, устройства, приложения, данни, workloads, management interfaces и зависимости. Опишете кои субекти имат достъп до кои ресурси и чрез какви пътища: VPN, office network, cloud control plane, service-to-service connections или трети страни. NIST SP 800-207 ориентира защитата към assets/resources, но обхватът и първият приоритет се определят от контекста на организацията.</p>
-            <p>Protect surface може да бъде ограничен набор от данни или критичен application flow. По-малкият, конкретен обхват помага да се провери policy и да се видят dependencies преди разширяване към цяла среда.</p>
+            <h2>2. Make inventory and select the protection surface</h2>
+            <p>Collect information about identities, devices, applications, data, workloads, management interfaces and dependencies. Describe which entities have access to which resources and which roads: VPN, office network, cloud control plane, service-to-service connections or third parties. NIST SP 800-207 guides protection to assets/sources, but scope and first priority are determined by the context of the organisation.</p>
+            <p>Protect surface may be a limited set of data or critical application flow. The smaller, specific range helps to check policy and to see dependencies before expanding to an entire environment.</p>
 
-            <h2>3. Разберете текущите потоци и слепите зони</h2>
+            <h2>3. Understand current flows and blind areas</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Област</th><th>Какво да картографирате</th><th>Чести неизвестни</th></tr></thead>
+                    <thead><tr><th>Region</th><th>What to map</th><th>Common Unknown</th></tr></thead>
                     <tbody>
-                        <tr><th>Identity</th><td>Потребители, групи, привилегировани и service accounts, authentication и lifecycle.</td><td>Споделени акаунти, остарели права, локални identities, identity sync и break-glass access.</td></tr>
-                        <tr><th>Устройства и workloads</th><td>Ownership, управление, posture сигнали, операционни системи и workloads.</td><td>Unmanaged устройства, legacy/OT активи, агенти или приложения без необходимата telemetry.</td></tr>
-                        <tr><th>Приложения и данни</th><td>Owners, критичност, потребители, API/интеграции и класификация на данните.</td><td>Shadow IT, hard-coded credentials, неописани vendor access paths и service dependencies.</td></tr>
-                        <tr><th>Network/access paths</th><td>VPN маршрути, zones, gateways, east-west flows, cloud links и administrative paths.</td><td>Широки allow rules, bypass paths, неясни data flows и системи без достатъчно логване.</td></tr>
-                        <tr><th>Policy signals</th><td>Източници за identity, device state, resource policy, logging и threat/context.</td><td>Signals, които липсват, закъсняват, имат неясен owner или не могат да се използват за автоматични решения.</td></tr>
+                        <tr><th>Identity</th><td>Users, groups, privileged and service accounts, automaticization and lifecycle.</td><td>Shared accounts, outdated rights, local identities, identity sync and break-glass access.</td></tr>
+                        <tr><th>Devices and workloads</th><td>Ownship, management, posture signals, operating systems and workloads.</td><td>Unmanaged devices, legacy/OT assets, agents or applications without the necessary telemetry.</td></tr>
+                        <tr><th>Annexes and data</th><td>Owners, criticality, users, API/integrations and data classification.</td><td>Shadow IT, hard-coded credits, not listed vandor access paths and service definitions.</td></tr>
+                        <tr><th>Network/access paths</th><td>VPN routes, zones, gateways, east-west flows, cloud links and administrative paths.</td><td>Wide alow rules, bypass paths, vague data flows and systems without enough login.</td></tr>
+                        <tr><th>Policy signals</th><td>Sources of identity, device state, resource policy, logic and thread/text.</td><td>Signals that are missing, late, have a vague owner or cannot be used for automatic solutions.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>4. Опишете целевия достъп и политиките</h2>
-            <p>За избрания protect surface запишете кой субект, при какви условия, до кой ресурс и за какво действие може да получи достъп. Свържете политиката с наличните identity/device/context сигнали и определете какво става при липсващи или противоречиви данни. Изрично посочете owner, approval, logging, review cadence и exception expiry.</p>
-            <p>Съгласувайте политиката с архитектурната реализация: кои функции вземат решението, къде се прилага enforcement и кои системи го поддържат. Не приемайте, че всеки продукт използва еднакви PE/PA/PEP граници или че поддържа всяка желана policy грануларност.</p>
+            <h2>4. Describe target access and policies</h2>
+            <p>For the selected protection surface save which entity, under what conditions, which resource and for what action can be accessed. Connect policy to available identity/device/text signals and determine what happens in case of missing or conflicting data. Please specify owner, approach, logging, review cadence and exception experiment.</p>
+            <p>Agree policy with architectural realization: which functions take the decision, where enforcement is applied and which systems support it. Do not assume that each product uses the same PE/PA/PEP limits or that it supports any desired policy granularity.</p>
 
-            <h2>5. Подгответе основните зависимости</h2>
+            <h2>5. Prepare the main dependencies</h2>
             <ul>
-                <li><strong>Identity lifecycle:</strong> надеждно създаване, промяна и отнемане на user/workload identities.</li>
-                <li><strong>Authentication и привилегии:</strong> подходяща MFA, отделяне на admin роли, least privilege и процес за emergency access.</li>
-                <li><strong>Устройство/workload:</strong> договорени posture сигнали, ownership, patch/configuration процес и обработка на неподдържани активи.</li>
-                <li><strong>Inventory и ownership:</strong> актуални списъци на ресурси, данни, собственици, потоци и критичност.</li>
-                <li><strong>Telemetry:</strong> достатъчно лога и alerting за access decisions, policy changes, endpoint/device health и откази.</li>
-                <li><strong>Support и recovery:</strong> help desk процес, break-glass handling, rollback вариант и incident escalation.</li>
+                <li><strong>Identity lifecycle:</strong> reliable creation, change and withdrawal of user/workload identities.</li>
+                <li><strong>Authorization and privileges:</strong> appropriate MFA, separation of admin roles, least privatege and process for emergency access.</li>
+                <li><strong>Device/workload:</strong> agreed posture signals, ownship, patch/configuration process and processing of unsupported assets.</li>
+                <li><strong>Inventory and ownership:</strong> current lists of resources, data, owners, flows and criticality.</li>
+                <li><strong>Telemetry:</strong> sufficient logos and alerting for access decisions, policy changes, endpoint/device health and refusals.</li>
+                <li><strong>Support and reconvery:</strong> help desktop process, break-glass handling, rollback variant and incident calculation.</li>
             </ul>
-            <p>Ако identity, asset ownership или logging суурите са слаби, решаването им може да се наложи преди по-широко policy enforcement. Това не обезсмисля Zero Trust; то прави зависимостите видими и помага rollout-ът да бъде безопасен.</p>
+            <p>If identity, asset ownship or logging suuri are weak, solving them may be necessary before wider policy enforcement. This does not make Zero Trust meaningless; it makes dependencies visible and helps rollout be safe.</p>
 
-            <h2>6. Пилотирайте върху ограничен поток</h2>
+            <h2>6. Pilot on limited flow</h2>
             <ol>
-                <li>Изберете ресурс с ясен owner, известни users/devices и ограничен operational blast radius.</li>
-                <li>Първо наблюдавайте или симулирайте policy решенията, ако технологията го позволява, за да откриете legitimate dependencies.</li>
-                <li>Тествайте валидни и невалидни заявки, unmanaged devices, service accounts, изключения и административен достъп.</li>
-                <li>Проверете latency, availability, logging, support load, rollback и поведенията при отказ на dependency.</li>
-                <li>Съберете sign-off от service owner и security/IT отговорниците преди разширяване на enforcement.</li>
+                <li>Select a resource with a clear owner, known users/devices and limited operational blast radius.</li>
+                <li>First monitor or simulate policy solutions if technology allows it to detect legitimate dependencies.</li>
+                <li>Test valid and invalid requests, unmanaged devices, service accounts, exceptions and administrative access.</li>
+                <li>Check latency, availability, logging, support load, rollback and behaviors when refusing dependency.</li>
+                <li>Collect sign-off from service owner and security/IT managers before expanding the application.</li>
             </ol>
-            <p>Не пропускайте негативните тестове и аварийните процедури. Политика, която е строга на хартия, но лесно се заобикаля или блокира критичен бизнес процес, не е завършен резултат.</p>
+            <p>Do not miss negative tests and emergency procedures. A policy that is hard on paper but is easily circumvented or blocked by a critical business process is not a complete result.</p>
 
-            <h2>7. Разширявайте и измервайте поетапно</h2>
-            <p>След пилота приоритизирайте следващите ресурси според риск, business impact, готовност на сигналите и зависимостите. Разширявайте по приложения, user/workload групи или добре описани потоци; съгласувайте мрежовите и endpoint промените с owners. За legacy/OT активи използвайте отделен план, тестова среда и ограничения, съобразени с наличността и безопасността.</p>
+            <h2>7. Expand and measure gradually</h2>
+            <p>After the pilot prioritize the next resources according to risk, business impact, alert and dependence. Expand by apps, user/workload groups or well described streams; reconcile network and endpoint changes with owners. For legacy/OT assets use a separate plan, test environment and availability and safety limitations.</p>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Показател</th><th>Какво може да покаже</th><th>Как да го използвате</th></tr></thead>
+                    <thead><tr><th>Indicator</th><th>What it can show</th><th>How to use it</th></tr></thead>
                     <tbody>
-                        <tr><th>Покритие на protect surface</th><td>Колко от избраните ресурси, identities и access paths имат owner и описана политика.</td><td>Откривайте неинвентаризирани активи и приоритизирайте следващи етапи.</td></tr>
-                        <tr><th>Права и exceptions</th><td>Широки роли, временни разрешения, техния owner и срок на валидност.</td><td>Намалявайте ненужния достъп и преглеждайте натрупаните изключения.</td></tr>
-                        <tr><th>Policy coverage и enforcement</th><td>Кои заявки минават през контролни точки и къде остават алтернативни пътища.</td><td>Планирайте покриване на bypass paths и неподлежаща на enforcement системи.</td></tr>
-                        <tr><th>Сигнали и logging</th><td>Актуалност на device/identity данни, telemetry gaps и проследимост на решенията.</td><td>Подобрявайте източниците, owners и alerting за липсващи данни.</td></tr>
-                        <tr><th>Оперативен ефект</th><td>Legitimate blocks, help desk случаи, latency и промени в service availability.</td><td>Коригирайте policy и deployment етапи, без да прикривате остатъчния риск.</td></tr>
+                        <tr><th>Protect surface</th><td>How many of the selected resources, identities and access paths have own and described policy.</td><td>Discover uninvented assets and prioritize subsequent stages.</td></tr>
+                        <tr><th>Rights and exclusions</th><td>Wide roles, temporary permits, their owner and period of validity.</td><td>Reduce unnecessary access and review accumulated exceptions.</td></tr>
+                        <tr><th>Policy coverage and enforcement</th><td>Which requests pass through control points and where alternative routes remain.</td><td>Plan to cover bypass paths and non-enforcement systems.</td></tr>
+                        <tr><th>Signals and logging</th><td>Update of device/idency data, telemetry gaps and traceability of solutions.</td><td>Improve sources, owners and alerting for missing data.</td></tr>
+                        <tr><th>Operating effect</th><td>Legitmate blocks, help desktop cases, latency and changes in service availability.</td><td>Correct policy and depuyment stages without covering the residual risk.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Изберете базова линия и цели според обхвата, не произволен универсален процент. Метриките са полезни, когато водят до решение и имат ясно определен owner.</p>
+            <p>Select a baseline and targets according to the range, not random universal percentage. Metrics are useful when leading to a solution and have a clearly defined owner.</p>
 
-            <h2>Чести грешки при внедряване</h2>
+            <h2>Common implementation errors</h2>
             <ul>
-                <li>Опит да се промени цялата среда наведнъж без dependency map или пилот.</li>
-                <li>Приравняване на Zero Trust към закупуването на ZTNA/identity продукт.</li>
-                <li>Прекалено широки политики, които прехвърлят доверието от мрежата към друга единствена контролна точка.</li>
-                <li>Неограничени или безсрочни exceptions и emergency accounts без наблюдение.</li>
-                <li>Липса на fallback/rollback и неясна отговорност при легитимен access failure.</li>
-                <li>Третиране на legacy и OT системи като обикновени endpoints без тестове и operational approval.</li>
-                <li>Отчитане само на внедрени продукти, без измерване на покритие, policy enforcement и operational impact.</li>
+                <li>Attempt to change the entire environment at once without dependency map or pilot.</li>
+                <li>Comparison of Zero Trust to the purchase of the ZTNA/idency product.</li>
+                <li>Too broad policies that transfer network trust to another single control point.</li>
+                <li>Unlimited or timeless observations and emergency accounts without observation.</li>
+                <li>Lack of fallback/rollback and vague liability in a legitimate access default.</li>
+                <li>Treatment of legacy and OT systems as ordinary endpoints without tests and operational approach.</li>
+                <li>Only reporting of embedded products without measuring coverage, policy enforcement and operational impact.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Има ли един правилен ред за Zero Trust внедряване?</h3>
-            <p>Не. NIST SP 800-207 описва принципи и архитектурни модели, а подходящият ред зависи от protect surface, рисковете, наличните технологии и оперативните зависимости.</p>
-            <h3>Трябва ли да внедрим Zero Trust наведнъж?</h3>
-            <p>Обикновено е по-управляемо да се започне с ограничен ресурсен обхват, да се тества реалното поведение и после контролите да се разширяват поетапно.</p>
-            <h3>Как да измерим напредъка?</h3>
-            <p>Измервайте покритие на критични ресурси и access paths, актуалност на identities и signals, обхват на exceptions, наблюдаемост, успешни/отказани тестове и operational impact. Изберете метрики спрямо целите и началното състояние.</p>
-            <h3>Нужен ли е специален Zero Trust продукт?</h3>
-            <p>Не непременно. Zero Trust е архитектурен подход, който може да използва съществуващи или нови identity, endpoint, network, cloud и monitoring контроли, ако те работят заедно според политика.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Is there a correct line for Zero Trust implementation?</h3>
+            <p>No. NIST SP 800-207 describes principles and architectural models, and the appropriate order depends on protection surface, risks, available technologies and operational dependencies.</p>
+            <h3>Should we insert Zero Trust at once?</h3>
+            <p>It is usually more manageable to start with a limited resource range, test real behavior and then expand controls gradually.</p>
+            <h3>How to measure progress?</h3>
+            <p>Measure coverage of critical resources and access paths, up-to-date identities and signals, scope of observations, observation, successful/disabled tests and operational impact. Select metrics relative to targets and initial state.</p>
+            <h3>Does a special Zero Trust product need?</h3>
+            <p>Not necessarily. Zero Trust is an architectural approach that can use existing or new identity, endpoint, network, cloud and monitoring controls if they work together according to policy.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/zero-trust-for-smb">Zero Trust за SMB: откъде да започне малкият бизнес?</a></li>
-                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture обяснена</a></li>
-                <li><a href="/en/blog/what-is-zero-trust">Какво е Zero Trust? Принципи и практическо приложение</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust Architecture: компоненти и поток на достъп</a></li>
-                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: мрежова сегментация и достъп до ресурси</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust архитектура и внедряване на DefComs</a></li>
+                <li><a href="/en/blog/zero-trust-for-smb">Zero Trust for SMB: where to start the small business?</a></li>
+                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture Explained</a></li>
+                <li><a href="/en/blog/what-is-zero-trust">What's Zero Trust? Principles and practical application</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust Architecture: components and access flow</a></li>
+                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: network segmenting and access to resources</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust architecture and implementation of DefComs</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207 — Zero Trust Architecture</a></li>
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/a/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207A — Zero Trust access control for cloud-native, multi-cloud applications</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Започнете с ограничен и измерим обхват</h2>
-                <p>Изберете критичен ресурс, опишете зависимости и договорете success criteria преди пилота.</p>
-                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust анализ</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Start with limited and measurable range</h2>
+                <p>Choose a critical resource, describe dependencies and agree succcess criticalia before the pilot.</p>
+                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust Analysis</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

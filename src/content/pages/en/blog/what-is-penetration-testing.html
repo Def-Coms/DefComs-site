@@ -1,13 +1,16 @@
 ---
 lastmod: 2026-10-06
-title: Какво е penetration testing? Цел, процес и резултат | DefComs
-description: Какво е penetration testing (пентест), как се различава от vulnerability scan, как протича тестът и какво включват обхватът, докладът и retest-ът.
+title: "What is penetration testing? Purpose, process and result "
+description: What is penetration testing, how is different from vulnerability
+  scan, how the test goes and what includes the scope, report and retest.
 ogType: article
 image: https://defcoms.eu/images/PR_image/Киберсигурност_4.0__Инструменти_и_стратегии.webp
-imageAlt: Контролиран тест за проникване и оценка на сигурността
-ogTitle: Какво е penetration testing? | DefComs
-ogDescription: "Практично ръководство за penetration testing: цели, authorization, scope, тестови етапи, докладване и remediation."
-twitterDescription: Как протича етичен пентест и как да използвате резултатите за приоритизирано подобрение.
+imageAlt: Controlled security penetration and assessment test
+ogTitle: What is penetration testing? DefComs
+ogDescription: "Practical guide for penetration testing: goals, authorization,
+  skipe, test stages, reporting and remediation."
+twitterDescription: How the ethical pentest goes and how to use the results for
+  prioritized improvement.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +24,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/what-is-penetration-testing#webpage
         url: https://defcoms.eu/blog/what-is-penetration-testing
-        name: Какво е penetration testing? Цел, процес и резултат
-        inLanguage: bg
+        name: What is penetration testing? Purpose, process and result
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +38,20 @@ schema:
           "@id": https://defcoms.eu/blog/what-is-penetration-testing#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/what-is-penetration-testing#article
-        headline: Какво е penetration testing? Цел, процес и резултат
-        description: "Обяснение на penetration testing като разрешена и контролирана оценка на сигурността: обхват, правила, тестови дейности, доклад и remediation."
+        headline: What is penetration testing? Purpose, process and result
+        description: "Explanations of penetration testing as authorised and controlled
+          security assessment: scope, rules, testing activities, report and
+          remediation."
         image: https://defcoms.eu/images/PR_image/Киберсигурност_4.0__Инструменти_и_стратегии.webp
         datePublished: 2026-10-06
         dateModified: 2026-10-06
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/what-is-penetration-testing#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/momchil-petrov
-          name: Момчил Петров
+          name: Momchil Petrov
           jobTitle: Lead Expert Python and AI
           url: https://defcoms.eu/about/team/author/momchil-petrov
         publisher:
@@ -60,17 +65,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Какво е penetration testing?
+            name: What is penetration testing?
             item: https://defcoms.eu/blog/what-is-penetration-testing
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -96,123 +101,124 @@ bodyClass: service-landing
 blog:
   categories:
     - Penetration Testing
-    - Основи
+    - Fundamentals
   date: 2026-10-06
   order: 38
-  title: Какво е penetration testing и как протича един пентест?
-  summary: Цели, authorization, scope, правила за ангажиране, доклад, remediation и разлика спрямо vulnerability scan.
+  title: What is penetration testing and how does a pentest work?
+  summary: Purposes, authorization, skope, rules of engagement, report,
+    remediation and difference to vulnerability scan.
   image: /images/Persevs/02_Signup_Page_persevs.webp
-  imageAlt: Разрешен penetration test за откриване и приоритизиране на уязвимости
+  imageAlt: Permitted penetration test for detection and prioritization of vulnerability
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Какво е penetration testing?"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: What is penetration testing?"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Какво е <a href="/en/resources/glossary/penetration-testing">penetration testing</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">What is it? <a href="/en/resources/glossary/penetration-testing">penetration testing</a>?</span>
         </nav>
         <article>
-            <p class="blog-kicker">Penetration Testing · Offensive Security · Оценка</p>
-            <h1>Какво е penetration testing и как протича един пентест?</h1>
-            <p class="blog-deck">Penetration testing (пентест) е разрешена и предварително ограничена техническа оценка, при която специалисти проверяват дали слабости в конкретни системи могат да бъдат използвани и какво би било въздействието. Целта е да се предоставят проверими находки и приоритетни мерки за подобрение — не да се нарушава услугата или да се доказва, че системата е напълно защитена.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/mikhail-georgiev">Михаил Георгиев</a> · Публикувано: <time datetime="2026-10-06">6 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-06">6 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="Планиран и разрешен penetration test за оценка на сигурността" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <p class="blog-kicker">Penetration Testing · Offensive Security · Evaluation</p>
+            <h1>What is penetration testing and how does a pentest work?</h1>
+            <p class="blog-deck">Penetration testing (pentest) is authorised and a prior limited technical assessment in which specialists check that weaknesses in specific systems can be used and what the impact would be. The aim is to provide verifiable findings and priority improvement measures </p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/mikhail-georgiev">Mikhail Georgiev</a> · Posted: <time datetime="2026-10-06">6 October 2026</time> · Updated: <time datetime="2026-10-06">6 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="Planned and authorised penetration test for security assessment" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Кратък отговор:</strong> Пентестът е контролирана оценка с писмено разрешение, определен scope, правила за ангажиране и план за докладване и remediation. Той е по-насочен към валидиране на експлоатационния риск от автоматизираното сканиране, но също има ограничения: резултатът обхваща само проверените системи, времето, достъпите и тестовите сценарии.</p>
+            <p class="blog-callout"><strong>Short answer:</strong> The pentest is a controlled assessment with written permission, defined scope, rules of engagement and reporting plan and remediation. It is more aimed at validating the operational risk of automated scanning, but also has limitations: the result covers only verified systems, time, access and test scenarios.</p>
 
-            <h2>Каква е целта на penetration test?</h2>
-            <p>Организацията може да възложи пентест, за да провери определена външна или вътрешна повърхност, web приложение, API, cloud среда или друга система. Тестът търси и валидира слабости в рамките на разрешения обхват, изследва възможните пътища на въздействие и помага да се подреди remediation по реалния риск.</p>
-            <p>Penetration test не е гаранция за липса на уязвимости и не замества защитната архитектура, сигурното разработване, vulnerability management, <a href="/en/resources/glossary/soc">SOC</a> наблюдението или incident response готовността. Това е моментна оценка с договорена методика, обхват и ограничения.</p>
+            <h2>What is the purpose of penetration test?</h2>
+            <p>The organisation may assign pentest to check a specific external or internal surface, web application, API, cloud environment or other system. The test seeks and validates weaknesses within the authorised range, explores possible pathways of impact and helps to arrange remediation at real risk.</p>
+            <p>Penetration test is not a guarantee of lack of vulnerability and does not replace protective architecture, secure development, vulnerability management, <a href="/en/resources/glossary/soc">SOC</a> observation or incident response preparedness. This is an instant assessment with agreed methodology, scope and limitations.</p>
 
-            <h2>Пентест срещу vulnerability scan</h2>
+            <h2>Pentest versus vulnerability scan</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Тема</th><th>Vulnerability scan</th><th>Penetration test</th></tr></thead>
+                    <thead><tr><th>Subject</th><th>Vulnerability scan</th><th>Penetration test</th></tr></thead>
                     <tbody>
-                        <tr><th>Основен подход</th><td>Автоматизирано откриване и съпоставяне на известни уязвимости или misconfiguration.</td><td>Целенасочено тестване на избрани сценарии и валидиране на това дали слабостите могат да се комбинират или да доведат до въздействие.</td></tr>
-                        <tr><th>Човешки анализ</th><td>Резултатите обикновено изискват преглед и потвърждение на релевантността.</td><td>Специалист анализира контекста, потвърждава находките в рамките на разрешените действия и описва риска.</td></tr>
-                        <tr><th>Резултат</th><td>Списък от потенциални уязвимости за triage.</td><td>Доказателства за валидирани находки, засегнат актив/път и препоръки за remediation.</td></tr>
-                        <tr><th>Ограничения</th><td>Може да пропуска логически грешки или да дава false positives; зависи от конфигурацията и достъпите.</td><td>Ограничен от scope, време, разрешения и правила за безопасност; не доказва, че няма други проблеми.</td></tr>
+                        <tr><th>Main approach</th><td>Automated detection and comparison of known vulnerability or misconfiguration.</td><td>Targeted testing of selected scenarios and validation of whether weaknesses can be combined or lead to impact.</td></tr>
+                        <tr><th>Human Analysis</th><td>Results usually require review and confirmation of relevance.</td><td>A specialist analyzes the context, confirms the findings within the authorised actions and describes the risk.</td></tr>
+                        <tr><th>Result</th><td>List of potential vulnerability for triage.</td><td>Evidence of validated findings affected asset/path and recommendations for remediation.</td></tr>
+                        <tr><th>Restrictions</th><td>It can miss logical errors or give false positives; depends on configuration and access.</td><td>Limited by skipe, time, safety permits and rules; does not prove that there are no other problems.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Сканиране и пентест могат да се допълват, но не са взаимозаменяеми. NIST SP 800-115 разглежда техническото тестване и оценяване като планирана дейност, включваща подготовка, изпълнение, анализ на находките и стратегии за смекчаване.</p>
+            <p>Scanning and pentest may be complementary but not interchangeable. NIST SP 800-115 considers technical testing and evaluation as a planned activity involving preparation, implementation, analysis of findings and mitigation strategies.</p>
 
-            <h2>Основни етапи на контролиран пентест</h2>
+            <h2>Main stages of controlled pentest</h2>
             <ol>
-                <li><strong>Цели и authorization:</strong> писмено разрешение от собственика на системите и определяне на отговорни лица и контакти при спешна ситуация.</li>
-                <li><strong>Scope и правила за ангажиране:</strong> in-scope и out-of-scope активи, тестови прозорци, ограничения, забранени действия, rate/safety правила и критерии за спиране.</li>
-                <li><strong>Подготовка и валидиране:</strong> потвърждаване на средите, достъпите, allowlisting ако е необходимо, test accounts, backup/change прозорци и комуникационен план.</li>
-                <li><strong>Тестови дейности:</strong> извършват се проверки според типа ангажимент и договорената методика, като се избягва ненужно въздействие върху наличността, поверителността и целостта.</li>
-                <li><strong>Анализ и доклад:</strong> находките се проверяват, документират и приоритизират с доказателства, въздействие и препоръчани мерки.</li>
-                <li><strong>Remediation и retest:</strong> собствениците коригират проблемите, а повторната проверка валидира дали договорените находки са адресирани в обхвата.</li>
+                <li><strong>Objectives and authorization:</strong> a written authorisation by the system owner and identification of responsible persons and contacts in an emergency situation.</li>
+                <li><strong>Scope and engagement rules:</strong> In-scope and out-of-scope assets, test windows, restrictions, prohibited actions, rate/safety rules and braking criteria.</li>
+                <li><strong>Preparation and validation:</strong> confirmation of environments, accesses, alowlisting if necessary, test accounts, backup/change windows and communication plan.</li>
+                <li><strong>Test activities:</strong> Verifications shall be carried out according to the type of commitment and the agreed methodology, avoiding unnecessary impact on availability, confidentiality and integrity.</li>
+                <li><strong>Analysis and report:</strong> The findings shall be verified, documented and prioritized by evidence, impact and recommended measures.</li>
+                <li><strong>Remediation and retest:</strong> the owners correct the problems and the re-check validates whether the agreed findings are addressed within the scope.</li>
             </ol>
 
-            <h2>Защо scope и правила за ангажиране са критични?</h2>
-            <p>Тестът трябва да се извършва само срещу системи, за които има валидно разрешение и яснота кой ги притежава. В облачни, multi-tenant или управлявани среди може да са нужни допълнителни разрешения и съгласуване с провайдъра; клиентски договор не винаги дава право за тест върху всички свързани услуги.</p>
-            <p>Правилата трябва да определят тестовите цели, permitted activities, времеви прозорци, third-party зависимости, начин за обработване на данни, incident contacts и процедура при неочаквано въздействие. Ако се открие проблем с непосредствен риск, трябва да е известно кой се уведомява и дали тестът се спира.</p>
+            <h2>Why is skipe and engagement rules critical?</h2>
+            <p>The test shall only be carried out against systems for which authorisation and clarity are valid. In cloud, multi-tenant or managed environments may require additional permissions and coordination with the promoter; a client contract does not always grant the right to test all related services.</p>
+            <p>The rules should determine test objectives, permitted activities, time windows, third-party dependencies, way of processing data, incident contacts and procedure with unexpected impact. If an immediate risk problem is identified, it shall be known who is notified and whether the test is stopped.</p>
 
-            <h2>Какво трябва да включва добрият доклад?</h2>
+            <h2>What should include a good report?</h2>
             <ul>
-                <li>executive summary и кратко описание на целите, датите, методиката и ограниченията;</li>
-                <li>точен обхват и идентификация на засегнатите активи/компоненти;</li>
-                <li>находки с доказателства, условия за възпроизвеждане в позволения обхват и оценка на въздействието;</li>
-                <li>приоритет за remediation според техническата сериозност и бизнес контекста;</li>
-                <li>конкретни препоръки, собственици и предложен ред за корекция;</li>
-                <li>ограничения, false-positive handling и всякакви изключения от scope;</li>
-                <li>резултати от retest, ако той е бил включен в ангажимента.</li>
+                <li>Executive summary and a brief description of the objectives, dates, methodology and limitations;</li>
+                <li>accurate scope and identification of the assets/components concerned;</li>
+                <li>Evidence findings, conditions for reproduction within the permitted scope and impact assessment;</li>
+                <li>priority for remediation according to technical seriousness and business context;</li>
+                <li>specific recommendations, owners and proposed correction order;</li>
+                <li>restrictions, false-positive handling and any exceptions to scope;</li>
+                <li>results of retest if it was included in the commitment.</li>
             </ul>
-            <p><a href="/en/resources/glossary/cvss">CVSS</a> може да помогне за стандартизирано описание на severity за определени уязвимости, но не е самостоятелна оценка на бизнес риска. Прочетете и <a href="/en/services/penetration-testing">описанието на penetration testing услугата на DefComs</a> за обхват и deliverables.</p>
+            <p><a href="/en/resources/glossary/cvss">CVSS</a> can help to standardize the description of the timeliness for certain vulnerability, but is not an independent business risk assessment. Read her <a href="/en/services/penetration-testing">the description of the penetration testing service of DefComs</a> for range and deliverables.</p>
 
-            <h2>Какво не е penetration test?</h2>
+            <h2>What's not a penetration test?</h2>
             <ul>
-                <li>Не е разрешение за тестове срещу произволни системи, публични адреси или чужда инфраструктура.</li>
-                <li>Не е автоматично vulnerability scan, red-team exercise, audit или certification.</li>
-                <li>Не гарантира, че системата няма други уязвимости извън обхвата или след датата на теста.</li>
-                <li>Не замества secure development, patch management, configuration management, monitoring или incident response.</li>
-                <li>Не е безопасно провеждан без scope, правила, одобрения, escalation контакти и stop conditions.</li>
+                <li>It is not authorised for tests against arbitrary systems, public addresses or foreign infrastructure.</li>
+                <li>It is not automatic vulnerability scan, red-team exercise, audience or certification.</li>
+                <li>Does not ensure that the system has no other vulnerability beyond the scope or after the test date.</li>
+                <li>It does not replace security development, patch management, configuration management, monitoring or incident response.</li>
+                <li>It is not safe to conduct without skipe, rules, approvals, escalation contacts and stop conditions.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Пентестът същото ли е като сканиране за уязвимости?</h3>
-            <p>Не. Сканирането автоматично проверява системи за известни уязвимости; penetration test е по-целенасочено валидиране на избрани рискове от упълномощени специалисти. Едното може да допълва другото.</p>
-            <h3>Колко често трябва да се прави пентест?</h3>
-            <p>Честотата зависи от риска, промените в системите, договорните и регулаторните изисквания и целта на теста. Не съществува универсален интервал, подходящ за всяка среда.</p>
-            <h3>Може ли тестът да се проведе в production?</h3>
-            <p>Това зависи от scope, разрешения, риска и rules of engagement. Production тест изисква особено внимателно планиране, координация, stop conditions и защита на реални данни и услуги.</p>
-            <h3>Какво става след доклада?</h3>
-            <p>Собствениците приоритизират remediation, планират корекции и при необходимост заявяват retest. Докладът е полезен, когато findings се превърнат в проследими действия и доказателства за приключване.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Is the pentest the same as a vulnerability scan?</h3>
+            <p>No. Scanning automatically checks systems for known vulnerability; penetration test is more targeted validation of selected risks by authorised professionals. One can complement the other.</p>
+            <h3>How often do you have to do pentest?</h3>
+            <p>The frequency depends on the risk, changes in systems, contractual and regulatory requirements and the purpose of the test. There is no universal space suitable for any environment.</p>
+            <h3>Can the test be conducted in production?</h3>
+            <p>This depends on scope, permissions, risk and rules of engagement. Production test requires particularly careful planning, coordination, stop conditions and protection of real data and services.</p>
+            <h3>What happens after the report?</h3>
+            <p>Owners prioritize remediation, plan adjustments and if necessary request retest. The report is useful when findings become traceable actions and proofs of completion.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/retesting">Pentest retesting: процес, резултати и ограничения</a></li>
-                <li><a href="/en/blog/pentest-report">Pentest report: какво трябва да съдържа докладът?</a></li>
-                <li><a href="/en/blog/cvss-explained">CVSS 4.0: score, metric groups и приоритизиране</a></li>
-                <li><a href="/en/blog/web-application-pentest">Web application pentest: какво проверява тестът?</a></li>
-                <li><a href="/en/blog/types-of-penetration-testing">Видове penetration testing: как да изберете подходящия тест?</a></li>
-                <li><a href="/en/services/penetration-testing">Penetration Testing услуги на DefComs</a></li>
-                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: разлики и как работят заедно</a></li>
-                <li><a href="/en/blog/dora-penetration-testing">DORA penetration testing и TLPT: разлики и изисквания</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/retesting">Pentest retesting: process, results and limitations</a></li>
+                <li><a href="/en/blog/pentest-report">Pentest report: what should the report contain?</a></li>
+                <li><a href="/en/blog/cvss-explained">CVSS 4.0: score, metric groups and prioritization</a></li>
+                <li><a href="/en/blog/web-application-pentest">Web application pentest: what does the test check?</a></li>
+                <li><a href="/en/blog/types-of-penetration-testing">Types of penetration testing: how to choose the right test?</a></li>
+                <li><a href="/en/services/penetration-testing">Penetration Testing Services of DefComs</a></li>
+                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: differences and how they work together</a></li>
+                <li><a href="/en/blog/dora-penetration-testing">DORA payment testing and TLPT: differences and requirements</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/115/final" target="_blank" rel="noopener noreferrer">NIST SP 800-115 — Technical Guide to Information Security Testing and Assessment</a></li>
-                <li><a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener noreferrer">OWASP Web Security Testing Guide — официално ръководство за web application testing</a></li>
-                <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework 2.0 — контекст за управление на киберриска</a></li>
+                <li><a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener noreferrer">OWASP Web Security Testing Guide </a></li>
+                <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework 2.0</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Планирате разрешен penetration test?</h2>
-                <p>Преди започване уточнете целта, собствеността, scope-а, правилата за ангажиране и как резултатите ще доведат до remediation.</p>
-                <a class="btn btn-primary" href="/en/services/penetration-testing">Penetration Testing услуги</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Are you planning an authorized penetration test?</h2>
+                <p>Before starting specify the target, ownership, scope, engagement rules and how the results will lead to remediation.</p>
+                <a class="btn btn-primary" href="/en/services/penetration-testing">Penetration Testing Services</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

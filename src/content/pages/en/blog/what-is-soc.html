@@ -1,13 +1,16 @@
 ---
 lastmod: 2026-10-06
-title: Какво е SOC? Център за операции по сигурността | DefComs
-description: Какво е SOC (Security Operations Center), какви задачи изпълнява, как работи мониторингът и кога бизнесът има нужда от денонощно наблюдение.
+title: "What's SOC? Security Operations Centre "
+description: What is SOC (Security Operations Center), what tasks it performs,
+  how monitoring works and when business needs 24-hour monitoring.
 ogType: article
-imageAlt: Security Operations Center и наблюдение на киберсигурността
-ogTitle: Какво е SOC и как помага на бизнеса? | DefComs
-ogDescription: "Практично обяснение на SOC: събиране на сигнали, анализ, ескалация и координирана реакция при киберинциденти."
-twitterTitle: Какво е SOC? | DefComs
-twitterDescription: Как работи центърът за операции по сигурността и какви задачи изпълнява за бизнеса.
+imageAlt: Security Operations Center and Cybersecurity Monitoring
+ogTitle: What is SOC and how does it help business? DefComs
+ogDescription: "Practical explanation of SOC: collecting signals, analysis,
+  escalation and coordinated reaction to cyberincidents."
+twitterTitle: What's SOC? DefComs
+twitterDescription: How the Security Operations Centre works and what tasks it
+  performs for the business.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +24,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/what-is-soc#webpage
         url: https://defcoms.eu/blog/what-is-soc
-        name: Какво е SOC? Център за операции по сигурността
-        inLanguage: bg
+        name: What's SOC? Security Operations Centre
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +38,19 @@ schema:
           "@id": https://defcoms.eu/blog/what-is-soc#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/what-is-soc#article
-        headline: Какво е SOC? Център за операции по сигурността
-        description: Обяснение на Security Operations Center, основните функции, работния процес, технологиите и организационните модели за наблюдение на киберсигурността.
+        headline: What's SOC? Security Operations Centre
+        description: Security Operations Center, main functions, work process,
+          technology and organisational models for cyber security monitoring.
         image: https://defcoms.eu/images/PR_image/Киберсигурността__Щит_на_модерния_бизнес.webp
         datePublished: 2026-10-06
         dateModified: 2026-10-06
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/what-is-soc#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -59,17 +63,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Какво е SOC?
+            name: What's SOC?
             item: https://defcoms.eu/blog/what-is-soc
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -91,123 +95,124 @@ bodyClass: service-landing
 blog:
   categories:
     - SOC
-    - Мониторинг
+    - Monitoring
   date: 2026-10-06
   order: 48
-  title: Какво е SOC и как помага на бизнеса?
-  summary: "Основните функции на Security Operations Center: наблюдение, анализ, ескалация и координация на реакцията."
+  title: What is SOC and how does it help business?
+  summary: "The main functions of Security Operations Center: monitoring,
+    analysis, escalation and coordination of the reaction."
   image: /images/Webp/Industry_5.0_Architecture_Overview.webp
-  imageAlt: Security Operations Center наблюдава и анализира сигнали за киберсигурност
+  imageAlt: Security Operations Center monitors and analyzes cybersecurity signals
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Какво е SOC?"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: What's SOC?"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Какво е <a href="/en/resources/glossary/soc">SOC</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">What is it? <a href="/en/resources/glossary/soc">SOC</a>?</span>
         </nav>
         <article>
-            <p class="blog-kicker">SOC · Мониторинг · Киберсигурност</p>
-            <h1>Какво е SOC и как помага на бизнеса?</h1>
-            <p class="blog-deck">SOC (Security Operations Center) е функция или екип, който наблюдава сигнали за киберсигурност, анализира подозрителни събития, ескалира потвърдени рискове и подпомага координираната реакция. SOC съчетава хора, процеси и технологии — не е просто <a href="/en/resources/glossary/siem">SIEM</a> софтуер или табло с аларми.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-06">6 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-06">6 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Security Operations Center наблюдава и анализира сигнали за киберсигурност" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <p class="blog-kicker">SOC · Monitoring · Cybersecurity</p>
+            <h1>What is SOC and how does it help business?</h1>
+            <p class="blog-deck">SOC (Security Operations Center) is a function or team that monitors cybersecurity signals, analyses suspicious events, escalates confirmed risks and supports coordinated response. SOC combines people, processes and technologies is not simple <a href="/en/resources/glossary/siem">SIEM</a> software or alarm panel.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-06">6 October 2026</time> · Updated: <time datetime="2026-10-06">6 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Security Operations Center monitors and analyzes cybersecurity signals" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> SOC помага на организацията да придобие видимост върху сигнали от системи, крайни устройства, мрежи и облачни среди, да ги приоритизира и да координира следващите действия. Конкретният обхват, работното време, източниците на данни и правата за реакция зависят от модела на SOC и договора.</p>
+            <p class="blog-callout"><strong>In short:</strong> SOC helps the organisation to gain visibility on signals from systems, finite devices, networks and cloud media, prioritize them and coordinate subsequent actions. The specific scope, working time, data sources and reaction rights depend on the SOC model and contract.</p>
 
-            <h2>Какво означава SOC?</h2>
-            <p>SOC е съкращение от <em>Security Operations Center</em> — център за операции по сигурността. На практика това може да бъде вътрешен екип, външна управлявана услуга или комбиниран модел. Целта е да се организира текущото наблюдение и обработката на сигнали за киберрискове, така че важните събития да бъдат открити, проверени и насочени към правилните отговорници.</p>
-            <p>Добре организираният SOC свързва телеметрията с контекста на организацията: кои активи са важни, какви услуги поддържат, какви действия са разрешени и кой взема решения при риск. Актуалното NIST SP 800-61 Rev. 3 (април 2025 г.) разглежда препоръките за incident response в рамките на управлението на киберриска по NIST CSF 2.0; тази способност включва подготовка, обработване на инциденти и извличане на поуки, а не само технологично откриване.</p>
+            <h2>What does SOC mean?</h2>
+            <p>SOC stands for <em>Security Operations Center</em> — security operations centre. In practice, this can be an internal team, an externally managed service or a combined model. The aim is to organise the ongoing monitoring and processing of cyber risk signals so that important events are detected, verified and directed towards the right managers.</p>
+            <p>The well-organized SOC connects telemetry to the context of the organization: which assets are important, what services support, what actions are permitted and who makes decisions at risk. The current NIST SP 800-61 Rev. 3 (April 2025) examines the recommendations for incident response within the framework of the management of the NIST CSF 2.0 cyberristics; this ability includes preparation, incident processing and lessons learned, not just technological detection.</p>
 
-            <h2>Какви задачи изпълнява SOC?</h2>
+            <h2>What tasks does SOC perform?</h2>
             <ul>
-                <li><strong>Наблюдение и събиране на сигнали:</strong> анализира логове, предупреждения и телеметрия от договорените източници — например endpoints, сървъри, мрежи, идентичности и cloud услуги.</li>
-                <li><strong>Триаж и приоритизация:</strong> съпоставя събитията, премахва очевидни дубликати или шум и оценява контекста и потенциалното въздействие.</li>
-                <li><strong>Разследване и ескалация:</strong> проверява подозрителна активност в рамките на достъпа и услугата, събира релевантни данни и уведомява отговорните екипи според процедурите.</li>
-                <li><strong>Подпомагане на реакцията:</strong> предлага или изпълнява предварително разрешени действия за ограничаване, като изолация на устройство или блокиране на индикатор — само ако това е включено в оперативния модел.</li>
-                <li><strong><a href="/en/resources/glossary/cti">Threat intelligence</a> и контекст:</strong> използва информация за заплахи и техники за подпомагане на детекцията, без да приема всеки индикатор като потвърден инцидент.</li>
-                <li><strong>Отчетност и подобрение:</strong> документира аларми, решения, ескалации и тенденции и предлага корекции на правила, покритие и процеси.</li>
+                <li><strong>Monitoring and collecting of signals:</strong> analyzes logs, warnings and telemetry from agreed sources for example endpoints, servers, networks, identities and cloud services.</li>
+                <li><strong>Triage and prioritization:</strong> compares events, removes obvious duplicates or noise and evaluates the context and potential impact.</li>
+                <li><strong>Investigation and escalation:</strong> verify suspicious activity within access and service, collect relevant data and notify responsible teams according to procedures.</li>
+                <li><strong>Supporting reaction:</strong> propose or execute previously authorised restriction actions such as the insulation of a device or blocking of an indicator </li>
+                <li><strong><a href="/en/resources/glossary/cti">Threat intelligence</a> and context:</strong> use information on threats and detection support techniques without accepting any indicator as a confirmed incident.</li>
+                <li><strong>Reporting and improvement:</strong> document alarms, solutions, escalations and trends and propose adjustments to rules, coverage and processes.</li>
             </ul>
-            <p>Обхватът на задачите не е еднакъв за всички SOC услуги. В договора и процедурите трябва ясно да е посочено кое се наблюдава, кой валидира инцидента, кой има право да предприема containment действия и кой отговаря за възстановяването и нормативното докладване.</p>
+            <p>The scope of tasks is not the same for all SOC services. The contract and procedures shall clearly specify what is being monitored, who is validating the incident, who is entitled to take maintenance actions and who is responsible for recovery and regulatory reporting.</p>
 
-            <h2>Как работи SOC на високо ниво?</h2>
+            <h2>How does SOC work at a high level?</h2>
             <ol>
-                <li><strong>Подготовка и обхват:</strong> определят се критичните активи, лог източниците, контактите, severity моделът и правилата за ескалация.</li>
-                <li><strong>Нормализация и корелация:</strong> данните от свързаните източници се подготвят за търсене и съпоставяне. SIEM може да подпомогне тази работа, но качеството зависи от интеграциите, правилата и контекста.</li>
-                <li><strong>Детекция:</strong> правила, поведенчески анализ или други средства генерират сигнал при подозрителна активност.</li>
-                <li><strong>Анализ и триаж:</strong> аналитик проверява сигналите, събира контекст и решава дали е необходимо разследване или ескалация.</li>
-                <li><strong>Реакция и координация:</strong> SOC уведомява собствениците на системите и подпомага договорените действия. Окончателни решения за бизнес прекъсване, уведомяване на регулатор или възстановяване може да останат при клиента.</li>
-                <li><strong>Преглед и подобрение:</strong> след инцидент или значим сигнал се преглеждат причините, покритието и нужните подобрения.</li>
+                <li><strong>Preparation and scope:</strong> determine critical assets, log sources, contacts, severity model and escalation rules.</li>
+                <li><strong>Normalization and correlation:</strong> data from related sources shall be prepared for search and comparison. SIEM can help this work, but quality depends on integrations, rules and context.</li>
+                <li><strong>Detective:</strong> rules, behavioral analysis or other means generate a signal in suspicious activity.</li>
+                <li><strong>Analysis and triage:</strong> an analyst checks the signals, collects context and decides whether an investigation or escalation is necessary.</li>
+                <li><strong>Response and coordination:</strong> SOC shall notify system owners and support agreed actions. Final decisions for business interruption, notification of a regulator or recovery may remain with the client.</li>
+                <li><strong>Review and improvement:</strong> the reasons, coverage and necessary improvements shall be reviewed after an incident or significant signal.</li>
             </ol>
 
-            <h2>Какви технологии могат да участват?</h2>
+            <h2>What technology can be involved?</h2>
             <ul>
-                <li><strong>SIEM:</strong> събира и корелира логове и събития от различни източници.</li>
-                <li><strong><a href="/en/resources/glossary/edr">EDR</a>:</strong> наблюдава крайни устройства и подпомага детекцията и разследването на подозрително поведение.</li>
-                <li><strong><a href="/en/resources/glossary/ndr">NDR</a>:</strong> анализира мрежова телеметрия за необичайна или подозрителна комуникация.</li>
-                <li><strong>Threat intelligence:</strong> добавя контекст от данни за заплахи и индикатори, с проверка за релевантност към средата.</li>
-                <li><strong><a href="/en/resources/glossary/soar">SOAR</a> и case management:</strong> могат да подпомогнат оркестрацията, автоматизацията и проследяването на инциденти според разрешените процедури.</li>
+                <li><strong>SIEM:</strong> collect and correct logs and events from different sources.</li>
+                <li><strong><a href="/en/resources/glossary/edr">EDR</a>:</strong> monitor extreme devices and assist detection and investigation of suspicious behaviour.</li>
+                <li><strong><a href="/en/resources/glossary/ndr">NDR</a>:</strong> analyze network telemetry for unusual or suspicious communication.</li>
+                <li><strong>Threat intelligence:</strong> add a context of threat data and indicators with an environmental relevance check.</li>
+                <li><strong><a href="/en/resources/glossary/soar">SOAR</a> and case management:</strong> may assist orchestrating, automation and tracking incidents according to permitted procedures.</li>
             </ul>
-            <p>Тези продукти не са равнозначни на SOC. Инструмент без наблюдение, поддръжка на правила, ескалация и ясно разпределение на отговорностите не осигурява самостоятелно оперативна функция по сигурността.</p>
+            <p>These products are not equivalent to SOC. An instrument without supervision, maintenance of rules, escalation and clear allocation of responsibilities does not provide an independent security function.</p>
 
-            <h2>SOC вътрешно, външно или комбинирано?</h2>
-            <p><strong>Вътрешен SOC</strong> дава на организацията пряк контрол върху хората, процесите и данните, но изисква специалисти, технологии, дежурства и устойчиво управление. <strong>Външен/managed SOC</strong> може да предостави достъп до специализиран екип и платформа без клиентът да изгражда цялата функция сам. <strong>Хибриден SOC</strong> комбинира външно наблюдение с вътрешни собственици, които познават системите и вземат бизнес решения.</p>
-            <p>Изборът зависи от рисковия профил, инфраструктурата, нуждата от покритие извън работно време, бюджета, регулаторните и договорните условия и вътрешната способност за реакция. Външният SOC не премахва нуждата клиентът да предостави точен asset context, контакти, политики и правомощия.</p>
+            <h2>SOC internal, external or combined?</h2>
+            <p><strong>Internal SOC</strong> gives the organization direct control over people, processes and data, but requires specialists, technologies, duty and sustainable management. <strong>External/managed SOC</strong> can provide access to a dedicated team and platform without the client building the entire function alone. <strong>Hybrid SOC</strong> combines external surveillance with internal owners who know the systems and make business decisions.</p>
+            <p>The choice depends on the risk profile, infrastructure, the need for coverage outside working hours, budget, regulatory and contractual conditions and internal response capability. The external SOC does not eliminate the need for the customer to provide accurate asset context, contacts, policies and powers.</p>
 
-            <h2>Какво да уточните при избор на SOC услуга?</h2>
+            <h2>What to specify when choosing SOC service?</h2>
             <ul>
-                <li>кои източници и активи се включват и кои са извън обхвата;</li>
-                <li>дали услугата е 24/7 или има конкретни часове и празнично покритие;</li>
-                <li>как се дефинират severity, потвърден инцидент, уведомяване и срокове за ескалация;</li>
-                <li>дали SOC само препоръчва действия или има предварително разрешение за containment;</li>
-                <li>кой носи отговорност за incident command, правни решения, комуникация, възстановяване и регулаторно докладване;</li>
-                <li>какви метрики и отчети се предоставят и как се пазят логовете и case records;</li>
-                <li>как се осигуряват достъпът, поверителността, data handling и координацията с вътрешния IT екип и други доставчици.</li>
+                <li>which sources and assets are included and which are outside the scope;</li>
+                <li>whether the service is 24/7 or has specific hours and festive coverage;</li>
+                <li>how severity, confirmed incident, notification and escalation deadlines are defined;</li>
+                <li>whether the SOC only recommends actions or has prior authorisation to maintain;</li>
+                <li>who is responsible for incident command, legal decisions, communication, recovery and regulatory reporting;</li>
+                <li>what metrics and reports are provided and how logs and case records are kept;</li>
+                <li>how access, confidentiality, data handling and coordination with the internal IT team and other suppliers are ensured.</li>
             </ul>
-            <p>Не сравнявайте доставчици само по броя аларми, инструменти или обещаното време за реакция. Съпоставете SLA дефинициите, границите на отговорност, качеството на ескалация и начина, по който доказателствата се превръщат в действия.</p>
+            <p>Do not compare suppliers only in the number of alarms, tools or promised response time. Compute SLA definitions, limits of responsibility, quality of escalation and the way evidence becomes action.</p>
 
-            <h2>Кога SOC е полезен?</h2>
-            <p>SOC може да е полезен, когато организацията има важни услуги, разпределена или cloud инфраструктура, ограничен вътрешен капацитет за продължително наблюдение или нужда от по-последователна детекция и ескалация. Той не е автоматично правилното решение за всяка организация и не гарантира, че всеки инцидент ще бъде открит или предотвратен.</p>
-            <p>Преди внедряване преценете кои рискове искате да адресирате, какви сигнали вече имате, кой ще отговаря на ескалациите и какъв operational outcome очаквате. SOC е една част от по-широката програма за управление на риска, защита, реакция и възстановяване.</p>
+            <h2>When is SOC useful?</h2>
+            <p>SOC may be useful when the organisation has important services, distributed or cloud infrastructure, limited internal capacity for continuous monitoring or the need for more consistent detection and escalation. It is not automatically the right decision for any organization and does not guarantee that any incident will be detected or prevented.</p>
+            <p>Before implementation decide which risks you want to address, what signals you already have, who will respond to the escalations and what operational outcome you expect. SOC is part of the wider risk management, protection, response and recovery programme.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>SOC означава ли, че компанията е защитена от всички атаки?</h3>
-            <p>Не. SOC може да подобри наблюдението, анализирането и координацията на реакцията, но не премахва риска и не гарантира предотвратяване или откриване на всяка атака. Резултатът зависи от покритието, данните, правилата, процесите и действията на организацията.</p>
-            <h3>SOC същото ли е като SIEM?</h3>
-            <p>Не. SIEM е технология за събиране и анализ на събития; SOC е оперативна функция, която може да използва SIEM наред с хора, процеси и други инструменти.</p>
-            <h3>SOC винаги ли може сам да изолира устройство?</h3>
-            <p>Не непременно. Автоматизираното или ръчно containment действие зависи от договора, интеграциите и предварително дадените разрешения. Трябва да има ясни правила за одобрение и ескалация.</p>
-            <h3>Какво е SOC 24/7?</h3>
-            <p>Това обикновено означава договорено наблюдение и/или обработка на сигнали през цялото денонощие. Проверете точно какво покрива услугата: мониторинг, първичен анализ, ескалация, активна реакция, почивни дни и целеви срокове.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does SOC mean that the company is protected from all attacks?</h3>
+            <p>No. The SOC may improve the monitoring, analysis and coordination of the reaction, but does not eliminate the risk and does not ensure the prevention or detection of any attack. The result depends on the coverage, data, rules, processes and actions of the organization.</p>
+            <h3>Is SOC the same as SIEM?</h3>
+            <p>No. SIEM is an event collection and analysis technology; SOC is an operational function that can use SIEM among people, processes and other tools.</p>
+            <h3>Can SOC always isolate a device himself?</h3>
+            <p>Not necessarily. The automated or manual maintenance action depends on the contract, integrations and prior authorisation. There must be clear rules for approval and escalation.</p>
+            <h3>What's SOC 24/7?</h3>
+            <p>This usually means agreed monitoring and/or processing of signals throughout the day. Check exactly what the service covers: monitoring, primary analysis, escalation, active reaction, weekends and target deadlines.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/edr-and-soc">EDR и SOC: как работят заедно и кой за какво отговаря?</a></li>
-                <li><a href="/en/blog/soc-vs-mssp">SOC vs MSSP: разлика, обхват и отговорности</a></li>
-                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: разлики и как работят заедно</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът? От сигнал до координирана реакция</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365 от DefComs</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR</a></li>
-                <li><a href="/en/services/cloud-security">Cloud Security услуги</a></li>
-                <li><a href="/en/compliance/nis2">NIS2 и DORA услуги</a></li>
+                <li><a href="/en/blog/edr-and-soc">EDR and SOC: how do they work together and who is responsible for what?</a></li>
+                <li><a href="/en/blog/soc-vs-mssp">SOC vs MSSP: difference, scope and responsibilities</a></li>
+                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: differences and how they work together</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work? From signal to coordinated reaction</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365 by DefComs</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR</a></li>
+                <li><a href="/en/services/cloud-security">Cloud Security Services</a></li>
+                <li><a href="/en/compliance/nis2">NIS2 and DORA services</a></li>
             </ul>
 
-            <h2>Източници и допълнително четене</h2>
+            <h2>Sources and additional reading</h2>
             <ul class="blog-source-list">
-                <li><a href="https://doi.org/10.6028/NIST.SP.800-61r3" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 (април 2025 г.) — Incident Response Recommendations and Considerations for Cybersecurity Risk Management</a></li>
-                <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework 2.0 — рамка за управление на киберриска</a></li>
+                <li><a href="https://doi.org/10.6028/NIST.SP.800-61r3" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 (April 2025) </a></li>
+                <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework 2.0</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Разглеждате SOC мониторинг за вашата организация?</h2>
-                <p>Проверете обхвата, източниците на данни, ескалациите и модела за реакция спрямо конкретната ви среда.</p>
-                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a>
-                <a class="btn btn-secondary" href="/en/#contact">Свържете се с DefComs</a>
+                <h2>You're looking at SOC monitoring for your organization?</h2>
+                <p>Check the range, data sources, escalations and response pattern to your specific environment.</p>
+                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a>
+                <a class="btn btn-secondary" href="/en/#contact">Contact DefComs</a>
             </aside>
         </article>
     </main>

@@ -2,41 +2,52 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: IAM — определение | Речник по киберсигурност | DefComs
-description: IAM управлява цифровите самоличности и правата им — кой към какво има достъп, как се удостоверява и кога правата се отнемат.
+title: "IAM "
+description: IAM manages the digital identities and their rights.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: IAM — Речник по киберсигурност | DefComs
+ogTitle: "IAM "
 card:
   list: glossary
   order: 26
   title: IAM (Identity and Access Management)
-  text: <strong>Дефиниция:</strong> Управлява цифровите самоличности и правата им — кой към какво има достъп, как се удостоверява и кога правата се отнемат.
-  cta: Пълна дефиниция за IAM →
+  text: <strong>Definition:</strong> Manages digital identities and their rights .
+    . who has access to what, how it is certified and when the rights are
+    revoked.
+  cta: Full definition of IAM →
 term:
   name: IAM (Identity and Access Management)
   short: IAM
-  badge: Самоличност
-  subtitle: "IAM: правилният човек, към правилния ресурс, с правилните права — и само когато трябва."
-  definition: "IAM (Identity and Access Management) е рамката от процеси, политики и технологии за управление на цифровите самоличности и техните права: удостоверяване, оторизиране, жизнен цикъл на акаунтите и проследяване на достъпа."
-  importance: Контролът на достъпа е в основата на почти всяка защита. Силното IAM намалява риска от компрометирани удостоверения, осигурява най-малки привилегии и дава одита, нужен за съответствие и за разследване.
-  how: IAM централно съхранява самоличностите, прилага удостоверяване (парола, MFA, без парола), единен вход, роли и политики за достъп, и автоматизира отпускането и отнемането на права при промени в организацията.
-  example: При напускане на служител IAM автоматично отнема достъпите навсякъде; при нова роля правата се дават по шаблон, без ръчно разпръскване.
+  badge: Identity
+  subtitle: "IAM: the right person, to the right resource, with the right rights
+    and only when necessary."
+  definition: "IAM (Identity and Access Management) is the framework of processes,
+    policies and technologies for managing digital identities and their rights:
+    authentication, authorization, life cycle of accounts and tracking access."
+  importance: Access control is the basis of almost every protection. Strong IAM
+    reduces the risk of compromised certificates, provides the smallest
+    privileges and gives the audit required for compliance and investigation.
+  how: IAM centrally stores identities, applies authentication (password, MFA, no
+    password), single entry, roles and access policies, and automate the
+    granting and withdrawal of rights when changing the organisation.
+  example: When leaving an employee, IAM automatically takes access anywhere; in a
+    new role, the rights are given by template without manual dispersal.
   risks:
-    - Лошото управление на жизнения цикъл оставя активни акаунти на напуснали — честа точка за злоупотреба.
-    - Прекалените привилегии и споделяните акаунти размиват отговорността.
+    - Poor life cycle management leaves active accounts of leaving the frequent
+      point of abuse.
+    - Excessive privileges and shared accounts make sense of responsibility.
   practices:
-    - Въведете MFA навсякъде, особено за административния и отдалечения достъп.
-    - Прилагайте най-малки привилегии и редовен преглед на правата.
-    - Автоматизирайте отпускането и отнемането на достъп и записвайте достъпа.
+    - Enter MFA everywhere, especially for administrative and remote access.
+    - Apply the smallest privileges and regular review of the rights.
+    - Automate the release and withdrawal of access and record access.
   related:
-    - text: Zero Trust услуги
+    - text: Zero Trust Services
       href: /services/zero-trust
     - text: Cloud IAM
       href: /blog/cloud-iam
   sources:
-    - text: NIST SP 800-63 — наръчник за дигитална самоличност
+    - text: "NIST SP 800-63 "
       href: https://csrc.nist.gov/publications/detail/sp/800-63-3/final
       external: true
   updated: 21.10.2026

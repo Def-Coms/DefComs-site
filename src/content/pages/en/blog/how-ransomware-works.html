@@ -1,13 +1,15 @@
 ---
 lastmod: 2026-10-07
-title: Как работи ransomware? Етапи на една атака | DefComs
-description: "Как обикновено се развива ransomware инцидент: първоначален достъп, разширяване на достъпа, кражба или криптиране на данни и изнудване."
+title: "How does ransomware work? Stages of an attack "
+description: "How a ransomware incident usually develops: initial access,
+  extension of access, theft or encryption of data and extortion."
 ogType: article
 image: https://defcoms.eu/images/PR_image/Киберсигурност_за_бизнес_оцеляване.webp
-imageAlt: Етапи и бизнес въздействие при ransomware инцидент
-ogDescription: Общ модел на ransomware инцидент, от първоначалния достъп до криптиране или data extortion, и какво може да наруши този ход.
-twitterTitle: Как работи ransomware? | DefComs
-twitterDescription: Типични етапи на ransomware инцидент и важни защитни прекъсвачи.
+imageAlt: Stages and business impact in Ransomware incident
+ogDescription: A common model of ransomware incident, from initial access to
+  encryption or data exposure, and what might disrupt this move.
+twitterTitle: How does ransomware work? DefComs
+twitterDescription: Typical stages of ransomware incident and important security breakers.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +23,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/how-ransomware-works#webpage
         url: https://defcoms.eu/blog/how-ransomware-works
-        name: Как работи ransomware? Етапи, въздействие и защита
-        inLanguage: bg
+        name: How does ransomware work? Stages, impact and protection
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +37,20 @@ schema:
           "@id": https://defcoms.eu/blog/how-ransomware-works#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/how-ransomware-works#article
-        headline: Как работи ransomware? Етапи, въздействие и защита
-        description: "Обяснение на типични, но променливи етапи на ransomware инцидент: първоначален достъп, действия в средата, кражба на данни, криптиране или други форми на изнудване."
+        headline: How does ransomware work? Stages, impact and protection
+        description: "Explanations of typical but variable stages of ransomware
+          incident: initial access, actions in the middle, data theft,
+          encryption or other forms of blackmail."
         image: https://defcoms.eu/images/PR_image/Киберсигурност_за_бизнес_оцеляване.webp
         datePublished: 2026-10-07
         dateModified: 2026-10-07
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/how-ransomware-works#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -60,17 +64,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Как работи ransomware?
+            name: How does ransomware work?
             item: https://defcoms.eu/blog/how-ransomware-works
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -99,104 +103,105 @@ blog:
     - Attack lifecycle
   date: 2026-10-07
   order: 27
-  title: Как работи ransomware? Етапи на една атака
-  summary: Типичен, но променлив ход от първоначален достъп до въздействие, криптиране или изнудване.
+  title: How does ransomware work? Stages of an attack
+  summary: Typical but variable move from initial access to impact, encryption or
+    blackmail.
   image: /images/SocNoc/noc.webp
-  imageAlt: Етапи и защитни прекъсвачи при ransomware инцидент
+  imageAlt: Stages and protective breakers in a ransomware incident
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Как работи ransomware"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: How ransomware works"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Как работи <a href="/en/resources/glossary/ransomware">ransomware</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">How does it work? <a href="/en/resources/glossary/ransomware">ransomware</a>?</span>
         </nav>
         <article>
             <p class="blog-kicker">Ransomware · Attack lifecycle · Resilience</p>
-            <h1>Как работи ransomware? Етапи на една атака</h1>
-            <p class="blog-deck">Ransomware инцидентите могат да се развият от първоначален неразрешен достъп до разширяване на достъпа, въздействие върху данни и изнудване. Това е общ модел за разбиране на риска, не фиксиран сценарий: извършителите могат да пропуснат или променят етапи, а инцидентът може да включва кражба на данни без криптиране.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-07">7 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-07">7 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81_%D0%BE%D1%86%D0%B5%D0%BB%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5.webp" alt="Общи етапи и защитни прекъсвачи при ransomware инцидент" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>How does ransomware work? Stages of an attack</h1>
+            <p class="blog-deck">Ransomware incidents may develop from initial unauthorised access to extension of access, impact on data and extortion. This is a common risk understanding model, not a fixed scenario: perpetrators may miss or change stages, and the incident may include data theft without encryption.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-07">7 October 2026</time> · Updated: <time datetime="2026-10-07">7 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81_%D0%BE%D1%86%D0%B5%D0%BB%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5.webp" alt="General stages and protective breakers in a ransomware incident" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> Възможният ход включва initial access, действия за достигане до допълнителни системи или права, подготовка за въздействие, кражба на данни и/или криптиране, последвано от искане за откуп. Тези действия не винаги са в този ред и не присъстват във всеки случай. За защитата са важни ранните сигнали, ограничаването на достъпа, защитените копия и предварително договорен incident response.</p>
+            <p class="blog-callout"><strong>In short:</strong> The possible move includes initial access, actions to reach additional systems or rights, preparation for impact, data theft and/or encryption followed by a ransom demand. These actions are not always in that order and are not present at all. The early signals, the limitation of access, the protected copies and the previously agreed incident response are important for protection.</p>
 
-            <h2>Общ модел на развитие</h2>
+            <h2>Total development model</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Възможен етап</th><th>Какво може да се наблюдава</th><th>Къде може да се прекъсне рискът</th></tr></thead>
+                    <thead><tr><th>Possible stage</th><th>What can be observed</th><th>Where to break the risk</th></tr></thead>
                     <tbody>
-                        <tr><th>1. Първоначален достъп</th><td>Неоторизиран достъп чрез компрометирани идентичности, уязвим/изложен ресурс, <a href="/en/resources/glossary/phishing">phishing</a>, precursor malware или third-party път.</td><td>MFA, patching, защита на remote access, email controls, least privilege и ограничаване на third-party access.</td></tr>
-                        <tr><th>2. Разбиране на средата</th><td>Действия по акаунти, системи, групи и услуги, които могат да предшестват по-широк достъп или въздействие.</td><td>Identity and endpoint telemetry, минимални права, защита на администраторски акаунти и наблюдение на критични промени.</td></tr>
-                        <tr><th>3. Разширяване на достъпа</th><td>Достъп до допълнителни системи, акаунти или мрежови зони; възможно е да има странично движение.</td><td>Сегментация, отделни admin identities, контрол на привилегиите и своевременна ескалация на аномалии.</td></tr>
-                        <tr><th>4. Подготовка за въздействие</th><td>В някои инциденти се засягат logging, security controls или възможността за възстановяване; може да се събират или прехвърлят данни.</td><td>Защитени централизирани логове, alerts за промени, offline/immutable backups и ясни incident contacts.</td></tr>
-                        <tr><th>5. Криптиране или друго disruption</th><td>Данни/услуги стават недостъпни; въздействието може да се разшири до споделени ресурси или критични операции.</td><td><a href="/en/resources/glossary/edr">EDR</a>/<a href="/en/resources/glossary/soc">SOC</a> detection, containment по одобрен план, ограничени network paths и проверени recovery процедури.</td></tr>
-                        <tr><th>6. Искане и натиск</th><td>Ransom note, искане за плащане, заплаха за разкриване на данни или друго изнудване.</td><td>Утвърден incident response и комуникационен план, управление и правни съветници, запазване на доказателства.</td></tr>
+                        <tr><th>1. Initial access</th><td>Unauthorized access through compromised identities, vulnerable/exposed resource, <a href="/en/resources/glossary/phishing">phishing</a>, Precursor malware or third-party road.</td><td>MFA, patching, protection of remote access, email controls, least privatege and limiting third-party access.</td></tr>
+                        <tr><th>2. Understanding the Environment</th><td>Actions on accounts, systems, groups and services that may precede wider access or impact.</td><td>Identity and endpoint telemetry, minimum rights, protection of admin accounts and monitoring of critical changes.</td></tr>
+                        <tr><th>3. Extension of access</th><td>Access to additional systems, accounts or network areas; there may be lateral movement.</td><td>Segmentation, individual admin identities, control privileges and timely escalation of anomalies.</td></tr>
+                        <tr><th>4. Preparation for impact</th><td>Some incidents affect logging, security controls or the possibility of recovery; data may be collected or transferred.</td><td>Protected centralized logs, allerts for changes, offline/immutable backups and clear incident contacts.</td></tr>
+                        <tr><th>5. Encryption or other disruption</th><td>Data/services become inaccessible; the impact may be extended to shared resources or critical operations.</td><td><a href="/en/resources/glossary/edr">EDR</a>/<a href="/en/resources/glossary/soc">SOC</a> detection, maintenance according to approved plan, limited network paths and verified reconvery procedures.</td></tr>
+                        <tr><th>6. Request and pressure</th><td>Ransom note, payment request, threat of disclosure or other blackmail.</td><td>Confirmed incident response and communication plan, management and legal advisors, retention of evidence.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Таблицата показва възможни фази и защитни възможности, а не задължителна хронология или пълен списък. Някои атаки се развиват бързо, други използват достъп, който съществува от по-рано. Организациите трябва да оценяват доказателствата в конкретния случай, а не да приемат, че всеки етап непременно е настъпил.</p>
+            <p>The table shows possible phases and defenses, not mandatory chronology or complete list. Some attacks develop quickly, others use access that exists earlier. Organisations must assess the evidence in this case and not accept that each stage has necessarily occurred.</p>
 
-            <h2>Как се различават encryption, double extortion и data extortion?</h2>
-            <p><strong>Encryption ransomware</strong> блокира достъпа до данни или системи чрез криптиране и иска откуп за предполагаемо възстановяване. При <strong>double extortion</strong> извършителите комбинират криптиране с твърдение за откраднати данни и заплаха да ги публикуват. При <strong>data extortion</strong> натискът може да се основава на кражба и разкриване на данни без криптиране.</p>
-            <p>Твърдението в бележка за откуп не е достатъчно, за да се заключи кои данни са придобити или дали са публикувани. Разследването трябва да разделя наблюдаваните факти, наличните доказателства и твърденията на извършителя.</p>
+            <h2>How do encryption, double expansion and data expansion differ?</h2>
+            <p><strong>Encryption ransomware</strong> block access to data or systems by encryption and demand ransom for alleged recovery. In <strong>double extortion</strong> The perpetrators combine encryption with a claim of stolen data and a threat to publish them. In <strong>data extortion</strong> The pressure may be based on the theft and disclosure of data without encryption.</p>
+            <p>The claim in a ransom note is not sufficient to conclude which data was acquired or whether it was published. The investigation must divide the facts observed, the evidence available and the claims of the perpetrator.</p>
 
-            <h2>Какви сигнали могат да се появят преди криптиране?</h2>
+            <h2>What signals can occur before encryption?</h2>
             <ul>
-                <li>нетипични входове, промени в MFA или нови привилегии;</li>
-                <li>необичайно поведение на endpoints или администраторски инструменти;</li>
-                <li>неочаквани връзки между системи и мрежови сегменти;</li>
-                <li>промени по logging, security controls или backup management;</li>
-                <li>аномални операции с данни или изходящ трафик, когато такава telemetry е налична.</li>
+                <li>atypical inputs, changes in MFA or new privileges;</li>
+                <li>unusual behaviour of endpoints or admin instruments;</li>
+                <li>unexpected connections between systems and network segments;</li>
+                <li>changes to logging, security controls or backup management;</li>
+                <li>Anomalous data or outgoing traffic operations where such telemetry is available.</li>
             </ul>
-            <p>Един индикатор рядко доказва ransomware. SOC или отговорният екип трябва да го постави в контекст спрямо потребителя, asset-а, времевата линия, одобрените промени и други сигнали. Липсата на сигнал също не доказва, че няма компрометиране.</p>
+            <p>An indicator rarely proves ransomware. SOC or the responsible team must put it in context to the user, asset-a, time line, approved changes and other signals. The absence of a signal also does not prove that there is no compromise.</p>
 
-            <h2>Защо backup може да не е достатъчен сам по себе си?</h2>
-            <p>Копията помагат само ако са налични, защитени от неразрешена промяна и могат да бъдат възстановени в рамките на реалните нужди на организацията. Ако backup management е достижим от компрометирана идентичност или споделя същите административни пътища, рискът за възстановяването може да нарасне.</p>
-            <p>Затова ransomware готовността свързва превенция, детекция, реакция и възстановяване: отделяне на backup достъпа, offline или други защитени копия според архитектурата, тестване на restore, критичен asset inventory, logging, containment contacts и чиста recovery среда. Няма еднаква техническа рецепта за всички организации.</p>
+            <h2>Why can't backup be enough in itself?</h2>
+            <p>The copies only help if they are available, protected from unauthorised change and can be restored within the real needs of the organization. If backup management is achievable from compromised identity or shares the same administrative pathways, the risk of recovery can increase.</p>
+            <p>Therefore ransomware readiness connects prevention, detection, reaction and recovery: separation of backup access, offline or other protected copies according to architecture, testing of restore, critical asset inventory, logging, content contacts and clean reconvery environment. There is no same technical recipe for all organizations.</p>
 
-            <h2>Какво може да ограничи разпространението и въздействието?</h2>
-            <p>Подходящите мерки зависят от средата, но често включват MFA и отделни администраторски акаунти, patch management, сегментация, защита на endpoints, мониторинг на identity и мрежови събития, контрол на third-party достъпа и проверени резервни копия. CISA #StopRansomware Guide разглежда подготовка, превенция/mitigation и response; NIST ransomware profile свързва темата с по-широко управление на киберриска.</p>
-            <p>При вероятен инцидент следвайте утвърдения incident response plan и координирайте изолация, запазване на доказателства, уведомяване и възстановяване с отговорните екипи. Действията зависят от засегнатите активи и риска: не използвайте обща уеб статия като оперативна инструкция за конкретна криза.</p>
+            <h2>What can limit distribution and impact?</h2>
+            <p>The appropriate measures depend on the environment, but often include MFA and separate admin accounts, patch management, segmenting, protection of endpoints, monitoring of identity and network events, control of third-party access and verified backups. CISA #StopRansomware Guide examines preparation, prevention/mitigation and response; NIST ransomware profile connects the topic with wider cyber-Russian management.</p>
+            <p>In a probable incident follow the established incident response plan and coordinate isolation, retention of evidence, notification and recovery with the responsible teams. Actions depend on the affected assets and risk: do not use a common web article as an operational instruction for a particular crisis.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Всеки ransomware инцидент ли започва с phishing?</h3>
-            <p>Не. Възможни са различни входни пътища, включително компрометирани credentials, изложени услуги, уязвимости, precursor malware или third-party достъп. Определя се по evidence в конкретния случай.</p>
-            <h3>Първо ли се криптират файловете, а после се крадат данни?</h3>
-            <p>Няма универсален ред. Кражбата на данни може да предхожда криптирането, да се случи в друг момент или да бъде самостоятелна форма на изнудване.</p>
-            <h3>Може ли възстановяването от backup да приключи инцидента?</h3>
-            <p>Не непременно. Преди restore трябва да се оцени обхватът, достъпът, потенциалната persistence и целостта на backup-ите; иначе е възможно повторно компрометиране. Следвайте IR/recovery процес с отговорните специалисти.</p>
-            <h3>Гарантира ли EDR или SOC, че атаката ще бъде спряна?</h3>
-            <p>Не. Те могат да добавят telemetry, detection и ескалация според покритието и договора, но няма гаранция за откриване или спиране на всеки сценарий.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does every ransomware incident start with phishing?</h3>
+            <p>No. Different entry routes, including compromised creditals, exposed services, vulnerability, precursor malware or third-party access are possible. To be determined by the observation in this case.</p>
+            <h3>Is the files encrypted and then data stolen?</h3>
+            <p>There's no universal order. Data theft may precede encryption, occur at another time or be an independent form of blackmail.</p>
+            <h3>Can the recovery from backup end the incident?</h3>
+            <p>Not necessarily. Before restore, the scope, access, potential persistence and integrity of backups must be assessed; otherwise a re-conflict is possible. Follow the IR/recovery process with the responsible specialists.</p>
+            <h3>Does EDR or SOC guarantee that the attack will be stopped?</h3>
+            <p>No. They may add telemetry, detection and escalation according to cover and contract, but there is no guarantee of detection or suspension of any scenario.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-ransomware">Какво е ransomware? Криптиране, изнудване и риск за бизнеса</a></li>
-                <li><a href="/en/blog/how-soc-detects-ransomware">Как SOC открива ransomware? Ранни сигнали и реакция</a></li>
-                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: как да координирате реакцията</a></li>
-                <li><a href="/en/blog/what-does-soc-monitor">Какво наблюдава SOC? Системи, логове и сигнали</a></li>
-                <li><a href="/en/blog/pentest-report">Pentest report: находки, доказателства и remediation</a></li>
-                <li><a href="/en/services/ransomware-protection">Ransomware защита и превенция на DefComs</a></li>
-                <li><a href="/en/services/backup-disaster-recovery">Backup и Disaster Recovery услуги</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/what-is-ransomware">What is ransomware? Encryption, extortion and risk to business</a></li>
+                <li><a href="/en/blog/how-soc-detects-ransomware">How does SOC detect ransomware? Early signals and reaction</a></li>
+                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: how to coordinate the reaction</a></li>
+                <li><a href="/en/blog/what-does-soc-monitor">What's SOC watching? Systems, logs and signals</a></li>
+                <li><a href="/en/blog/pentest-report">Pentest report: findings, evidence and remediation</a></li>
+                <li><a href="/en/services/ransomware-protection">Ransomware protection and prevention of DefComs</a></li>
+                <li><a href="/en/services/backup-disaster-recovery">Backup and Disaster Recovery Services</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
-                <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA, FBI, NSA и MS-ISAC — #StopRansomware Guide: tactics, prevention и response</a></li>
+                <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA, FBI, NSA and MS-ISAC </a></li>
                 <li><a href="https://attack.mitre.org/techniques/T1486/" target="_blank" rel="noopener noreferrer">MITRE ATT&amp;CK T1486 — Data Encrypted for Impact</a></li>
                 <li><a href="https://csrc.nist.gov/pubs/ir/8374/r1/final" target="_blank" rel="noopener noreferrer">NIST IR 8374 Rev. 1 — Ransomware Risk Management: A Cybersecurity Framework Profile</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Подгответе се за ransomware сценарий</h2>
-                <p>Свържете сигналите и ескалациите с проверени backup и recovery процедури.</p>
-                <a class="btn btn-primary" href="/en/services/ransomware-protection">Ransomware защита</a>
-                <a class="btn btn-secondary" href="/en/services/incident-response">Incident Response услуги</a>
+                <h2>Prepare for ransomware scenario</h2>
+                <p>Connect signals and escalations with checked backup and reconvery procedures.</p>
+                <a class="btn btn-primary" href="/en/services/ransomware-protection">Ransomware Protection</a>
+                <a class="btn btn-secondary" href="/en/services/incident-response">Incident Response Services</a>
             </aside>
         </article>
     </main>

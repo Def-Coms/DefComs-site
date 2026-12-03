@@ -2,38 +2,52 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: CWE — определение | Речник по киберсигурност | DefComs
-description: CWE е каталог на типове слабости в софтуер и конфигурации; CVE са конкретните случаи, CWE — класовете проблеми зад тях.
+title: "CWE "
+description: "CWE is a catalogue of types of weaknesses in software and
+  configurations; CVE are the specific cases, CWE "
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: CWE — Речник по киберсигурност | DefComs
+ogTitle: "CWE "
 card:
   list: glossary
   order: 21
   title: CWE (Common Weakness Enumeration)
-  text: <strong>Дефиниция:</strong> Каталог на типовете слабости в софтуер и конфигурации; CVE са конкретните случаи, CWE — класовете проблеми зад тях.
-  cta: Пълна дефиниция за CWE →
+  text: "<strong>Definition:</strong> Catalogue of types of weaknesses in software
+    and configurations; CVE are the specific cases, CWE "
+  cta: Full definition of CWE →
 term:
   name: CWE (Common Weakness Enumeration)
   short: CWE
-  badge: Уязвимости
-  subtitle: "CWE: каталогът с видовете слабости в кода и настройките — класът зад конкретните дупки."
-  definition: CWE (Common Weakness Enumeration) е изброен каталог и класификация на често срещаните слабости в софтуер, хардуер и конфигурации. Всеки запис описва тип проблем (например инжектиране на код или невалидиран вход), който може да доведе до уязвимости.
-  importance: Докато CVE описва конкретна разкрита уязвимост, CWE описва класа слабости, който я поражда. Това помага на разработчици и тестери да мислят в категории, да прилагат системни мерки и да разпознават повтарящи се грешки.
-  how: Скенерите и статичният анализ отчитат находките си чрез CWE идентификатори; екипите използват класовете, за да приоритизират и да коригират корена, а не само симптома.
-  example: Много на пръв поглед различни уеб уязвимости споделят CWE-89 (инжектиране на SQL); лечението е общо — параметризирани заявки и валидация, а не една отделна кръпка.
+  badge: Vulnerability
+  subtitle: "CWE: the catalog with the types of weaknesses in the code and
+    settings the class behind the specific holes."
+  definition: CWE is a catalogue and classification of common weaknesses in
+    software, hardware and configurations. Each record describes a type of
+    problem (e.g. injection of a code or invalid input) that can lead to
+    vulnerability.
+  importance: While CVE describes a specific exposed vulnerability, CWE describes
+    the class of weaknesses that cause it. This helps developers and testers to
+    think in categories, implement systemic measures and recognize repeated
+    errors.
+  how: Scanners and static analysis report their findings through CWE identifiers;
+    teams use classes to prioritize and correct root rather than just the
+    symptom.
+  example: "Many seemingly different Web Vulnerabilities share CWE-89 (SQL
+    demand); the treatment is total "
   risks:
-    - Някои уязвимости имат погрешна или твърде обща CWE класификация; разчитането само на класа пропуска спецификата.
-    - CWE не казва къде точно е проблемът във вашата система — нужно е свързване с конкретния код или конфигурация.
+    - Some vulnerability has a wrong or too common CWE classification; relying
+      only on the class misses the specifics.
+    - "CWE does not say exactly where the problem is in your system "
   practices:
-    - Използвайте CWE, за да адресирате корена на цели класове проблеми в кода и настройките.
-    - Свързвайте CWE с обучение на разработчици и с ревизия на кода.
-    - Комбинирайте CWE с CVSS и контекст за реална приоритизация.
+    - Use CWE to address the root of whole class problems in the code and
+      settings.
+    - Connect CWE with developer training and code revision.
+    - Combine CWE with CVSS and context for real prioritization.
   related:
-    - text: Уеб приложение тест за проникване
+    - text: Web application penetration test
       href: /blog/web-application-pentest
-    - text: OWASP съответствие
+    - text: OWASP Compliance
       href: /compliance/owasp
   sources:
     - text: MITRE CWE

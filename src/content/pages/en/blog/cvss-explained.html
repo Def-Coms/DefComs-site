@@ -1,13 +1,16 @@
 ---
 lastmod: 2026-10-06
-title: "CVSS 4.0: какво означава оценката на уязвимост? | DefComs"
-description: "Обяснение на CVSS 4.0: Base, Threat, Environmental и Supplemental metrics, severity скалата, vector string и разликата между severity и бизнес риск."
+title: "CVSS 4.0: what does vulnerability assessment mean? DefComs"
+description: "Explanations of CVSS 4.0: Base, Threat, Environmental and
+  Supplemental Metrics, Severity Scale, vector string and difference between
+  severity and business risk."
 ogType: article
 image: https://defcoms.eu/images/PR_image/Киберсигурност_4.0__Инструменти_и_стратегии.webp
-imageAlt: Оценка и приоритизиране на уязвимости с CVSS
-ogDescription: Как се чете CVSS 4.0 score и vector и защо техническата severity не е равна на бизнес риск.
-twitterTitle: "CVSS 4.0: score, metrics и vector | DefComs"
-twitterDescription: Практическо ръководство за CVSS 4.0 и използването му във vulnerability management.
+imageAlt: Assessment and prioritization of vulnerability with CVSS
+ogDescription: How to read CVSS 4.0 score and vector and why technical severity
+  is not equal to business risk.
+twitterTitle: "CVSS 4.0: score, metrics and driver "
+twitterDescription: Practical guide for CVSS 4.0 and its use in vulnerability management.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +24,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/cvss-explained#webpage
         url: https://defcoms.eu/blog/cvss-explained
-        name: "CVSS 4.0: score, metric groups и приоритизиране"
-        inLanguage: bg
+        name: "CVSS 4.0: score, metric groups and prioritization"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +38,20 @@ schema:
           "@id": https://defcoms.eu/blog/cvss-explained#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/cvss-explained#article
-        headline: "CVSS 4.0: score, metric groups и приоритизиране"
-        description: Обяснение на CVSS 4.0 metric groups, score nomenclature, severity ratings и vector string, с акцент, че CVSS Base е техническа severity, не самостоятелен бизнес риск.
+        headline: "CVSS 4.0: score, metric groups and prioritization"
+        description: Explanations of CVSS 4.0 metric groups, score nomenclature,
+          severity ratings and vector string, with the emphasis that CVSS Base
+          is a technical severity, not an independent business risk.
         image: https://defcoms.eu/images/PR_image/Киберсигурност_4.0__Инструменти_и_стратегии.webp
         datePublished: 2026-10-06
         dateModified: 2026-10-06
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/cvss-explained#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/k-petrov
-          name: К. Петров
+          name: C. Petrov
           jobTitle: Founder and Chief Analyst Expert
           url: https://defcoms.eu/about/team/author/k-petrov
         publisher:
@@ -61,17 +66,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: CVSS 4.0
             item: https://defcoms.eu/blog/cvss-explained
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -100,126 +105,127 @@ blog:
     - Vulnerability Management
   date: 2026-10-06
   order: 31
-  title: "CVSS 4.0: какво означава оценката на уязвимост?"
-  summary: Metric groups, severity скала, vector string и разликата между техническа severity и бизнес риск.
+  title: "CVSS 4.0: what does vulnerability assessment mean?"
+  summary: Metric groups, severity scale, vector string and the difference between
+    technical severity and business risk.
   image: /images/Sentinel/Sentinel_ops_center.webp
-  imageAlt: CVSS 4.0 severity и vulnerability prioritization
+  imageAlt: CVSS 4.0 severity and vulnerability prioritization
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: CVSS 4.0"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: CVSS 4.0"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/cvss">CVSS</a> 4.0</span>
         </nav>
         <article>
             <p class="blog-kicker">Vulnerability Management · CVSS</p>
-            <h1>CVSS 4.0: какво означава оценката на уязвимост?</h1>
-            <p class="blog-deck">CVSS (Common Vulnerability Scoring System) е отворена рамка за описание на характеристиките и техническата severity на уязвимост. Версия 4.0 използва Base, Threat, Environmental и Supplemental metric groups. Числовият резултат е полезен за сравнение и комуникация, но CVSS Base score сам по себе си не е бизнес риск или автоматично решение за реда на remediation.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/mikhail-georgiev">Михаил Георгиев</a> · Публикувано: <time datetime="2026-10-06">6 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-06">6 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="Оценка на техническата severity и приоритетите за remediation" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>CVSS 4.0: what does vulnerability assessment mean?</h1>
+            <p class="blog-deck">CVSS (Common Vulnerability Scoring System) is an open framework for describing the characteristics and technical severity of vulnerability. Version 4.0 uses Base, Threat, Environmental and Supplemental metric groups. The numerical result is useful for comparison and communication, but CVSS Base score itself is not a business risk or an automatic solution to the order of remediation.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/mikhail-georgiev">Mikhail Georgiev</a> · Posted: <time datetime="2026-10-06">6 October 2026</time> · Updated: <time datetime="2026-10-06">6 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8_%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8.webp" alt="Assessment of technical severity and priorities for remediation" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> CVSS 4.0 score варира от 0.0 до 10.0 и се извежда от metric vector. Base score описва присъщата техническа severity при стандартните допускания; Threat и Environmental metrics могат да я уточнят за текущата заплаха и конкретната среда. Supplemental metrics добавят контекст, но не променят числовия CVSS score. За приоритет на поправка добавете asset criticality, експозиция, реална заплаха, контроли и бизнес въздействие.</p>
+            <p class="blog-callout"><strong>In short:</strong> CVSS 4.0 score ranges from 0.0 to 10.0 and is extracted from a metric vector. Base score describes the inherent technical severity in standard assumptions; Threat and Environmental metrics can specify it for the current threat and the specific environment. Supplemental metrics add context, but do not change the number CVSS score. As a priority of correction add asset criticality, exposure, real threat, controls and business impact.</p>
 
-            <h2>CVSS 4.0 severity скала</h2>
+            <h2>CVSS 4.0 severity scale</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Score</th><th>Qualitative rating</th><th>Интерпретация</th></tr></thead>
+                    <thead><tr><th>Score</th><th>Qualitative rating</th><th>Interpretation</th></tr></thead>
                     <tbody>
-                        <tr><th>0.0</th><td>None</td><td>Нулева числова severity според CVSS оценката; преценете дали записът е приложим към засегнатия продукт и версия.</td></tr>
-                        <tr><th>0.1–3.9</th><td>Low</td><td>Нисък диапазон на техническа severity.</td></tr>
-                        <tr><th>4.0–6.9</th><td>Medium</td><td>Среден диапазон на техническа severity.</td></tr>
-                        <tr><th>7.0–8.9</th><td>High</td><td>Висок диапазон на техническа severity.</td></tr>
-                        <tr><th>9.0–10.0</th><td>Critical</td><td>Критичен диапазон на техническа severity.</td></tr>
+                        <tr><th>0.0</th><td>None</td><td>Zero number severity according to CVSS assessment; determine whether the record is applicable to the product and version concerned.</td></tr>
+                        <tr><th>0.1–3.9</th><td>Low</td><td>Low range of technical severity.</td></tr>
+                        <tr><th>4.0–6.9</th><td>Medium</td><td>Average range of technical severity.</td></tr>
+                        <tr><th>7.0–8.9</th><td>High</td><td>High range of technical severity.</td></tr>
+                        <tr><th>9.0–10.0</th><td>Critical</td><td>Critical range of technical severity.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Тези qualitative ratings са стандартните диапазони в CVSS v4.0. Те описват severity, не вероятността конкретната организация да бъде атакувана и не задават сами по себе си срок за patch.</p>
+            <p>These quantitative ratings are standard ranges in CVSS v4.0. They describe severity, not the likelihood that the specific organization will be attacked and do not set themselves a period for Patch.</p>
 
-            <h2>Какви metric groups използва CVSS v4.0?</h2>
+            <h2>What metric groups does CVSS v4.0 use?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Metric group</th><th>Кой контекст описва?</th><th>Какво включва?</th></tr></thead>
+                    <thead><tr><th>Metric group</th><th>What context describes?</th><th>What does it involve?</th></tr></thead>
                     <tbody>
-                        <tr><th>Base</th><td>Присъщи характеристики на уязвимостта, които са постоянни във времето и между среди.</td><td>Exploitability и impact; score се основава на стандартизирания вектор.</td></tr>
-                        <tr><th>Threat</th><td>Променящи се във времето характеристики на заплахата.</td><td>Exploit Maturity (E): налични данни за атаки, PoC и зрелост на експлоатацията.</td></tr>
-                        <tr><th>Environmental</th><td>Условията на конкретната организация и внедряване.</td><td>Security requirements и modified base metrics, например критичността на актива или компенсиращи контроли.</td></tr>
-                        <tr><th>Supplemental</th><td>Допълнителен контекст, който организацията може да използва в собствените си решения.</td><td>Например Safety, Automatable, Recovery, Value Density, Vulnerability Response Effort и Provider Urgency; тези метрики не променят CVSS score.</td></tr>
+                        <tr><th>Base</th><td>Present characteristics of vulnerability that are constant in time and between environments.</td><td>Exploitability and impact; score is based on the standardised vector.</td></tr>
+                        <tr><th>Threat</th><td>Time-changing characteristics of the threat.</td><td>Exploit Material (E): available data on attacks, PoC and operation maturity.</td></tr>
+                        <tr><th>Environmental</th><td>The conditions of the specific organisation and implementation.</td><td>Security requirements and modified base metrics, such as asset criticality or compensation controls.</td></tr>
+                        <tr><th>Supplemental</th><td>An additional context that the organisation can use in its own decisions.</td><td>For example Safety, Automatic, Recovery, Value Density, Vulnerability Response Effort and Provider Urgency; these metrics do not change CVSS score.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Какво описват Base metrics?</h2>
-            <p>Base group се състои от exploitability и impact метрики. Не е необходимо да наизустявате всички кодове, но разбирането им помага да проверите защо уязвимостта е получила конкретен score.</p>
+            <h2>What do Base metrics describe?</h2>
+            <p>Base group consists of expansion and impact metrics. You do not need to memorize all the codes, but understanding helps them to check why vulnerability has received a specific score.</p>
             <ul>
-                <li><strong>Exploitability:</strong> Attack Vector (AV), Attack Complexity (AC), Attack Requirements (AT), Privileges Required (PR) и User Interaction (UI) описват условията и усилията, необходими за успешна експлоатация.</li>
-                <li><strong>Въздействие върху уязвимата система:</strong> Vulnerable System Confidentiality, Integrity и Availability (VC/VI/VA) оценяват последиците за системата, която съдържа слабостта.</li>
-                <li><strong>Въздействие върху последваща система:</strong> Subsequent System Confidentiality, Integrity и Availability (SC/SI/SA) отразяват доказуемо въздействие върху отделен последващ security domain, когато такова има.</li>
+                <li><strong>Exploitability:</strong> Attack Vector (AV), Attack Complexity (AC), Attack Requirements (AT), Privileges Required (PR) and User Interaction (UI) describe the conditions and efforts necessary for successful operation.</li>
+                <li><strong>Impact on the vulnerable system:</strong> Vulnerable System Confidentity, Integrity and Availability (VC/VI/VA) assess the consequences for the system that contains weakness.</li>
+                <li><strong>Impact on a subsequent system:</strong> Subsequent System Confidentity, Integrity and Availability (SC/SI/SA) reflect a proven impact on a separate subsequent security domain when available.</li>
             </ul>
-            <p>CVSS v4.0 замества по-ранното понятие за Scope с отделно описание на Vulnerable System и Subsequent System impact. Не задавайте impact извън разумно обоснованите резултати от уязвимостта.</p>
+            <p>CVSS v4.0 replaces the earlier Scope concept with a separate description of the Vulnerable System and Subsequent System impact. Do not ask an impact beyond reasonably justified vulnerability results.</p>
 
-            <h2>Какво означават CVSS-B, CVSS-BT, CVSS-BE и CVSS-BTE?</h2>
-            <p>Score nomenclature уточнява кои групи са оценени и включени в резултата:</p>
+            <h2>What does CVSS-B, CVSS-BT, CVSS-BE and CVSS-BTE mean?</h2>
+            <p>Score nomenclature specifies which groups are rated and included in the result:</p>
             <ul>
                 <li><strong>CVSS-B:</strong> Base metrics;</li>
-                <li><strong>CVSS-BT:</strong> Base и Threat;</li>
-                <li><strong>CVSS-BE:</strong> Base и Environmental;</li>
-                <li><strong>CVSS-BTE:</strong> Base, Threat и Environmental.</li>
+                <li><strong>CVSS-BT:</strong> Base and Threat;</li>
+                <li><strong>CVSS-BE:</strong> Base and Environmental;</li>
+                <li><strong>CVSS-BTE:</strong> Base, Threat and Environmental.</li>
             </ul>
-            <p>В CVSS v4.0 липсващите Threat или Environmental стойности се третират като Not Defined (X) в изчислението. Затова при споделяне на score посочвайте nomenclature и vector string, за да е ясно кои оценки са приложени. Supplemental group може да се добави към vector-а за контекст, но не се включва в числовия score.</p>
+            <p>In CVSS v4.0 missing Threat or Environmental values are treated as Not Defined (X) in the calculation. Therefore, when sharing score, indicate nomenclature and vector string to make it clear which assessments are applied. Subplemental group can be added to the vector for context, but not included in the number score.</p>
 
-            <h2>Как да четете vector string?</h2>
-            <p>Vector string е компактният запис на стойностите на метриките, използвани за score. Например следният базов вектор от примерите на FIRST описва мрежово достижима уязвимост без нужни предишни права или user interaction, с високо въздействие върху поверителността на уязвимата система:</p>
+            <h2>How to read a vector string?</h2>
+            <p>Vector string is the compact recording of the metric values used for score. For example, the following basic vector from the FIRST examples describes network-attainable vulnerability without the necessary prior rights or user interaction, with a high impact on the confidentiality of the vulnerable system:</p>
             <p class="blog-callout"><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p>
-            <p>Префиксът указва версията, а всяка двойка код/стойност задава метрика. FIRST дава този пример с CVSS-B score 8.7. Това е демонстрация на формата и оценката, не универсален резултат за сходни уязвимости. Използвайте FIRST calculator или проверете източника на конкретния <a href="/en/resources/glossary/cve">CVE</a>, версията на продукта и допусканията за vector-а.</p>
+            <p>The prefix indicates the version and each code/value pair sets the meter. FIRST gives this example with CVSS-B score 8.7. This is a demonstration of form and assessment, not a universal result of similar vulnerability. Use FIRST calculator or check the source of the specific <a href="/en/resources/glossary/cve">CVE</a>, the product version and the assumptions for the vector.</p>
 
-            <h2>Severity не е същото като риск</h2>
-            <p>CVSS Base описва присъщите технически характеристики на уязвимостта и често се предоставя от vendor или оценител. Реалният приоритет за организацията може да е различен според:</p>
+            <h2>Severity is not the same as risk.</h2>
+            <p>CVSS Base describes the inherent technical characteristics of vulnerability and is often provided by vendor or valuer. The real priority for the organisation may be different according to:</p>
             <ul>
-                <li>дали засегнатата версия и конфигурация действително се използват;</li>
-                <li>дали активът е изложен към интернет или е достъпен само в ограничена зона;</li>
-                <li>наличие на наблюдавана експлоатация, PoC или приложима <a href="/en/resources/glossary/cti">threat intelligence</a>;</li>
-                <li>критичността на системата, вида данни и зависимостите на бизнес услугите;</li>
-                <li>съществуващи компенсиращи контроли, достъпни mitigation мерки и operational constraints.</li>
+                <li>whether the version and configuration concerned are actually used;</li>
+                <li>whether the asset is exposed to the Internet or only accessible in a restricted area;</li>
+                <li>existence of observed operation, PoC or applicable <a href="/en/resources/glossary/cti">threat intelligence</a>;</li>
+                <li>criticality of the system, data type and dependence of business services;</li>
+                <li>existing compensatory controls, accessible migitation measures and operational constants.</li>
             </ul>
-            <p>Threat и Environmental groups могат да подобрят контекста в рамките на CVSS, но не покриват всички бизнес, правни, финансови и operational фактори. Използвайте score като един от входовете във vulnerability management и risk assessment, а не като самостоятелен заместител на преценката.</p>
+            <p>Threat and Environmental groups can improve the context within CVSS, but do not cover all business, legal, financial and operational factors. Use score as one of the inputs to vulnerability management and risk assessment, not as a stand-alone substitute for judgment.</p>
 
-            <h2>Практичен процес за приоритизиране</h2>
+            <h2>Practical prioritization process</h2>
             <ol>
-                <li>Потвърдете идентификатора на уязвимостта, засегнатия продукт/версия и приложимостта към реалната среда.</li>
-                <li>Запазете получените score, CVSS версия, nomenclature и vector string; не смесвайте стойности от различни CVSS версии.</li>
-                <li>Проверете threat информацията и актуалния статус на експлоатация от надеждни източници.</li>
-                <li>Добавете asset criticality, exposure, данни, компенсиращи контроли и зависимостите на услугата.</li>
-                <li>Определете remediation/mitigation приоритет, отговорен екип и срок според вътрешната методика и приложимите задължения.</li>
-                <li>Документирайте решенията и повторно оценете при промяна на threat или environmental контекста.</li>
+                <li>Confirm vulnerability identifier, product/version and applicability to the real environment.</li>
+                <li>Save the score, CVSS version, nomenclature and vector string; do not mix values from different CVSS versions.</li>
+                <li>Check the thread information and current status of operation from reliable sources.</li>
+                <li>Add asset criticality, exposure, data, compensation controls and service dependencies.</li>
+                <li>Determine remediation/mitigation priority, responsible team and period according to internal methodology and applicable obligations.</li>
+                <li>Document solutions and re-evaluate when changing the thread or environmental context.</li>
             </ol>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>CVSS score от 9.0 означава ли, че уязвимостта ще бъде атакувана?</h3>
-            <p>Не. Score описва severity според избраните метрики. Вероятността и актуалната експлоатация се разглеждат отделно чрез Threat data и организацията трябва да отчете своята експозиция и контроли.</p>
-            <h3>Висок CVSS винаги ли трябва да се поправи преди среден?</h3>
-            <p>Не автоматично. CVSS е важен вход, но валидната последователност зависи и от засегнатия актив, външната достижимост, реалната заплаха, бизнес последствията и наличната mitigation.</p>
-            <h3>Може ли да сравнявам score от CVSS 3.1 и 4.0 директно?</h3>
-            <p>Внимателно. Версиите имат различни метрики и методики, затова посочвайте версията, източника и vector-а и избягвайте да третирате числата като напълно взаимозаменяеми.</p>
-            <h3>Трябва ли да публикувам vector string заедно със score?</h3>
-            <p>Да. FIRST изисква при публикуване на CVSS данни да се предоставят и score, и vector string, така че читателят да може да разбере и проследи оценката.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does CVSS score by 9.0 mean that vulnerability will be attacked?</h3>
+            <p>No. Score describes severity according to the chosen metrics. The probability and current operation shall be dealt with separately through Threat data and the organisation shall take into account its exposure and controls.</p>
+            <h3>Does high CVSS always have to be corrected before medium?</h3>
+            <p>Not automatically. CVSS is an important input, but the valid sequence depends on the affected asset, external reach, real threat, business consequences and available mitigation.</p>
+            <h3>Can I compare score from CVSS 3.1 and 4.0 directly?</h3>
+            <p>Careful. Versions have different metrics and methodologies, so indicate the version, source and vector and avoid treating numbers as completely interchangeable.</p>
+            <h3>Should I post a vector string along with score?</h3>
+            <p>Yes. FIRST requires when publishing CVSS data to be provided both score, and vector string so that the reader can understand and track the evaluation.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/pentest-report">Pentest report: находки, доказателства и remediation</a></li>
-                <li><a href="/en/blog/what-is-penetration-testing">Какво е penetration testing? Цел, процес и резултат</a></li>
-                <li><a href="/en/blog/types-of-penetration-testing">Видове penetration testing</a></li>
-                <li><a href="/en/blog/network-pentest">Network pentest: какво проверява тестът на мрежата?</a></li>
-                <li><a href="/en/blog/cloud-pentest">Cloud pentest: scope и тестови области</a></li>
-                <li><a href="/en/services/penetration-testing">Penetration Testing услуги на DefComs</a></li>
-                <li><a href="/en/spravochnik">Киберсигурност и стандарти: справочник</a></li>
+                <li><a href="/en/blog/pentest-report">Pentest report: findings, evidence and remediation</a></li>
+                <li><a href="/en/blog/what-is-penetration-testing">What is penetration testing? Purpose, process and result</a></li>
+                <li><a href="/en/blog/types-of-penetration-testing">Species penetration testing</a></li>
+                <li><a href="/en/blog/network-pentest">Network pentest: what does the network test check?</a></li>
+                <li><a href="/en/blog/cloud-pentest">Cloud pentest: skope and test areas</a></li>
+                <li><a href="/en/services/penetration-testing">Penetration Testing Services of DefComs</a></li>
+                <li><a href="/en/spravochnik">Cybersecurity and Standards: Guide</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://www.first.org/cvss/v4.0/specification-document" target="_blank" rel="noopener noreferrer">FIRST — CVSS v4.0 Specification Document</a></li>
                 <li><a href="https://www.first.org/cvss/v4.0/user-guide" target="_blank" rel="noopener noreferrer">FIRST — CVSS v4.0 User Guide</a></li>
@@ -228,10 +234,10 @@ blog:
             </ul>
 
             <aside class="blog-cta">
-                <h2>Искате по-добре да приоритизирате находките?</h2>
-                <p>Използвайте CVSS score за техническа severity, след което добавете реалния актив, заплаха, бизнес въздействие и remediation ограничения.</p>
-                <a class="btn btn-primary" href="/en/services/penetration-testing">Penetration Testing услуги</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>You want to prioritize the findings better?</h2>
+                <p>Use CVSS score for technical severity, then add the real asset, threat, business impact and remediation restrictions.</p>
+                <a class="btn btn-primary" href="/en/services/penetration-testing">Penetration Testing Services</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

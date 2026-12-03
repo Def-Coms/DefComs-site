@@ -6,9 +6,10 @@ const locale = page?.locale ?? 'bg';
 const isBg = locale === 'bg';
 const url = page?.canonical ?? site.url + (path === '/' ? '/' : path);
 const otherLocale = isBg ? 'en' : 'bg';
-const otherUrl = isBg
-  ? url.replace(site.url + '/', site.url + '/en/')
-  : url.replace(site.url + '/en/', site.url + '/');
+const barePath = (path ?? '/').replace(/^\/(bg|en)/, '') || '/';
+const localeUrl = (l: string) => site.url + '/' + l + (barePath === '/' ? '' : barePath);
+const otherUrl = localeUrl(otherLocale);
+const bgUrl = localeUrl('bg');
 const ogTitle = page?.ogTitle ?? page?.title;
 const ogDescription = page?.ogDescription ?? page?.description;
 const image = page?.image ?? (page?.article ? site.url + page.article.image : site.defaultImage);
@@ -38,9 +39,9 @@ const schema: object[] = page?.schema ?? generated;
 <meta name="robots" content={robots} />
 {Object.entries(page?.meta ?? {}).map(([name, content]) => <meta name={name} content={content as string} />)}
 <link rel="canonical" href={url} />
-<link rel="alternate" hreflang="bg" href={isBg ? url : otherUrl} />
+<link rel="alternate" hreflang="bg" href={isBg ? url : bgUrl} />
 <link rel="alternate" hreflang="en" href={isBg ? otherUrl : url} />
-<link rel="alternate" hreflang="x-default" href={url} />
+<link rel="alternate" hreflang="x-default" href={bgUrl} />
 <link rel="sitemap" type="application/xml" title="Sitemap" href={site.url + '/sitemap.xml'} />
 <link rel="alternate" type="text/plain" href={site.url + '/llms.txt'} title="LLMs.txt" />
 <meta property="og:type" content={page?.ogType ?? (a ? 'article' : 'website')} />

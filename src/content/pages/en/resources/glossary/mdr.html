@@ -2,43 +2,58 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: MDR — определение | Речник по киберсигурност | DefComs
-description: MDR е управлявана услуга, при която външен екип денонощно следи крайните точки и алармите, разследва ги и поема първоначалната реакция.
+title: "MDR "
+description: MDR is a managed service where an external team 24/7 monitors the
+  endpoints and alarms, investigates them and takes the initial response.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: MDR — Речник по киберсигурност | DefComs
+ogTitle: "MDR "
 card:
   list: glossary
   order: 15
   title: MDR (Managed Detection &amp; Response)
-  text: <strong>Дефиниция:</strong> Управлявана услуга, при която външен екип денонощно следи крайните точки и алармите, разследва ги и поема първоначалната реакция.
-  cta: Пълна дефиниция за MDR →
+  text: <strong>Definition:</strong> Managed service where an outside team 24/7
+    monitors the endpoints and alarms, investigates them and takes the initial
+    response.
+  cta: Full definition of MDR →
 term:
   name: MDR (Managed Detection and Response)
   short: MDR
-  badge: Услуги
-  subtitle: "Управлявано засичане и реакция: външен екип гледа телеметрията вместо вас и действа при заплаха."
-  definition: MDR (Managed Detection and Response) е абонаментна услуга, при която доставчикът поема ежедневното наблюдение, разследване и първоначална реакция върху сигнали от крайни точки и други източници — обикновено въз основа на EDR/XDR телеметрия — денонощно.
-  importance: "Много организации имат инструменти за засичане, но нямат хора, които да ги гледат денонощно и да реагират. MDR запълва този дефицит: предоставя експертиза и непрекъснатост без изграждането на собствен SOC."
-  how: Агентите изпращат телеметрия към платформата на доставчика; анализаторите на MDR приоритизират и разследват алармите, при потвърдена заплаха изпълняват договорени стъпки за задържане (изолират машина, спират процес) и ескалират към клиента.
-  example: Клиентът няма нощен екип; MDR доставчикът открива опит за изпълнение на ransomware в 03:00, изолира машината и уведомява отговорното лице, преди щетите да се разпространят.
+  badge: Services
+  subtitle: "Controlled detection and response: an outside team looks at telemetry
+    for you and acts under threat."
+  definition: "MDR (ManagedDetection and Response) is a subscription service
+    whereby the provider assumes daily monitoring, investigation and initial
+    reaction to signals from end points and other sources "
+  importance: "Many organizations have tools to detect, but they don't have people
+    to watch them around the clock and react. MDR fills this deficit: provides
+    expertise and continuity without building its own SOC."
+  how: Agents send telemetry to the supplier's platform; MDR analysts prioritize
+    and investigate alarms; in case of confirmed threat they execute agreed
+    detention steps (insulate a machine, stop a process) and escalate to the
+    customer.
+  example: The client does not have a night team; the MDR provider detects an
+    attempt to perform ransomware at 03:00, isolates the machine and informs the
+    responsible person before the damage spreads.
   risks:
-    - MDR, ограничен само до крайни точки, пропуска атаки, които минават през мрежата, имейла или облака.
-    - Без договорени права за реакция услугата само сигнализира, а не задържа.
+    - MDR, limited only to endpoints, misses attacks that go through the
+      network, email or cloud.
+    - Without agreed response rights, the service only signals and does not hold.
   practices:
-    - Изяснете обхвата (само крайни точки или разширен) и правата за намеса на доставчика.
-    - Договорете ясни нива за реакция при заплаха, не само отчети.
-    - Свържете MDR с вашия план за реакция при инцидент и с backup.
+    - Explain the scope (only end points or extended) and the rights of
+      intervention of the supplier.
+    - Contract clear levels of threat response, not just reports.
+    - Connect MDR to your incident response plan and backup.
   related:
-    - text: SOC като услуга
+    - text: SOC as a service
       href: /services/soc-monitoring
-    - text: EDR срещу XDR
+    - text: EDR versus XDR
       href: /blog/edr-vs-xdr
-    - text: SOC срещу MSSP
+    - text: SOC vs MSSP
       href: /blog/soc-vs-mssp
   sources:
-    - text: CISA — агенция по киберсигурност и инфраструктура
+    - text: "CISA "
       href: https://www.cisa.gov/
       external: true
   updated: 21.10.2026

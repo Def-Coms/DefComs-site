@@ -2,41 +2,55 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: PAM — определение | Речник по киберсигурност | DefComs
-description: PAM защитава и контролира привилегированите акаунти — администратори, root и service акаунти — чрез съхранение на удостоверения, запис на сесии и най-малки права.
+title: "PAM "
+description: "The PAM protects and controls the privileged accounts of "
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: PAM — Речник по киберсигурност | DefComs
+ogTitle: "PAM "
 card:
   list: glossary
   order: 27
   title: PAM (Privileged Access Management)
-  text: <strong>Дефиниция:</strong> Защитава и контролира привилегированите акаунти — администратори, root и service акаунти — чрез съхранение на удостоверения и запис на сесии.
-  cta: Пълна дефиниция за PAM →
+  text: <strong>Definition:</strong> It protects and controls the privileged
+    accounts .
+  cta: Full definition of PAM →
 term:
   name: PAM (Privileged Access Management)
   short: PAM
-  badge: Самоличност
-  subtitle: "PAM: пази „майстор ключовете“ — администраторския достъп, който дава пълен контрол."
-  definition: PAM (Privileged Access Management) е клас решения за защита на привилегированите самоличности и достъпи (администратори, root, service и аварийни акаунти) чрез централно съхранение на удостоверения, контролиран достъп, запис на сесии и временни, ограничени права.
-  importance: Привилегированите акаунти са най-ценната мишена — те дават контрол над цели системи и домейни. PAM намалява риска, като премахва споделяните пароли, налага удостоверяване и запис за всяка администраторска дейност.
-  how: PAM съхранява поверителните удостоверения в криптирано хранилище, предоставя ги само след политики за достъп, ги ротира автоматично и записва сесиите; администраторите получават временни, минимално привилегирани права вместо постоянен пълен достъп.
-  example: Администратор иска достъп до production сървър; PAM осигурява еднократно, одитирано и записано влизане с временни права, след което удостоверенията се ротират.
+  badge: Identity
+  subtitle: "PAM: protects the master keys."
+  definition: PAM (Privaled Access Management) is a class of solutions to protect
+    privileged identities and accesses (administrators, root, service and
+    emergency accounts) through central storage of certificates, controlled
+    access, recording of sessions and temporary, limited rights.
+  importance: The privileged accounts are the most valuable target they give
+    control over entire systems and domains. PAM reduces the risk by removing
+    shared passwords, requiring authentication and recording for each admin
+    activity.
+  how: PAM stores confidential certificates in an encrypted repository, provides
+    them only after access policies, Rotates them automatically and records the
+    sessions; Administrators receive temporary, minimally privileged rights
+    instead of permanent full access.
+  example: An administrator requests access to a product server; PAM provides a
+    single, audited and recorded entry with temporary rights, then the
+    certificates are Rotated.
   risks:
-    - Неуправляваните service и аварийни акаунти оставят задни врати, дори PAM да е внедрен за хората.
-    - Липсата на запис на сесиите не оставя доказателства при инцидент.
+    - Unmanaged service and emergency accounts leave back doors, even if PAM is
+      embedded for people.
+    - The lack of recording of the sessions leaves no evidence of an accident.
   practices:
-    - Открийте и управлявайте всички привилегировани акаунти, включително service и споделяните.
-    - Изисквайте удостоверяване, права точно навреме и запис на сесиите.
-    - Ротирайте удостоверенията автоматично и преглеждайте редовно кой какво е правил.
+    - Find and manage all privileged accounts, including service and shared
+      accounts.
+    - Request authentication, rights just in time and recording sessions.
+    - Rotate the certificates automatically and review regularly who did what.
   related:
-    - text: Zero Trust услуги
+    - text: Zero Trust Services
       href: /services/zero-trust
-    - text: Zero Trust мрежа
+    - text: Zero Trust Network
       href: /blog/zero-trust-network
   sources:
-    - text: NIST SP 800-53 — контроли за информационна сигурност
+    - text: NIST SP 800-53 Information Security Controls
       href: https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
       external: true
   updated: 21.10.2026

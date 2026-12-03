@@ -2,41 +2,59 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: NOC — определение | Речник по киберсигурност | DefComs
-description: NOC е оперативен център, който наблюдава достъпността, производителността и здравето на мрежовата инфраструктура; фокусът му е върху сервиса, не върху заплахите.
+title: "NOC "
+description: NOC is an operational centre that monitors the accessibility,
+  productivity and health of network infrastructure; its focus is on service,
+  not on threats.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: NOC — Речник по киберсигурност | DefComs
+ogTitle: "NOC "
 card:
   list: glossary
   order: 8
   title: NOC (Network Operations Center)
-  text: <strong>Дефиниция:</strong> Оперативен център за управление и мониторинг на достъпността, производителността и здравето на мрежовата инфраструктура.
-  cta: Пълна дефиниция за NOC →
+  text: <strong>Definition:</strong> Operational Centre for the Management and
+    Monitoring of accessibility, productivity and health of network
+    infrastructure.
+  cta: Full definition of NOC →
 term:
   name: NOC (Network Operations Center)
   short: NOC
-  badge: Операции
-  subtitle: "Център за мрежови операции: непрекъснат мониторинг на достъпността и производителността на инфраструктурата."
-  definition: NOC (Network Operations Center, център за мрежови операции) е екип и процес за денонощно наблюдение на достъпността, капацитета и производителността на мрежовата и системната инфраструктура — линкове, устройства, сървъри и услуги.
-  importance: Докато SOC се фокусира върху злонамерена дейност, NOC осигурява, че сервисите просто работят. Повечето прекъсвания първоначално изглеждат като „бавна мрежа“ или „недостъпен сервис“, и NOC съкращава времето за откриване и отстраняване на тези проблем с наличността.
-  how: NOC използва инструменти за наблюдение на наличност и метрики (проверки за достъпност, SNMP, потоци, статус на услуги), задава прагове и аларми, следи табла за управление и прилага документирани стъпки за възстановяване на сервиса или ескалация към отговорния екип.
-  example: Пик на натоварването на основен мрежови превключвател и влошено закъснение в клон се хващат от мониторинга на NOC; екипът пренасочва трафика и облекчава натоварването, преди потребителите да усетят прекъсване.
+  badge: Operations
+  subtitle: "Network Operations Centre: continuous monitoring of infrastructure
+    accessibility and productivity."
+  definition: NOC (Network Operations Center, Network Operations Centre) is a team
+    and process for 24-hour monitoring of the accessibility, capacity and
+    performance of network and system infrastructure.
+  importance: While SOC focuses on malicious activity, NOC ensures that the serve
+    just works. Most interruptions initially appear to be a slow network.
+  how: NOC uses availability and metric monitoring tools (accessibility checks,
+    SNMP, flows, service status), sets thresholds and alarms, monitors control
+    panels and applies documented steps to restore the serve or escalation to
+    the responsible team.
+  example: The load peak of a main network switch and a bad delay in a branch are
+    caught by the monitoring of the NOC; the team redirects traffic and relieves
+    the load before users feel the interruption.
   risks:
-    - Разделянето на NOC и SOC без обща комуникация забавя реагирането, когато проблемът е едновременно капацитетен и сигурностен.
-    - Аларми без прагове и йерархия водят до претоварване от сигнали и пропуснати реални инциденти.
+    - The separation of NOC and SOC without general communication slows down
+      response when the problem is both capacity and security.
+    - Alarms without thresholds and hierarchy lead to overload of signals and
+      missed real incidents.
   practices:
-    - Дефинирайте ниво на обслужване за достъпност и отговорност за всяка критична услуга.
-    - Поддържайте стъпки за възстановяване и ясна йерархия на ескалация NOC → SOC → собственик на системата.
-    - Споделете таблата и контекста между NOC и SOC, за да разпознавате бързо дали проблемът е технически или злонамерен.
+    - Define a level of accessibility service and responsibility for each
+      critical service.
+    - Maintain recovery steps and clear hierarchy of escalation NOC → SOC →
+      system owner.
+    - Share the tray and context between NOC and SOC to quickly recognize
+      whether the problem is technical or malicious.
   related:
-    - text: NOC услуги
+    - text: NOC Services
       href: /services/noc-services
-    - text: SOC мониторинг
+    - text: SOC monitoring
       href: /services/soc-monitoring
   sources:
-    - text: NIST — център за ресурси по компютърна сигурност
+    - text: "NIST "
       href: https://csrc.nist.gov/
       external: true
   updated: 21.10.2026

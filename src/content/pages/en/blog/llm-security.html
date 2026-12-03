@@ -1,13 +1,15 @@
 ---
 lastmod: 2026-11-22
-title: "Сигурност на големите езикови модели (LLM) | DefComs"
-description: "Какви са рисковете за големите езикови модели: инжектиране на подсказки, извличане на данни и защита на LLM приложения."
+title: "Security of large language models (LLM) "
+description: "What is the risk for large language models: injecting hints,
+  extracting data and protecting LLM applications."
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp
-imageAlt: LLM сигурност и AI protection
-ogDescription: "LLM сигурност: prompt injection, извличане на данни и защита на AI приложения."
-twitterTitle: "Сигурност на големите езикови модели (LLM) | DefComs"
-twitterDescription: "Как да осигурите сигурността на големите езикови модели."
+imageAlt: LLM Security and AI protection
+ogDescription: "LLM security: prompt injection, data extraction and protection
+  of AI applications."
+twitterTitle: "Security of large language models (LLM) "
+twitterDescription: How to ensure the security of large language models.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +23,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/llm-security#webpage
         url: https://defcoms.eu/blog/llm-security
-        name: "Сигурност на големите езикови модели (LLM)"
-        inLanguage: bg
+        name: Security of large language models (LLM)
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +37,19 @@ schema:
           "@id": https://defcoms.eu/blog/llm-security#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/llm-security#article
-        headline: "Сигурност на големите езикови модели (LLM)"
-        description: "Какви са рисковете за големите езикови модели: инжектиране на подсказки, извличане на данни и защита на LLM приложения."
+        headline: Security of large language models (LLM)
+        description: "What is the risk for large language models: injecting hints,
+          extracting data and protecting LLM applications."
         image: https://defcoms.eu/images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp
         datePublished: 2026-11-17
         dateModified: 2026-11-22
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/llm-security#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/mikhail-georgiev
-          name: Михаил Георгиев
+          name: Mikhail Georgiev
           jobTitle: Head of Offensive Security (Pentesting)
           url: https://defcoms.eu/about/team/author/mikhail-georgiev
         publisher:
@@ -56,17 +59,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: LLM сигурност
+            name: LLM security
             item: https://defcoms.eu/blog/llm-security
-headExtra: |-
+headExtra: >-
   <style>
     .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
     .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -90,60 +93,63 @@ headExtra: |-
   </style>
 bodyClass: service-landing
 blog:
-  categories: ["Изкуствен интелект", "LLM сигурност"]
+  categories:
+    - Artificial intelligence
+    - LLM security
   date: 2026-11-17
   order: 0
-  title: "Сигурност на големите езикови модели (LLM)"
-  summary: "Какви са рисковете за големите езикови модели: инжектиране на подсказки, извличане на данни и защита на LLM приложения."
+  title: Security of large language models (LLM)
+  summary: "What is the risk for large language models: injecting hints,
+    extracting data and protecting LLM applications."
   image: /images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp
-  imageAlt: LLM сигурност и AI protection
+  imageAlt: LLM Security and AI protection
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Сигурност на големите езикови модели (LLM)"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Security of large language models (LLM)"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-    <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-        <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-        <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-        <span aria-current="page">LLM сигурност</span>
+    <nav class="blog-breadcrumbs" aria-label="Navigation path">
+        <a href="/en/">Start</a><span aria-hidden="true">›</span>
+        <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+        <span aria-current="page">LLM security</span>
     </nav>
     <article>
-        <p class="blog-kicker">LLM · AI сигурност · Prompt injection</p>
-        <h1>Сигурност на големите езикови модели (LLM)</h1>
-        <p class="blog-deck">Големите езикови модели (LLM) не са имунни срещу атаки — prompt injection, извличане на тренировъчни данни и моделно извличане са някои от рисковете, които се разглеждат.</p>
-        <p class="blog-meta">Автор: <a href="/en/about/team/author/mikhail-georgiev">Михаил Георгиев</a> · Публикувано: <time datetime="2026-11-17">17 ноември 2026 г.</time> · Обновено: <time datetime="2026-11-22">22 ноември 2026 г.</time></p>
-        <img class="blog-hero-image" src="/images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp" alt="LLM сигурност и AI protection" width="1200" height="675" fetchpriority="high">
-        <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и не представлява юридическо тълкуване. За конкретен казус се консултирайте с квалифициран специалист.</p>
-        <p class="blog-callout"><strong>Кратък отговор:</strong> Големите езикови модели (LLM) не са имунни срещу атаки — prompt injection, извличане на тренировъчни данни и моделно извличане са някои от рисковете, които се разглеждат.</p>
-        <h2>Какво представлява LLM сигурността</h2>
-        <p>LLM сигурността се фокусира върху защитата на големи езикови модели и приложенията, които ги използват, срещу атаки като prompt injection, data poisoning и model inversion.</p>
-        <h2>Основни рискове</h2>
-        <p>Prompt injection — манипулиране на модела да игнорира инструкции; извличане на данни — извличане на чувствителна информация от тренировъчния набор; моделно извличане — възпроизводство на модела.</p>
-        <h2>Защитни мерки</h2>
-        <p>Валидиране на входните данни, ограничаване на достъпа до моделите, мониторинг на изхода и използване на безопасни слоеве между потребителя и модела.</p>
-        <h2>Как DefComs помага</h2>
-        <p>Оценяваме сигурността на AI/LLM приложения, извършваме тестове на устойчивост и консултираме за безопасно внедряване на генериративен AI.</p>
-        <h2>Често задавани въпроси</h2>
-        <h3>Мога ли да използвам публичен LLM за фирмени данни?</h3>
-        <p>Не препоръчваме качването на чувствителни фирмени данни в публични LLM, тъй като те могат да се използват за обучение или да се извличат.</p>
-        <h3>Как се защитаваме от prompt injection?</h3>
-        <p>Чрез валидиране на входове, sandbox-ове, разделяне на привилегии и човешки преглед на критични решения.</p>
-        <h2>Свързани ресурси</h2>
+        <p class="blog-kicker">LLM · AI Security · Prompt injection</p>
+        <h1>Security of large language models (LLM)</h1>
+        <p class="blog-deck">Large language models (LLM) are not immune to attacks </p>
+        <p class="blog-meta">Author: <a href="/en/about/team/author/mikhail-georgiev">Mikhail Georgiev</a> · Posted: <time datetime="2026-11-17">17 November 2026</time> · Updated: <time datetime="2026-11-22">22 November 2026</time></p>
+        <img class="blog-hero-image" src="/images/Webp/Киберсигурност_4.0__Инструменти_и_стратегии.webp" alt="LLM Security and AI protection" width="1200" height="675" fetchpriority="high">
+        <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and does not constitute a legal interpretation. For a specific case, consult a qualified specialist.</p>
+        <p class="blog-callout"><strong>Short answer:</strong> Large language models (LLM) are not immune to attacks </p>
+        <h2>What LLM security is</h2>
+        <p>LLM security focuses on protecting large language models and the applications that use them against attacks such as prompt injection, data poisoning and model inversion.</p>
+        <h2>Key risks</h2>
+        <p>Prompt injection </p>
+        <h2>Safeguard measures</h2>
+        <p>Validating input data, limiting access to models, monitoring output and using safe layers between user and model.</p>
+        <h2>How DefComs Helps</h2>
+        <p>We assess the security of AI/LLM applications, perform stress tests and consult for safe implementation of generating AI.</p>
+        <h2>Frequently Asked Questions</h2>
+        <h3>Can I use public LLM for company data?</h3>
+        <p>We do not recommend uploading sensitive company data to public LLM as they can be used for training or to be extracted.</p>
+        <h3>How do we defend ourselves against prompt injection?</h3>
+        <p>By validation of inputs, sandboxes, division of privileges and human review of critical solutions.</p>
+        <h2>Related resources</h2>
         <ul class="blog-related">
-            <li><a href="/en/blog/ai-act">AI Act: регулация на изкуствения интелект в ЕС</a></li>
-            <li><a href="/en/blog/ai-in-cybersecurity">Изкуственият интелект в киберсигурността</a></li>
-            <li><a href="/en/services">Киберсигурностни услуги на DefComs</a></li>
+            <li><a href="/en/blog/ai-act">AI Act: EU artificial intelligence regulation</a></li>
+            <li><a href="/en/blog/ai-in-cybersecurity">Artificial Intelligence in Cyber Security</a></li>
+            <li><a href="/en/services">Cybersecurity services of DefComs</a></li>
         </ul>
-        <h2>Официални източници</h2>
+        <h2>Official sources</h2>
         <ul class="blog-source-list">
             <li><a href="https://owasp.org/www-project-top-10-for-large-language-model-applications" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM Applications</a></li>
             <li><a href="https://www.nist.gov/ai" target="_blank" rel="noopener noreferrer">NIST AI Risk Management Framework</a></li>
         </ul>
         <aside class="blog-cta">
-            <h2>Нуждаете ли се от консултация за LLM сигурност?</h2>
-            <p>Обсъдете сигурността на AI/LLM приложенията и практическите стъпки за защита с екипа на DefComs.</p>
-            <a class="btn btn-primary" href="/en/#contact">Заявете консултация</a>
+            <h2>Do you need a consult on LLM security?</h2>
+            <p>Discuss the security of AI/LLM applications and practical steps to protect with the DefComs team.</p>
+            <a class="btn btn-primary" href="/en/#contact">Request a consultation</a>
         </aside>
     </article>
 </main>

@@ -6,7 +6,13 @@ const locale = current.startsWith('/en') ? 'en' : 'bg';
 const localeNav = nav[locale];
 const localeCta = navCta[locale];
 const otherLocale = locale === 'bg' ? 'en' : 'bg';
-const otherUrl = locale === 'bg' ? current.replace(/^\//, '/en/') : current.replace(/^\/en/, '');
+const barePath = current.replace(/^\/(bg|en)/, '') || '/';
+const otherUrl = `/${otherLocale}${barePath === '/' ? '' : barePath}`;
+
+const flags: Record<string, string> = {
+  bg: '<svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="30" height="6.67" fill="#ffffff"/><rect y="6.67" width="30" height="6.66" fill="#00966e"/><rect y="13.33" width="30" height="6.67" fill="#d62612"/></svg>',
+  en: '<svg viewBox="0 0 640 480" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#012169" d="M0 0h640v480H0z"/><path fill="#fff" d="M75 0l244 181L562 0h78v62L301 241l301 178v61h-80L323 301 81 480H0v-60l239-178L0 64V0h75z"/><path fill="#C8102E" d="M424 281l216 159v40L369 281h55zm-184 20l6 35L54 480H0l240-179h40zM640 0l-55 42 182 136h78V0H640zM0 0v111l138 102-42 31H0V0z"/><path fill="#fff" d="M241 0v480h160V0H241zM0 160v160h640V160H0z"/><path fill="#C8102E" d="M0 193v96h640v-96H0zM273 0v480h96V0h-96z"/></svg>',
+};
 
 const isCurrent = (href: string) =>
   href === '/' ? false : current === href || current.startsWith(href + '/');
@@ -26,9 +32,7 @@ const isCurrent = (href: string) =>
       </ul>
       <a href={`/${locale}${localeCta.href}`} class="cta-button">{localeCta.label}</a>
       <div class="lang-switcher">
-        <a href={otherUrl} class="lang-btn" aria-label={otherLocale === 'bg' ? 'Български' : 'English'}>
-          {otherLocale.toUpperCase()}
-        </a>
+        <a href={otherUrl} class="lang-btn" aria-label={otherLocale === 'bg' ? 'Български' : 'English'} set:html={flags[otherLocale]} />
       </div>
       <button class="hamburger" type="button" aria-label={locale === 'bg' ? 'Отвори меню' : 'Open menu'} aria-expanded="false">
         <span></span>

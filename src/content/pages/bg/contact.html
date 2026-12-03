@@ -49,7 +49,7 @@ headExtra: |-
     <section class="contact-hero">
         <div class="container">
             <nav class="blog-breadcrumbs page-breadcrumbs" aria-label="Навигационна пътека">
-                <a href="/">Начало</a> › <span aria-current="page">Контакти</span>
+                <a href="/bg/">Начало</a> › <span aria-current="page">Контакти</span>
             </nav>
             <h1>Контакти</h1>
             <p>Свържете се с екипа на DefComs за консултация по киберсигурност, SOC мониторинг, NIS2, DORA и penetration testing.</p>
@@ -79,78 +79,110 @@ headExtra: |-
                         <div class="contact-item-icon">👁️‍🗨️</div>
                         <div class="contact-item-text">
                             <h3>Работно време търговски отдел</h3>
-                            <p>Понеделник – Петък (09:00 – 18:00)<br>SOC/NOC дежурство: 24/7/365</p>
+                            <p>Понеделник – Петък 09:00–18:00 (EET/EEST)</p>
                         </div>
                     </div>
                 </div>
             </article>
-
             <article class="contact-card">
-                <h2>Оформете заявка</h2>
-                <form action="/send_form.php" method="POST" class="contact-form">
-                    <div class="form-group">
-                        <label><span>Име и фамилия</span><input type="text" name="name" required></label>
+                <h2>SOC & NOC операции (24/7/365)</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🛡️</div>
+                        <div class="contact-item-text">
+                            <h3>SOC гореща линия</h3>
+                            <p><a href="tel:+359886088668">+359 886 088 668</a></p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label><span>Имейл</span><input type="email" name="email" required></label>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-text">
+                            <h3>SOC имейл</h3>
+                            <p>soc@defcoms.eu</p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label><span>Телефон</span><input type="tel" name="phone"></label>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📝</div>
+                        <div class="contact-item-text">
+                            <h3>Сигнализиране за инцидент</h3>
+                            <p>Използвайте горещата линия или имейла по-горе. За инциденти по NIS2/DORA следвайте уговорения SLA.</p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label><span>Компания</span><input type="text" name="company"></label>
+                </div>
+            </article>
+            <article class="contact-card">
+                <h2>Офис</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <h3>Адрес</h3>
+                            <p>София, България</p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label class="service-field"><span>Услуга</span><select name="service" class="service-select">
-                            <option value="" selected>Изберете услуга…</option>
-                            <option value="soc-monitoring">SOC мониторинг 24/7/365</option>
-                            <option value="noc-services">NOC управление</option>
-                            <option value="penetration-testing">Penetration Testing</option>
-                            <option value="incident-response">Incident Response (инцидентен отговор)</option>
-                            <option value="edr-xdr">EDR/XDR защита</option>
-                            <option value="ransomware-protection">Ransomware защита</option>
-                            <option value="zero-trust">Zero Trust архитектура</option>
-                            <option value="cloud-security">Cloud Security (облачна сигурност)</option>
-                            <option value="backup-disaster-recovery">Backup и Disaster Recovery</option>
-                            <option value="supply-chain-security">Supply Chain Security</option>
-                            <option value="phishing-simulation">Phishing симулации</option>
-                            <option value="corporate-training">Обучения за фирми</option>
-                            <option value="netwatch">NetWatch – мрежови мониторинг</option>
-                            <option value="nis2">NIS2 съответствие</option>
-                            <option value="dora">DORA съответствие</option>
-                            <option value="gdpr">GDPR съответствие</option>
-                            <option value="other">Друго</option>
-                        </select></label>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🌐</div>
+                        <div class="contact-item-text">
+                            <h3>Покритие</h3>
+                            <p>Цялата страна (предимно дистанционна работа)</p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label><span>Съобщение</span><textarea name="message" rows="5"></textarea></label>
-                    </div>
-                    <div class="hp-field" aria-hidden="true">
-                        <label>Молба не попълвайте това поле<input type="text" name="website_hp" tabindex="-1" autocomplete="off"></label>
-                    </div>
-                    <div class="form-consent">
-                        <input type="checkbox" name="consent" value="yes" required id="consent">
-                        <label for="consent">Съгласявам се личните ми данни да бъдат обработени според <a href="/privacy">Политиката за защита на личните данни</a>.</label>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Изпратете заявка</button>
-                </form>
+                </div>
             </article>
         </div>
-    </section>
 
-        <section class="contact-faq">
-            <h2>Често задавани въпроси</h2>
-            <details class="faq-item">
-                <summary>Как да се свържа с вас?</summary>
-                <p>Свържете се с нас по телефон или имейл чрез данните на тази страница.</p>
-            </details>
-            <details class="faq-item">
-                <summary>Работите ли 24/7?</summary>
-                <p>Да, SOC мониторингът и дежурството за инциденти са 24/7/365.</p>
-            </details>
-            <details class="faq-item">
-                <summary>Какви услуги предлагате?</summary>
-                <p>SOC мониторинг, NOC, penetration testing, incident response, EDR/XDR, NIS2/DORA съответствие, cloud security, backup/DR, supply chain security, phishing симулации и обучения.</p>
-            </details>
+        <div class="contact-actions">
+            <a href="mailto:info@defcoms.eu" class="btn btn-primary">Изпратете имейл</a>
+            <a href="tel:+359886088668" class="btn btn-secondary">Обадете се</a>
+            <a href="/bg/wizard" class="btn btn-outline">NIS2 & DORA оценка</a>
+        </div>
+
+        <section class="contact-form" style="margin-top: 60px;">
+            <h2>Или използвайте формата</h2>
+            <form action="/send_form.php" method="POST" style="max-width: 600px; margin: 24px auto 0;">
+                <input type="hidden" name="form_type" value="contact" />
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="name" style="display:block;margin-bottom:8px;font-weight:600;">Име и фамилия</label>
+                    <input type="text" id="name" name="name" required style="width:100%;padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-tertiary);color:var(--text-primary);font:inherit;" />
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="email" style="display:block;margin-bottom:8px;font-weight:600;">Имейл</label>
+                    <input type="email" id="email" name="email" required style="width:100%;padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-tertiary);color:var(--text-primary);font:inherit;" />
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="company" style="display:block;margin-bottom:8px;font-weight:600;">Компания</label>
+                    <input type="text" id="company" name="company" style="width:100%;padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-tertiary);color:var(--text-primary);font:inherit;" />
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="service" style="display:block;margin-bottom:8px;font-weight:600;">Услуга</label>
+                    <select id="service" name="service" class="service-select" style="width:100%;padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-tertiary);color:var(--text-primary);font:inherit;">
+                        <option value="">Изберете услуга</option>
+                        <option value="soc-monitoring">SOC мониторинг 24/7</option>
+                        <option value="penetration-testing">Penetration Testing</option>
+                        <option value="incident-response">Incident Response</option>
+                        <option value="nis2">NIS2 съответствие</option>
+                        <option value="dora">DORA съответствие</option>
+                        <option value="gdpr">GDPR съответствие</option>
+                        <option value="edr-xdr">EDR/XDR защита</option>
+                        <option value="cloud-security">Cloud Security</option>
+                        <option value="backup-disaster-recovery">Backup & Disaster Recovery</option>
+                        <option value="corporate-training">Обучения за фирми</option>
+                        <option value="other">Друго</option>
+                    </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="message" style="display:block;margin-bottom:8px;font-weight:600;">Съобщение</label>
+                    <textarea id="message" name="message" rows="5" required style="width:100%;padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-tertiary);color:var(--text-primary);font:inherit;resize:vertical;"></textarea>
+                </div>
+                <div class="hp-field" aria-hidden="true">
+                    <label>Молба не попълвайте това поле<input type="text" name="website_hp" tabindex="-1" autocomplete="off"></label>
+                </div>
+                <div class="form-consent">
+                    <input type="checkbox" name="consent" value="yes" required id="consent">
+                    <label for="consent">Съгласявам се личните ми данни да бъдат обработени според <a href="/bg/privacy">Политиката за защита на личните данни</a>.</label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;">Изпратете запитване</button>
+            </form>
         </section>
-    </main>
+    </section>
+</main>

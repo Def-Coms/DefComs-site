@@ -2,41 +2,53 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: CASB — определение | Речник по киберсигурност | DefComs
-description: CASB е посредник между потребителите и облачните сервиси, който прилага политики, наблюдава употребата и открива неоторизирани SaaS приложения.
+title: "CASB "
+description: CASB is an intermediary between users and cloud servers that
+  implements policies, monitors use and detects unauthorized SaaS applications.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: CASB — Речник по киберсигурност | DefComs
+ogTitle: "CASB "
 card:
   list: glossary
   order: 24
   title: CASB (Cloud Access Security Broker)
-  text: <strong>Дефиниция:</strong> Посредник между потребителите и облачните сервиси, който прилага политики, наблюдава употребата и открива неоторизирани SaaS приложения.
-  cta: Пълна дефиниция за CASB →
+  text: <strong>Definition:</strong> Mediator between users and cloud servers that
+    implement policies, monitor use and detect unauthorized SaaS applications.
+  cta: Full definition of CASB →
 term:
   name: CASB (Cloud Access Security Broker)
   short: CASB
-  badge: Облак
-  subtitle: "CASB: посредник с политики пред облачните приложения — вижда и контролира кой какво прави в SaaS."
-  definition: CASB (Cloud Access Security Broker) е решение, разположено между потребителите и облачните сервиси, което прилага сигурностни политики, осигурява видимост върху употребата, открива неоторизирани (shadow IT) приложения и контролира достъпа до данни.
-  importance: Служителите използват десетки SaaS приложения, много от които не са одобрени. CASB дава видимост и контрол върху тези канали за данни, прилага политики и помага да се спазват изискванията за поверителност.
-  how: CASB работи чрез интеграция по API със SaaS сервисите и/или чрез насочване на трафика през него; прилага политики за достъп, класифицира данни, открива аномална употреба и блокира или предупреждава при неоторизирани действия.
-  example: Служител качва списък с клиенти в лично облачно пространство; CASB класифицира данните като чувствителни и блокира споделянето или предупреждава собственика на политиката.
+  badge: Cloud
+  subtitle: "CASB: Mediator with policies in front of cloud applications "
+  definition: CASB (Cloud Access Security Broker) is a solution between users and
+    cloud servers that implements security policies, ensures visibility of use,
+    detects unauthorized (shadow IT) applications and controls access to data.
+  importance: Employees use dozens of SaaS applications, many of which are not
+    approved. CASB provides visibility and control of these data channels,
+    implement policies and helps to comply with confidentiality requirements.
+  how: CASB works through API integration with SaaS servings and/or directing
+    traffic through it; applies access policies, classified data, detects
+    anomaly use and blocks or warns in unauthorized actions.
+  example: An employee raises a list of clients in a personal cloud area; the CASB
+    classifys data as sensitive and blocks sharing or warns the policy owner.
   risks:
-    - Непълното покритие на приложения (без API или насочване) оставя слепи петна.
-    - Прекалено строгите политики подтикват заобикаляне през още по-неконтролирани инструменти.
+    - The incomplete cover of applications (without API or guidance) leaves
+      blind spots.
+    - Too strict policies drive circumvention through even more uncontrolled
+      instruments.
   practices:
-    - Започнете с видимост (какви приложения се използват), после изградете политики за критичните приложения.
-    - Комбинирайте CASB с DLP за контрол над чувствителните данни.
-    - Съобразявайте политиките с регулаторните изисквания за данни (например съхранение в ЕС).
+    - Start with visibility (what applications are used), then build policies
+      for critical applications.
+    - Combine CASB with DLP to control sensitive data.
+    - Follow policies with regulatory data requirements (e.g. EU storage).
   related:
     - text: Cloud Security
       href: /services/cloud-security
     - text: Cloud IAM
       href: /blog/cloud-iam
   sources:
-    - text: ENISA — облак и технологии
+    - text: ENISA cloud and technology
       href: https://www.enisa.europa.eu/topics/cloud-and-technologies
       external: true
   updated: 21.10.2026

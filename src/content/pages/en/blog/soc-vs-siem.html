@@ -1,12 +1,16 @@
 ---
 lastmod: 2026-10-06
-title: "SOC vs SIEM: разлики, роли и как работят заедно | DefComs"
-description: "SOC vs SIEM: SOC е оперативна функция от хора и процеси, SIEM е технология за централизирано събиране и анализ на логове. Сравнение и примери."
+title: "SOC vs SIEM: differences, roles and how they work together "
+description: "SOC vs SIEM: SOC is an operational function of people and
+  processes, SIEM is a technology for centralized collection and analysis of
+  logs. Comparison and examples."
 ogType: article
-imageAlt: SOC екип и SIEM платформа в процес по мониторинг на киберсигурността
-ogDescription: "Научете защо SOC и SIEM не са взаимозаменяеми: какво осигурява технологията и какво добавя оперативният екип."
-twitterTitle: "SOC vs SIEM: в какво е разликата? | DefComs"
-twitterDescription: Кратко сравнение на SOC функцията и SIEM технологията, ролите им и начина, по който работят заедно.
+imageAlt: SOC team and SIEM platform under cybersecurity monitoring
+ogDescription: "Learn why SOC and SIEM are not interchangeable: what technology
+  provides and what the operational team adds."
+twitterTitle: "SOC vs SIEM: what is the difference? DefComs"
+twitterDescription: Short comparison of SOC function and SIEM technology, their
+  roles and the way they work together.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -20,12 +24,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/soc-vs-siem#webpage
         url: https://defcoms.eu/blog/soc-vs-siem
-        name: "SOC vs SIEM: разлики, роли и как работят заедно"
-        inLanguage: bg
+        name: "SOC vs SIEM: differences, roles and how they work together"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -34,18 +38,20 @@ schema:
           "@id": https://defcoms.eu/blog/soc-vs-siem#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/soc-vs-siem#article
-        headline: "SOC vs SIEM: разлики, роли и как работят заедно"
-        description: Сравнение между Security Operations Center като оперативна функция и SIEM като технология за централизирано събиране и анализ на логове.
+        headline: "SOC vs SIEM: differences, roles and how they work together"
+        description: Comparison between Security Operations Center as an operational
+          function and SIEM as a technology for centralized collection and
+          analysis of logs.
         image: https://defcoms.eu/images/PR_image/Киберсигурността__Щит_на_модерния_бизнес.webp
         datePublished: 2026-10-06
         dateModified: 2026-10-06
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/soc-vs-siem#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -59,17 +65,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: SOC vs SIEM
             item: https://defcoms.eu/blog/soc-vs-siem
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -98,115 +104,116 @@ blog:
     - SIEM
   date: 2026-10-06
   order: 46
-  title: "SOC vs SIEM: разлики и как работят заедно"
-  summary: "Оперативен екип срещу лог платформа: роли, резултати, ограничения и споделена работа."
+  title: "SOC vs SIEM: differences and how they work together"
+  summary: "Operational team versus log platform: roles, results, limitations and
+    shared work."
   image: /images/Webp/%D0%9F%D1%8A%D1%82%D1%8F%D1%82_%D0%BA%D1%8A%D0%BC_NIS2_%D0%B8_DORA%E2%80%931.webp
-  imageAlt: SOC екип използва SIEM за анализ на събития по сигурността
+  imageAlt: SOC team uses SIEM to analyze security events
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: SOC vs SIEM"
-  cta: Прочетете сравнението →
+  ariaLabel: "Read: SOC vs SIEM"
+  cta: Read the comparison →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/soc">SOC</a> vs <a href="/en/resources/glossary/siem">SIEM</a></span>
         </nav>
         <article>
             <p class="blog-kicker">SOC · SIEM · Security operations</p>
-            <h1>SOC vs SIEM: каква е разликата и защо често се използват заедно?</h1>
-            <p class="blog-deck">SOC и SIEM не са две версии на един и същ продукт. SOC е оперативна функция с хора, процеси и технологии за наблюдение, анализ и координация на действията. SIEM е технологична платформа, която централизира логове и подпомага търсенето, корелацията и генерирането на сигнали.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-06">6 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-06">6 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="SOC анализатори използват SIEM за обработка на сигнали за сигурност" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>SOC vs SIEM: what is the difference and why are they often used together?</h1>
+            <p class="blog-deck">SOC and SIEM are not two versions of the same product. SOC is an operational function with people, processes and technologies for monitoring, analysis and coordination of actions. SIEM is a technology platform that centralizes logs and supports search, correlation and signal generation.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-06">6 October 2026</time> · Updated: <time datetime="2026-10-06">6 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="SOC analysts use SIEM to process security signals" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> SIEM е инструмент; SOC е начинът, по който организацията организира мониторинга и реакцията. SIEM може да събира и да анализира логове, но сам по себе си не определя бизнес приоритета, не комуникира с отговорниците и не гарантира, че инцидентът ще бъде правилно обработен. SOC може да използва SIEM заедно с <a href="/en/resources/glossary/edr">EDR</a>, <a href="/en/resources/glossary/ndr">NDR</a>, <a href="/en/resources/glossary/cti">threat intelligence</a> и други средства.</p>
+            <p class="blog-callout"><strong>In short:</strong> SIEM is an instrument; SOC is the way the organisation organises monitoring and response. SIEM may collect and analyse logs, but does not in itself define the business priority, does not communicate with the managers and does not ensure that the incident will be properly handled. SOC can use SIEM together with <a href="/en/resources/glossary/edr">EDR</a>, <a href="/en/resources/glossary/ndr">NDR</a>, <a href="/en/resources/glossary/cti">threat intelligence</a> and other means.</p>
 
-            <h2>Какво е SOC?</h2>
-            <p>SOC (Security Operations Center) е вътрешен, външен или хибриден екип/функция, който наблюдава договорените сигнали за сигурност, извършва триаж и анализ, ескалира подозрителни случаи и подпомага предварително съгласуваната реакция. Работата се основава на роли, процедури, правила за приоритет, контактни канали и разбиране на активите и бизнес услугите.</p>
-            <p>Подробно описание на екипа и основните задачи има в материала <a href="/en/blog/what-is-soc">„Какво е SOC и как помага на бизнеса?“</a>. Реалният обхват зависи от избрания оперативен модел и договора.</p>
+            <h2>What's SOC?</h2>
+            <p>SOC (Security Operations Center) is an internal, external or hybrid team/function that monitors agreed security signals, performs triage and analysis, escalates suspicious cases and assists the pre-coordinated response. The work is based on roles, procedures, priority rules, contact channels and understanding of assets and business services.</p>
+            <p>A detailed description of the team and the main tasks are in the material <a href="/en/blog/what-is-soc">„What is SOC and how does it help business?</a>. The actual scope depends on the chosen operating model and contract.</p>
 
-            <h2>Какво е SIEM?</h2>
-            <p>SIEM означава <em>Security Information and Event Management</em>. NIST описва SIEM като програма/софтуер, който осигурява централизирано логване за различни типове логове. В практическа среда платформата приема събития от свързаните източници, подпомага търсене и корелация и може да генерира аларми според конфигурацията, правилата и наличния контекст.</p>
-            <p>SIEM не е самостоятелна гаранция за киберсигурност. Резултатът зависи от качеството и пълнотата на логовете, нормализацията, правилата, tuning-а, retention-а, интеграциите и това кой наблюдава и обработва генерираните сигнали.</p>
+            <h2>What's SIEM?</h2>
+            <p>SIEM means <em>Security Information and Event Management</em>. NIST describes SIEM as a program/software that provides centralised login for different types of logs. In practical environment, the platform accepts events from related sources, supports search and correlation and can generate alarms according to configuration, rules and the context available.</p>
+            <p>SIEM is not an independent cybersecurity guarantee. The result depends on the quality and completeness of logs, normalization, rules, tune-a, retention, integrations and who monitors and processes generated signals.</p>
 
-            <h2>SOC срещу SIEM: основните разлики</h2>
+            <h2>SOC vs. SIEM: main differences</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Тема</th><th>SOC</th><th>SIEM</th></tr></thead>
+                    <thead><tr><th>Subject</th><th>SOC</th><th>SIEM</th></tr></thead>
                     <tbody>
-                        <tr><th>Какво представлява?</th><td>Оперативна функция: хора, процеси, отговорности и технологии.</td><td>Платформа/софтуер за централизиране и анализ на логове и събития.</td></tr>
-                        <tr><th>Основна роля</th><td>Следи, анализира, приоритизира, разследва и ескалира според процедурите.</td><td>Събира, нормализира, търси и корелира телеметрия; генерира сигнали по конфигурация.</td></tr>
-                        <tr><th>Кой работи с него?</th><td>Аналитици, incident responders, инженери и определени собственици на клиента.</td><td>Инженери и анализатори настройват източници, заявки, правила и dashboards.</td></tr>
-                        <tr><th>Може ли без другото?</th><td>SOC може да използва различни инструменти; SIEM е често срещан, но не е самият SOC.</td><td>SIEM може да работи като продукт без външен SOC, но алармите пак се нуждаят от собственик и оперативен процес.</td></tr>
-                        <tr><th>Резултат</th><td>Контролирани случаи, ескалации, препоръки и координация на действията — според договора.</td><td>Логове, търсене, корелации, аларми и отчети според настройките и наличните данни.</td></tr>
+                        <tr><th>What is it?</th><td>Operating function: people, processes, responsibilities and technologies.</td><td>Platform/software for centralisation and analysis of logs and events.</td></tr>
+                        <tr><th>Main role</th><td>Traces, analyses, prioritizes, investigates and escalates according to procedures.</td><td>Collects, normalizes, searches and correlations telemetry; generates signals by configuration.</td></tr>
+                        <tr><th>Who's working with him?</th><td>Analysts, incident indicators, engineers and certain customer owners.</td><td>Engineers and analysts set up sources, requests, rules and dashboards.</td></tr>
+                        <tr><th>Can we do without the other one?</th><td>SOC can use different tools; SIEM is common, but not SOC itself.</td><td>SIEM can work as a product without external SOC, but alarms still need owner and operating process.</td></tr>
+                        <tr><th>Result</th><td>Controlled cases, escalations, recommendations and coordination of actions under the contract.</td><td>Logs, search, correlations, alarms and reports according to settings and available data.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Как SOC и SIEM работят заедно?</h2>
+            <h2>How do SOC and SIEM work together?</h2>
             <ol>
-                <li><strong>Подаване на данни:</strong> избраните източници изпращат логове и сигнали към SIEM според архитектурата и правилата за събиране.</li>
-                <li><strong>Обработка и контекст:</strong> системата нормализира полетата, свързва събития и прилага детекционни правила.</li>
-                <li><strong>Аларма и триаж:</strong> SOC преглежда алармата в контекста на активите, потребителя, времето и предходната активност.</li>
-                <li><strong>Разследване:</strong> анализаторът проверява допълнителни логове или конзоли, документира фактите и уточнява степента на увереност и въздействие.</li>
-                <li><strong>Ескалация/реакция:</strong> SOC уведомява отговорния екип и препоръчва или изпълнява само предварително разрешени действия.</li>
-                <li><strong>Подобрение:</strong> случаят се затваря с документация; ако е нужно, настройват се правилата, покритието или процедурите.</li>
+                <li><strong>Data submission:</strong> the selected sources send logs and signals to SIEM according to architecture and collection rules.</li>
+                <li><strong>Processing and context:</strong> the system normalises fields, connects events and applies detection rules.</li>
+                <li><strong>Alarm and triage:</strong> SOC is reviewing the alarm in the context of assets, users, time and previous activity.</li>
+                <li><strong>Investigation:</strong> The analyser shall check additional logs or consoles, document the facts and specify the degree of confidence and impact.</li>
+                <li><strong>Escalation/reaction:</strong> The SOC shall inform the responsible team and recommend or implement only previously authorised actions.</li>
+                <li><strong>Improvement:</strong> the case is closed with documentation; if necessary, the rules, coverage or procedures shall be adjusted.</li>
             </ol>
-            <p>За по-подробния оперативен поток вижте <a href="/en/blog/how-soc-monitoring-works">как работи SOC мониторингът от сигнал до координирана реакция</a>.</p>
+            <p>For the more detailed operational flow see <a href="/en/blog/how-soc-monitoring-works">how the SOC monitoring works from signal to coordinated response</a>.</p>
 
-            <h2>Пример: една SIEM аларма, различни SOC решения</h2>
-            <p>Да приемем, че SIEM генерира аларма за необичайно влизане. Самата аларма не казва непременно дали става дума за компрометиран акаунт, пътуващ служител, ново устройство или техническа грешка. SOC може да сравни времето, устройството, самоличността, MFA резултатите и други договорени сигнали, да оцени риска и да ескалира случая според severity матрицата.</p>
-            <p>Ако доказателствата сочат към инцидент, следващата стъпка може да е уведомяване на клиента и заявка за ограничаване на акаунта. Дали SOC има право сам да го деактивира зависи от runbook-а, предварителните разрешения и потенциалното бизнес въздействие. SIEM осигурява данни и детекционен механизъм; SOC управлява процеса около сигнала.</p>
+            <h2>Example: one SIEM alarm, different SOC solutions</h2>
+            <p>Let's assume that SIEM generates an alarm for unusual entry. The alarm itself does not necessarily say whether it is a compromised account, traveling employee, new device or technical error. SOC can compare time, device, identity, MFA results and other agreed signals, assess risk and escalate the case according to the age matrix.</p>
+            <p>If the evidence points to an incident, the next step may be to notify the client and request to limit the account. Whether SOC is entitled to deactivate it itself depends on runbook, prior permissions and potential business impact. SIEM provides data and detection mechanism; SOC manages the process around the signal.</p>
 
-            <h2>Може ли да се купи SIEM без SOC?</h2>
-            <p>Да. Организация може да лицензира и експлоатира SIEM вътрешно без външна SOC услуга. Но трябва да осигури хора и процеси за onboarding на лог източници, настройка и tuning на правилата, преглед на аларми, ескалация, съхранение на доказателства и непрекъснато подобрение. Иначе рискът е инструментът да генерира сигнали, които никой не обработва навреме.</p>
-            <p>Обратно, SOC може да комбинира няколко инструмента или да използва платформата на доставчика, вместо отделен SIEM, предоставен от клиента. Важното е ясно да са описани източниците, видимостта, оперативната отговорност, данните и изходът при прекратяване.</p>
+            <h2>Can you buy SIEM without SOC?</h2>
+            <p>Yeah. An organisation can license and operate SIEM internally without an external SOC service. But you need to provide people and processes for onboarding log sources, setting and tune rules, reviewing alarms, escalating, storing evidence and continuous improvement. Otherwise, the risk is the tool to generate signals that no one processes on time.</p>
+            <p>Conversely, SOC may combine several tools or use the supplier's platform instead of a separate SIEM provided by the customer. It is important to clearly describe sources, visibility, operational responsibility, data and termination outcome.</p>
 
-            <h2>Как да прецените какво ви трябва?</h2>
+            <h2>How do you know what you need?</h2>
             <ul>
-                <li>Определете кои услуги и активи са критични и какво трябва да бъде наблюдавано.</li>
-                <li>Проверете дали логовете са налични, достатъчно пълни, точни и защитени.</li>
-                <li>Решете кой ще следи сигналите и кой отговаря извън работно време.</li>
-                <li>Уточнете дали ви трябва платформа, оперативен екип или комбиниран модел.</li>
-                <li>Договорете escalation matrix, срокове, действия с предварително одобрение и клиентски отговорности.</li>
-                <li>Оценявайте качеството чрез ясно дефинирани процесни показатели, не само броя на логовете или алармите.</li>
+                <li>Determine which services and assets are critical and what should be monitored.</li>
+                <li>Check that the logs are available, full enough, accurate and secure.</li>
+                <li>Decide who will monitor the signals and who will be responsible outside of work hours.</li>
+                <li>Specify whether you need a platform, an operational team or a combined model.</li>
+                <li>Contract execution matrix, deadlines, actions with prior approval and customer responsibilities.</li>
+                <li>Rate quality through clearly defined process indicators, not only the number of logs or alarms.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>SIEM същото ли е като SOC?</h3>
-            <p>Не. SIEM е технология за централизирано логване и анализ; SOC е оперативна функция, която може да използва SIEM и други инструменти за наблюдение, анализ и реакция.</p>
-            <h3>SIEM автоматично ли открива всички атаки?</h3>
-            <p>Не. Детекцията зависи от източниците на данни, покритието, конфигурацията, правилата и контекста. Нито SIEM, нито SOC гарантират откриване на всяка атака.</p>
-            <h3>Нужен ли е SIEM за всеки SOC?</h3>
-            <p>Не е единственият възможен инструмент, но централизираното събиране и корелация на логове често подпомагат работата. Архитектурата зависи от обхвата, източниците и модела на SOC.</p>
-            <h3>Какво трябва да е записано в SOC/SIEM договор?</h3>
-            <p>Покритите източници, data handling, retention, работно време, severity и ескалации, права за действие, отчетност и кой носи отговорност за решенията и нормативните уведомления.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Is SIEM the same as SOC?</h3>
+            <p>No. SIEM is a technology for centralised login and analysis; SOC is an operational function that can use SIEM and other monitoring, analysis and response tools.</p>
+            <h3>Does SIEM automatically detect all attacks?</h3>
+            <p>No. The detection depends on data sources, coverage, configuration, rules and context. Neither SIEM nor SOC guarantee detection of any attack.</p>
+            <h3>Is SIEM needed for every SOC?</h3>
+            <p>It is not the only possible tool, but centralized collection and correlation of logs often support work. The architecture depends on the scope, sources and model of SOC.</p>
+            <h3>What should be written in a SOC/SIEM contract?</h3>
+            <p>Covered sources, data handling, retention, working hours, severity and escalations, rights of action, accountability and who is responsible for decisions and regulatory notifications.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-penetration-testing">Какво е penetration testing? Цел, процес и резултат</a></li>
-                <li><a href="/en/blog/soc-vs-mssp">SOC vs MSSP: разлика, обхват и отговорности</a></li>
-                <li><a href="/en/blog/what-is-soc">Какво е SOC и как помага на бизнеса?</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365 от DefComs</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR</a></li>
+                <li><a href="/en/blog/what-is-penetration-testing">What is penetration testing? Purpose, process and result</a></li>
+                <li><a href="/en/blog/soc-vs-mssp">SOC vs MSSP: difference, scope and responsibilities</a></li>
+                <li><a href="/en/blog/what-is-soc">What is SOC and how does it help business?</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365 by DefComs</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/glossary/term/security_information_and_event_management" target="_blank" rel="noopener noreferrer">NIST CSRC glossary — Security Information and Event Management (SIEM)</a></li>
                 <li><a href="https://doi.org/10.6028/NIST.SP.800-92" target="_blank" rel="noopener noreferrer">NIST SP 800-92 — Guide to Computer Security Log Management</a></li>
-                <li><a href="https://doi.org/10.6028/NIST.SP.800-61r3" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 (април 2025 г.) — Incident Response Recommendations and Considerations</a></li>
+                <li><a href="https://doi.org/10.6028/NIST.SP.800-61r3" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 (April 2025) </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Нужни са ви SIEM технологии и оперативен мониторинг?</h2>
-                <p>Съпоставете източниците на данни, аналитичния капацитет, дежурното покритие и границите на реакция с реалните нужди на средата.</p>
-                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a>
-                <a class="btn btn-secondary" href="/en/#contact">Свържете се с DefComs</a>
+                <h2>You need SIEM technology and operational monitoring?</h2>
+                <p>Match data sources, analytic capacity, on-call coverage and response limits with the real needs of the environment.</p>
+                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a>
+                <a class="btn btn-secondary" href="/en/#contact">Contact DefComs</a>
             </aside>
         </article>
     </main>

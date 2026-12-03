@@ -1,13 +1,17 @@
 ---
 lastmod: 2026-10-09
-title: "Endpoint isolation: кога и как се изолира устройство | DefComs"
-description: Какво означава endpoint isolation, кога помага при инцидент и какво да проверите преди, по време и след изолиране на устройство.
+title: "Endpoint isolation: when and how is the DefComs device isolated"
+description: What endpoint isolation means, when helps in an accident and what
+  to check before, during and after isolating a device.
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
-imageAlt: Координирано containment действие при съмнение за компрометирано устройство
-ogDescription: "Практична рамка за containment на endpoint: ефект върху свързаността, evidence, критични услуги, одобрение и безопасно връщане в работа."
-twitterTitle: "Endpoint isolation: кога и как | DefComs"
-twitterDescription: Как да оцените, изпълните и проверите изолирането на endpoint според риска и response плана.
+imageAlt: Coordinated content action in case of suspected compromised device
+ogDescription: "Practical framework for endpoint content: impact on
+  connectivity, visibility, critical services, approval and safe return to
+  work."
+twitterTitle: "Endpoint isolation: when and how "
+twitterDescription: How to evaluate, execute and check the isolation of endpoint
+  according to risk and response plan.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +25,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/endpoint-isolation#webpage
         url: https://defcoms.eu/blog/endpoint-isolation
-        name: "Endpoint isolation: кога и как се изолира устройство"
-        inLanguage: bg
+        name: "Endpoint isolation: when and how to isolate device"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +39,20 @@ schema:
           "@id": https://defcoms.eu/blog/endpoint-isolation#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/endpoint-isolation#article
-        headline: "Endpoint isolation: кога и как се изолира устройство"
-        description: "Рамка за endpoint containment: избор на метод, бизнес въздействие, evidence, одобрения, проверка и контролирано възстановяване на свързаността."
+        headline: "Endpoint isolation: when and how to isolate device"
+        description: "Endpoint content frame: choice of method, business impact,
+          observation, approval, verification and controlled restoration of
+          connectivity."
         image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/endpoint-isolation#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -58,41 +64,50 @@ schema:
         "@id": https://defcoms.eu/blog/endpoint-isolation#faq
         mainEntity:
           - "@type": Question
-            name: Какво означава endpoint isolation?
+            name: What does endpoint isolation mean?
             acceptedAnswer:
               "@type": Answer
-              text: Endpoint isolation е containment действие, което ограничава мрежовата свързаност на избрано устройство според възможностите на инструмента и политиката. Не означава непременно физическо изключване или пълна липса на всякакви комуникации.
+              text: Endpoint isolation is a maintenance action that limits the network
+                connectivity of a selected device according to the capabilities
+                of the tool and policy. It does not necessarily mean physical
+                exclusion or total lack of any communication.
           - "@type": Question
-            name: Изолацията спира ли всички действия на устройството?
+            name: Does the isolation stop all operations of the device?
             acceptedAnswer:
               "@type": Answer
-              text: Не непременно. Тя цели да ограничи определени комуникационни пътища; локални процеси, други интерфейси и управленски канали може да се държат различно според продукта и конфигурацията.
+              text: Not necessarily. It aims to limit certain communication pathways; local
+                processes, other interfaces and management channels may behave
+                differently according to the product and configuration.
           - "@type": Question
-            name: Трябва ли устройството да се изключи от захранването?
+            name: Should the device be disabled from power?
             acceptedAnswer:
               "@type": Answer
-              text: Не като автоматична стъпка. Изключването може да прекъсне услуга или да промени volatile evidence; следвайте incident response плана и указанията на отговорните специалисти.
+              text: Not as an automatic step. Disconnecting can interrupt a service or change
+                volatile awareness; follow the incident response plan and
+                instructions of the responsible specialists.
           - "@type": Question
-            name: Кога може устройството да се свърже отново?
+            name: When can the device reconnect?
             acceptedAnswer:
               "@type": Answer
-              text: След като отговорните технически и бизнес собственици потвърдят, че условията за containment са изпълнени, устройството е проверено и планът за възстановяване на свързаността е одобрен.
+              text: Once the technical and business owners responsible confirm that the
+                conditions for maintenance are met, the device has been checked
+                and the plan for restoring connectivity has been approved.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/endpoint-isolation#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Endpoint isolation
             item: https://defcoms.eu/blog/endpoint-isolation
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -121,118 +136,119 @@ blog:
     - Incident Response
   date: 2026-10-09
   order: 7
-  title: "Endpoint isolation: кога и как се изолира устройство?"
-  summary: Containment на endpoint с оценка на бизнес въздействието, evidence, одобрения и условия за връщане.
+  title: "Endpoint isolation: when and how is a device isolated?"
+  summary: Content of endpoint with business impact assessment, awareness,
+    approval and return conditions.
   image: /images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp
-  imageAlt: Координирано containment действие при съмнение за компрометирано устройство
+  imageAlt: Coordinated content action in case of suspected compromised device
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Endpoint isolation"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Endpoint isolation"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page">Endpoint isolation</span>
         </nav>
         <article>
             <p class="blog-kicker">Endpoint Security · Incident Response · Containment</p>
-            <h1>Endpoint isolation: кога и как се изолира устройство?</h1>
-            <p class="blog-deck">Endpoint isolation е containment действие, което ограничава мрежовата свързаност на конкретен компютър или сървър, за да намали възможността за комуникация с други системи, докато се оценява подозрителна активност. Решението за изолиране трябва да отчита риска, критичността на услугата, доказателствата и наличните response процедури.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Координирано containment действие при съмнение за компрометирано устройство" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>Endpoint isolation: when and how is a device isolated?</h1>
+            <p class="blog-deck">Endpoint isolation is a maintenance action that limits the network connectivity of a particular computer or server to reduce the possibility of communication with other systems while assessing suspicious activity. The decision to isolate must take into account the risk, criticality of the service, evidence and available response procedures.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Coordinated content action in case of suspected compromised device" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Важно:</strong> изолацията не е универсален бутон „спри атаката“. Тя може да ограничи някои мрежови пътища, но не непременно локалната активност, всички интерфейси или отделни management канали. Поведението зависи от <a href="/en/resources/glossary/edr">EDR</a>/<a href="/en/resources/glossary/ndr">NDR</a>/NAC инструмента, настройките и устройството. При критични или safety-sensitive системи следвайте утвърдения incident response план и решенията на отговорните собственици.</p>
+            <p class="blog-callout"><strong>Important:</strong> The insulation is not a universal button. It can limit some network paths, but not necessarily local activity, all interfaces or individual management channels. Behaviour depends on <a href="/en/resources/glossary/edr">EDR</a>/<a href="/en/resources/glossary/ndr">NDR</a>/NAC the tool, the settings and the device. In case of critical or safety-sensitive systems follow the established incident response plan and the decisions of the responsible owners.</p>
 
-            <h2>Какво представлява endpoint isolation?</h2>
-            <p>Това е действие за containment на отделен endpoint, изпълнено например чрез EDR агент, endpoint security платформа или мрежов контрол. Целта обикновено е да се ограничи комуникацията на засегнатото устройство, докато responders проверят сигналите и определят следващите стъпки.</p>
-            <p>Точният ефект е специфичен за инструмента. Някои решения поддържат изолиране през централната конзола и запазват ограничена комуникация за управление или разследване; други използват различни правила или не предлагат същия workflow. Не приемайте, че всички външни и вътрешни връзки се прекъсват по един и същ начин. Проверете документацията и тестовете за вашата версия и конфигурация.</p>
+            <h2>What is endpoint isolation?</h2>
+            <p>This is an action to contain a separate endpoint, performed for example by an EDR agent, endpoint security platform or network control. The objective is usually to limit the communication of the affected device until the indicators check the signals and determine the next steps.</p>
+            <p>The exact effect is specific to the tool. Some solutions maintain isolation through the central console and retain limited communication for management or investigation; others use different rules or do not offer the same workflow. Do not assume that all external and internal connections are broken in the same way. Check the documentation and tests for your version and configuration.</p>
 
-            <h2>Изолация на устройство и други containment мерки</h2>
+            <h2>Isolation of a device and other storage measures</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Мярка</th><th>Какво цели</th><th>Какво не бива да се приема</th></tr></thead>
+                    <thead><tr><th>Measure</th><th>What's he after?</th><th>What should not be taken</th></tr></thead>
                     <tbody>
-                        <tr><th>EDR/endpoint isolation</th><td>Ограничава избрана свързаност на конкретен endpoint чрез поддържания агент или control plane.</td><td>Не гарантира спиране на локални процеси, всеки интерфейс или всички канали към инфраструктурата.</td></tr>
-                        <tr><th>Network access control / switch / firewall policy</th><td>Ограничава достъп по порт, сегмент, identity или мрежово правило според наличната архитектура.</td><td>Не е непременно същото като изолиране през EDR; може да изисква различни права, време и мрежова видимост.</td></tr>
-                        <tr><th>Блокиране на акаунт или сесия</th><td>Ограничава достъпа на identity към услуги или ресурси.</td><td>Не изолира автоматично самото устройство и не прекратява непременно всички вече установени сесии.</td></tr>
-                        <tr><th>Изключване от захранването</th><td>Спира устройството физически, ако е приложимо.</td><td>Може да прекъсне услуга и да промени или загуби volatile evidence; не е автоматичен заместител на планирано containment.</td></tr>
+                        <tr><th>EDR/endpoint isolation</th><td>Limits the selected connectivity of a particular endpoint through the supported agent or control plane.</td><td>Does not guarantee stopping local processes, any interface or all channels to infrastructure.</td></tr>
+                        <tr><th>Network access control / switch / firewall policy</th><td>Limits access by port, segment, identity or network rule according to the architecture available.</td><td>Not necessarily the same as isolation through EDR; may require different rights, time and network visibility.</td></tr>
+                        <tr><th>Block account or session</th><td>Limits the access of identity to services or resources.</td><td>Do not automatically isolate the device itself and do not necessarily terminate all previously established sessions.</td></tr>
+                        <tr><th>Power failure</th><td>Stops the device physically, if applicable.</td><td>It can interrupt a service and change or lose volatile awareness; it is not an automatic substitute for planned content.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Кога изолацията може да е уместна?</h2>
-            <p>Изолацията може да бъде разгледана, когато има достоверни данни за компрометирано устройство, активна злонамерена комуникация, опит за разпространение или друго непосредствено въздействие. Тя може да помогне за ограничаване на определени пътища, докато екипът събира контекст и координира разследването.</p>
-            <p>Решението не се свежда до един alert. Проверете увереността на сигнала, дали устройството е правилно идентифицирано, възможните зависимости и дали има по-малко disruptive подход, който изпълнява целта. Ако има непосредствен риск, действайте според предварително одобрения IR playbook и escalation правила, а не по импровизиран универсален ред.</p>
+            <h2>When can isolation be appropriate?</h2>
+            <p>Isolation can be considered when there is reliable evidence of a compromised device, active malicious communication, attempt to spread or other immediate impact. It can help limit certain roads while the team collects context and coordinate the investigation.</p>
+            <p>The decision does not come down to an allert. Check the confidence of the signal, whether the device is correctly identified, possible dependencies and whether there is a less disruptive approach that fulfils the target. If there is an immediate risk, act according to the pre-approved IR playbook and escalation rules, not by improvised universal order.</p>
 
-            <h2>Какво да проверите преди действието?</h2>
+            <h2>Check what before the action?</h2>
             <ul>
-                <li><strong>Актив и собственик:</strong> правилният hostname/device ID, потребител, локация и технически и бизнес owner.</li>
-                <li><strong>Критичност и зависимости:</strong> дали устройството обслужва production, OT, медицински, safety-sensitive, identity, DNS, backup или други shared функции.</li>
-                <li><strong>Основание и evidence:</strong> кои сигнали са потвърдени, какви данни трябва да се запазят и кой отговаря за тях.</li>
-                <li><strong>Ефект и права:</strong> кой е разрешил действието, какви връзки ще се ограничат и има ли процедура за спешен случай.</li>
-                <li><strong>Оперативен път:</strong> дали EDR/NAC/firewall control plane работи и как се потвърждава, че устройството е получило и приложило командата.</li>
-                <li><strong>Алтернативна комуникация:</strong> как ще се координират responders и собствениците, ако стандартният remote access или management канал бъде прекъснат.</li>
+                <li><strong>Active and owner:</strong> the right hostname/devich ID, user, location and technical and business owner.</li>
+                <li><strong>Criticality and dependence:</strong> whether the device serves product, OT, medical, safety-sensive, identity, DNS, backup or other shared functions.</li>
+                <li><strong>Reason and observation:</strong> which signals are confirmed, what data should be retained and who is responsible for them.</li>
+                <li><strong>Effect and rights:</strong> who authorized the action, what connections will be restricted and if there is an emergency procedure.</li>
+                <li><strong>Operating road:</strong> whether the EDR/NAC/firewall control plane works and how it is confirmed that the device has received and applied the command.</li>
+                <li><strong>Alternative communication:</strong> how to coordinate drivers and owners if the standard remote access or management channel is interrupted.</li>
             </ul>
 
-            <h2>Контролирана рамка за действие</h2>
+            <h2>Controlled action framework</h2>
             <ol>
-                <li><strong>Следвайте playbook-а.</strong> Активирайте инцидентната координация и определете incident lead или упълномощения owner.</li>
-                <li><strong>Потвърдете устройството и обхвата.</strong> Съпоставете идентификатора с inventory и установете business impact, dependencies и възможни засегнати активи.</li>
-                <li><strong>Запазете нужния контекст.</strong> Според процедурата съберете наличните alerts, timestamps и logs; не предприемайте действия, които могат ненужно да променят доказателства.</li>
-                <li><strong>Изберете и изпълнете одобреното containment.</strong> Използвайте поддържания control и зададените права; при критичен актив потърсете необходимото одобрение или emergency authority.</li>
-                <li><strong>Потвърдете ефекта.</strong> Проверете статуса в платформата и наличните мрежови сигнали, запишете времето, оператора, основанието и наблюдавания резултат.</li>
-                <li><strong>Планирайте investigation и recovery.</strong> Изолацията не е eradication или възстановяване; продължете по IR плана и определете условията за безопасно връщане на свързаността.</li>
+                <li><strong>Follow the playbook.</strong> Activate accidental coordination and determine the incident lead or authorized owner.</li>
+                <li><strong>Confirm device and range.</strong> Match the identifier with inventory and establish business impact, dependencies and possible affected assets.</li>
+                <li><strong>Maintain the necessary context.</strong> According to the procedure, collect available alerts, timestamps and logs; do not take actions that can unduly alter evidence.</li>
+                <li><strong>Select and implement the approved content.</strong> Use the supported control and assigned privileges; for a critical asset, seek the necessary approval or emergency authority.</li>
+                <li><strong>Confirm the effect.</strong> Check the status of the platform and the available network signals, save time, operator, basis and observed result.</li>
+                <li><strong>Plan investment and reconvery.</strong> Isolation is not eradication or recovery; proceed with the IR plan and determine the conditions for safe return of connectivity.</li>
             </ol>
-            <p>Тази рамка не е incident-specific инструкция. При активен инцидент използвайте вътрешния playbook и квалифицираните responders, които познават системата.</p>
+            <p>This framework is not an incident-specific instruction. In an active incident, use the internal playbook and qualified drivers who know the system.</p>
 
-            <h2>Кога да се върне свързаността?</h2>
-            <p>Премахването на изолацията също е контролирано действие. Преди това отговорните екипи трябва да потвърдят, че обхватът е оценен, причината е адресирана според плана, устройството е проверено и нужните credentials, policies или configurations са обновени. Определете кой одобрява връщането и как ще се наблюдава системата след това.</p>
-            <p>Не премахвайте ограничението само защото alert-ът е затворен или устройството отново отговаря на ping. Следвайте документираните recovery критерии и валидирайте бизнес функцията със service owner-а.</p>
+            <h2>When to return connectivity?</h2>
+            <p>Isolation removal is also a controlled action. Before that, the responsible teams must confirm that the scope is assessed, the reason is addressed according to the plan, the device is checked and the necessary creditals, policies or configurations are updated. Determine who approves the return and how the system will be monitored afterwards.</p>
+            <p>Do not remove the restriction just because the alert is closed or the device meets ping again. Follow the documented reconvery criteria and validate the business function with the service owner.</p>
 
-            <h2>Чести грешки</h2>
+            <h2>Common errors</h2>
             <ul>
-                <li>Изолиране на грешен актив заради неактуален inventory или объркани device identifiers.</li>
-                <li>Автоматично изолиране на критични сървъри без тест на въздействието и одобрени stop conditions.</li>
-                <li>Приемане, че endpoint isolation спира всички комуникации или локални действия.</li>
-                <li>Изключване на захранването без да са преценени volatile evidence, availability и IR указанията.</li>
-                <li>Липса на резервен канал за координация след прекъсване на remote management достъпа.</li>
-                <li>Премахване на containment без sign-off, remediation проверка и план за наблюдение.</li>
+                <li>Isolation of the wrong asset due to uncurrent inventory or confused device identities.</li>
+                <li>Automatically isolate critical servers without impact test and approved stop conditions.</li>
+                <li>Accept that endpoint isolation stops all communications or local actions.</li>
+                <li>Turning off the power without assessing volatile visibility, availability and IR instructions.</li>
+                <li>Lack of backup channel for coordination after interruption of remote management access.</li>
+                <li>Remove content without sign-off, remediation check and observation plan.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво означава endpoint isolation?</h3>
-            <p>Endpoint isolation е containment действие, което ограничава мрежовата свързаност на избрано устройство според възможностите на инструмента и политиката. Не означава непременно физическо изключване или пълна липса на всякакви комуникации.</p>
-            <h3>Изолацията спира ли всички действия на устройството?</h3>
-            <p>Не непременно. Тя цели да ограничи определени комуникационни пътища; локални процеси, други интерфейси и управленски канали може да се държат различно според продукта и конфигурацията.</p>
-            <h3>Трябва ли устройството да се изключи от захранването?</h3>
-            <p>Не като автоматична стъпка. Изключването може да прекъсне услуга или да промени volatile evidence; следвайте incident response плана и указанията на отговорните специалисти.</p>
-            <h3>Кога може устройството да се свърже отново?</h3>
-            <p>След като отговорните технически и бизнес собственици потвърдят, че условията за containment са изпълнени, устройството е проверено и планът за възстановяване на свързаността е одобрен.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What does endpoint isolation mean?</h3>
+            <p>Endpoint isolation is a maintenance action that limits the network connectivity of a selected device according to the capabilities of the tool and policy. It does not necessarily mean physical exclusion or total lack of any communication.</p>
+            <h3>Does the isolation stop all operations of the device?</h3>
+            <p>Not necessarily. It aims to limit certain communication pathways; local processes, other interfaces and management channels may behave differently according to the product and configuration.</p>
+            <h3>Should the device be disabled from power?</h3>
+            <p>Not as an automatic step. Disconnecting can interrupt a service or change volatile awareness; follow the incident response plan and instructions of the responsible specialists.</p>
+            <h3>When can the device reconnect?</h3>
+            <p>Once the technical and business owners responsible confirm that the conditions for maintenance are met, the device has been checked and the plan for restoring connectivity has been approved.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-edr">Какво е EDR? Endpoint Detection and Response</a></li>
-                <li><a href="/en/blog/edr-vs-ransomware">EDR срещу ransomware: как помага и къде са границите?</a></li>
-                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: как да координирате реакцията</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR услуги на DefComs</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
+                <li><a href="/en/blog/what-is-edr">What's an EDR? Endpoint Determination and Response</a></li>
+                <li><a href="/en/blog/edr-vs-ransomware">EDR vs ransomware: how does it help and where are the borders?</a></li>
+                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: how to coordinate the reaction</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR services of DefComs</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA et al. — #StopRansomware Guide</a></li>
-                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 — incident response в контекста на cybersecurity risk management</a></li>
+                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Съгласувайте containment с response плана</h2>
-                <p>Уточнете кои роли могат да изолират endpoint, как се проверява ефектът и кой одобрява връщането в работа.</p>
+                <h2>Agree with the response plan</h2>
+                <p>Specify which roles can isolate endpoint, how the effect is checked and who approves return to work.</p>
                 <a class="btn btn-primary" href="/en/services/incident-response">Incident Response</a>
-                <a class="btn btn-secondary" href="/en/services/edr-xdr">Endpoint Security и EDR</a>
+                <a class="btn btn-secondary" href="/en/services/edr-xdr">Endpoint Security and EDR</a>
             </aside>
         </article>
     </main>

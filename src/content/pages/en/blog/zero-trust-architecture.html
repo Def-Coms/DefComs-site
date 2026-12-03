@@ -1,14 +1,19 @@
 ---
 lastmod: 2026-10-09
-title: "Zero Trust Architecture: компоненти по NIST | DefComs"
-description: "Как е устроена Zero Trust Architecture по NIST SP 800-207: Policy Engine, Policy Administrator, Policy Enforcement Point, данни за доверие и примерен поток за достъп."
+title: "Zero Trust Architecture: NIST components"
+description: "How is Zero Trust Architecture set up on NIST SP 800-207: Policy
+  Engine, Policy Administrator, Policy Enforcement Point, trust data and sample
+  access flow."
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
-imageAlt: Защита на потребители, устройства и ресурси в Zero Trust архитектура
-ogTitle: "Zero Trust Architecture: компоненти и access flow по NIST | DefComs"
-ogDescription: Преглед на логическите роли Policy Engine, Policy Administrator и Policy Enforcement Point и на данните, които могат да участват в решение за достъп.
-twitterTitle: Zero Trust Architecture по NIST | DefComs
-twitterDescription: Как Policy Engine, Policy Administrator и Policy Enforcement Point участват в архитектурния модел.
+imageAlt: Protection of users, devices and resources in Zero Trust architecture
+ogTitle: "Zero Trust Architecture: NIST components and access flow "
+ogDescription: A review of the logical roles Policy Engine, Policy Administrator
+  and Policy Enforcement Point and the data that may participate in an access
+  decision.
+twitterTitle: Zero Trust Architecture by NIST
+twitterDescription: How Policy Engine, Policy Administrator and Policy
+  Enterprises Point participate in the architectural model.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -22,12 +27,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/zero-trust-architecture#webpage
         url: https://defcoms.eu/blog/zero-trust-architecture
-        name: "Zero Trust Architecture: компоненти и access flow по NIST"
-        inLanguage: bg
+        name: "Zero Trust Architecture: components and access flow on NIST"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -36,18 +41,20 @@ schema:
           "@id": https://defcoms.eu/blog/zero-trust-architecture#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/zero-trust-architecture#article
-        headline: "Zero Trust Architecture: логически компоненти и поток на достъп"
-        description: Обяснява NIST Zero Trust Architecture логическите роли Policy Engine, Policy Administrator и Policy Enforcement Point, данните за оценка и примерния поток на заявка към ресурс.
+        headline: "Zero Trust Architecture: logical components and access flow"
+        description: Explains NIST Zero Trust Architecture Logic Roles Policy Engine,
+          Policy Administrator and Policy Enforcement Point, evaluation data and
+          sample flow of request to resource.
         image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/zero-trust-architecture#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -59,41 +66,49 @@ schema:
         "@id": https://defcoms.eu/blog/zero-trust-architecture#faq
         mainEntity:
           - "@type": Question
-            name: Какво прави Policy Engine?
+            name: What does Policy Engine do?
             acceptedAnswer:
               "@type": Answer
-              text: Policy Engine оценява заявката спрямо политиката и наличната информация за субекта, ресурса и контекста и решава дали достъпът да бъде разрешен, отказан или отнет.
+              text: Policy Engine evaluates the application against policy and available
+                information about the entity, resource and context and decides
+                whether access should be permitted, refused or revoked.
           - "@type": Question
-            name: Policy Engine, Policy Administrator и PEP отделни продукти ли са?
+            name: Policy Engine, Policy Administrator and PEP separate products?
             acceptedAnswer:
               "@type": Answer
-              text: Не задължително. В NIST SP 800-207 това са логически компоненти/функции; реализацията им може да е разпределена между различни услуги и технологии.
+              text: Not necessarily. In NIST SP 800-207 these are logical
+                components/functions; their implementation may be distributed
+                between different services and technologies.
           - "@type": Question
-            name: Какво представлява Policy Enforcement Point?
+            name: What is Policy Enforcement Point?
             acceptedAnswer:
               "@type": Answer
-              text: PEP е точката, която посредничи между субекта и ресурса и прилага решението за достъп, включително поддържане или прекратяване на връзката според политиката.
+              text: PEP is the point to mediate between the entity and the resource and apply
+                the access decision, including maintaining or ending the
+                relationship according to policy.
           - "@type": Question
-            name: Нужна ли е микросегментация за всяка Zero Trust архитектура?
+            name: Is microsegmentation necessary for each Zero Trust architecture?
             acceptedAnswer:
               "@type": Answer
-              text: Не като единствена или универсална реализация. Сегментацията може да е един контрол, но архитектурата трябва да се съобрази с ресурсите, риска, наличната telemetry и техническите ограничения.
+              text: Not as a single or universal realization. Segmentation may be one control,
+                but architecture must comply with resources, risk, available
+                telemetry and technical constraints.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/zero-trust-architecture#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Zero Trust Architecture
             item: https://defcoms.eu/blog/zero-trust-architecture
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -117,130 +132,137 @@ headExtra: |-
       </style>
 bodyClass: service-landing
 blog:
-  categories: ["Zero Trust", "NIST", "Архитектура", "Identity"]
+  categories:
+    - Zero Trust
+    - NIST
+    - Architecture
+    - Identity
   date: 2026-10-09
   order: 0
-  title: "Zero Trust Architecture: компоненти по NIST"
-  summary: "Обяснява NIST Zero Trust Architecture логическите роли Policy Engine, Policy Administrator и Policy Enforcement Point, данните за оценка и примерния поток на заявка към ресурс."
+  title: "Zero Trust Architecture: NIST components"
+  summary: Explains NIST Zero Trust Architecture Logic Roles Policy Engine, Policy
+    Administrator and Policy Enforcement Point, evaluation data and sample flow
+    of request to resource.
   image: /images/Webp/Киберсигурност_за_модерния_бизнес.webp
-  imageAlt: Визуална схема на потребители, устройства и защитени ресурси в Zero Trust среда
+  imageAlt: Visual scheme of users, devices and protected resources in Zero Trust
+    environment
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Zero Trust Architecture"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Zero Trust Architecture"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page"><a href="/en/resources/glossary/zero-trust">Zero Trust</a> Architecture</span>
         </nav>
         <article>
-            <p class="blog-kicker">Zero Trust · NIST SP 800-207 · Архитектура</p>
-            <h1>Zero Trust Architecture: компоненти и поток на достъп</h1>
-            <p class="blog-deck">Zero Trust Architecture (ZTA) превръща принципите на Zero Trust в логически модел за защита на ресурси. В NIST SP 800-207 основните access decision функции са Policy Engine (PE) и Policy Administrator (PA), които заедно формират Policy Decision Point (PDP), и Policy Enforcement Point (PEP), който посредничи между субекта и ресурса и прилага решението.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Визуална схема на потребители, устройства и защитени ресурси в Zero Trust среда" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <p class="blog-kicker">Zero Trust · NIST SP 800-207 · Architecture</p>
+            <h1>Zero Trust Architecture: components and access flow</h1>
+            <p class="blog-deck">Zero Trust Architecture (ZTA) turns Zero Trust's principles into a logical resource protection model. In NIST SP 800-207 the main access decision functions are Policy Engine (PE) and Policy Administrator (PA), which together form the Policy Decision Point (PDP), and Policy Enforcement Point (PEP), which mediate between the entity and the resource and implement the decision.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Visual scheme of users, devices and protected resources in Zero Trust environment" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Кратко:</strong> субектът отправя заявка към ресурс; PEP я посредничи; PDP оценява заявката спрямо политика и налични сигнали; PA комуникира и изпълнява разрешението или отказа чрез PEP. Това са логически роли от NIST модела, а не задължително три отделни физически системи или продукта.</p>
+            <p class="blog-callout"><strong>Short:</strong> the entity requests a resource; PEP mediates it; PDP evaluates the application against policy and available signals; PA communicates and fulfils the permission or refusal via PEP. These are logical roles from the NIST model, not necessarily three separate physical systems or the product.</p>
 
-            <h2>Логическите компоненти по NIST SP 800-207</h2>
+            <h2>NIST SP Logic Components 800-207</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Компонент</th><th>Роля</th><th>Практическа реализация</th></tr></thead>
+                    <thead><tr><th>Component</th><th>Role</th><th>Practical implementation</th></tr></thead>
                     <tbody>
-                        <tr><th>Policy Engine (PE)</th><td>Взема решението да разреши, откаже или отнеме достъп според политиката и текущата оценка на заявката.</td><td>Функция за policy decision, която използва identity, device posture, ресурсна политика и други достъпни сигнали.</td></tr>
-                        <tr><th>Policy Administrator (PA)</th><td>Изпълнява решението на PE и координира конфигурирането или прекратяването на пътя за достъп през PEP.</td><td>Оркестрационна/control-plane функция, която подава необходимите команди или конфигурация към enforcement точката.</td></tr>
-                        <tr><th>Policy Enforcement Point (PEP)</th><td>Посредничи между субекта и ресурса, позволява или блокира комуникацията и прилага последващи промени в достъпа.</td><td>Може да бъде gateway, proxy, endpoint/network enforcement функция или друга точка според избраната архитектура.</td></tr>
-                        <tr><th>Policy Decision Point (PDP)</th><td>Съвкупността от PE и PA: логическото вземане и изпълнение на решение за достъп.</td><td>Може да е реализирана чрез интегрирани или разпределени системи; терминът обозначава функцията в архитектурата.</td></tr>
-                        <tr><th>Subject и resource</th><td>Субектът (потребител, устройство или workload) и защитаваният ресурс (данни, приложение, услуга).</td><td>Трябва да бъдат идентифицирани, описани и обвързани с конкретни права и собственици.</td></tr>
+                        <tr><th>Policy Engine (PE)</th><td>Decides to authorise, refuse or withdraw access according to the policy and current assessment of the application.</td><td>A policy decision function that uses identity, device posture, resource policy and other available signals.</td></tr>
+                        <tr><th>Policy Administrator (PA)</th><td>Perform the PE decision and coordinate the configuration or termination of the PEP access route.</td><td>Orchestra/control-plane function that gives the required commands or configuration to the enforcement point.</td></tr>
+                        <tr><th>Policy Enforcement Point (PEP)</th><td>Mediate between the entity and the resource, allow or block communication and implement subsequent changes in access.</td><td>It can be a gateway, proxy, endpoint/network activation function or another point according to the selected architecture.</td></tr>
+                        <tr><th>Policy Decision Point (PDP)</th><td>The collection of PE and PA: the logical making and execution of an access decision.</td><td>It can be implemented through integrated or distributed systems; the term denotes the function in architecture.</td></tr>
+                        <tr><th>Subject and resource</th><td>The entity (user, device or workload) and the protected resource (data, application, service).</td><td>They must be identified, described and linked to specific rights and owners.</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Поток на една заявка за достъп</h2>
+            <h2>Flow of one access request</h2>
             <ol>
-                <li><strong>Субектът заявява достъп.</strong> Например потребител или workload иска конкретно действие върху определено приложение или данни.</li>
-                <li><strong>PEP посредничи.</strong> Заявката минава през enforcement point, който може да поиска или предаде необходимия контекст.</li>
-                <li><strong>Събират се наличните сигнали.</strong> В зависимост от дизайна това може да включва identity и authentication резултати, устройство, ресурс, политики, activity logs, <a href="/en/resources/glossary/cti">threat intelligence</a> или състояние на контролите.</li>
-                <li><strong>PE оценява политиката.</strong> Решението е за конкретна заявка и контекст: разрешение, отказ или прекратяване/преоценка на достъпа.</li>
-                <li><strong>PA координира изпълнението.</strong> Комуникира решението към PEP и подпомага setup или teardown на защитения access path.</li>
-                <li><strong>PEP прилага и записва резултата.</strong> Достъпът се предоставя в договорените граници; telemetry и промени в контекста могат да задействат последваща оценка според политиката.</li>
+                <li><strong>Subject requesting access.</strong> For example, a user or workload requests specific action on a particular application or data.</li>
+                <li><strong>PEP mediate.</strong> The application goes through an application point which may request or transmit the necessary context.</li>
+                <li><strong>The signals available are collected.</strong> Depending on the design, this may include identity and automatication results, device, resource, policies, activity logs, <a href="/en/resources/glossary/cti">threat intelligence</a> or state of controls.</li>
+                <li><strong>PE appreciates policy.</strong> The decision is for a specific request and context: authorisation, refusal or termination/reval of access.</li>
+                <li><strong>PA co-ordinates implementation.</strong> Communicate the decision to PEP and assist setup or yardown the protected access path.</li>
+                <li><strong>PEP applies and records the result.</strong> Access is provided within agreed limits; telemetry and changes in context may trigger a follow-up policy assessment.</li>
             </ol>
-            <p>Това е обобщен поток, не предписание за синхронно извикване на отделни сървъри при всяко действие. Разпределението на функции, latency изискванията, availability и fail-safe поведението се проектират според системите и риска.</p>
+            <p>This is a summary stream, not a prescription for synchronized calling of individual servers at each action. The distribution of functions, latency requirements, availability and fail-safe behaviour shall be designed according to systems and risk.</p>
 
-            <h2>Кои сигнали могат да участват в решението?</h2>
-            <p>Policy Engine има нужда от източници на информация, за да приложи политика към реален контекст. NIST SP 800-207 разглежда източници като identity management, данни за състоянието на активи и конфигурации, threat intelligence, network/system activity logs, data access policies и enterprise PKI. Наличието и качеството на тези сигнали влияе върху това какви решения архитектурата може да взема.</p>
+            <h2>Which signals can be involved in the decision?</h2>
+            <p>Policy Engine needs sources of information to apply a policy to a real context. NIST SP 800-207 considers sources such as identity management, asset status and configuration data, threat intelligence, network/system activity log, data access policies and enterprise PKI. The presence and quality of these signals influences what decisions architecture can take.</p>
             <ul>
-                <li><strong>Identity:</strong> потребител/workload, authentication strength, роля и актуални привилегии.</li>
-                <li><strong>Устройство:</strong> ownership/management, posture, конфигурация и поддържани security controls.</li>
-                <li><strong>Ресурс:</strong> класификация, owner, критичност, зависимости и допустими действия.</li>
-                <li><strong>Контекст:</strong> заявено действие, сесия, време и други рискови сигнали, ако средата ги поддържа.</li>
-                <li><strong>Telemetry:</strong> логове и сигнали за последваща оценка, одит и incident investigation.</li>
+                <li><strong>Identity:</strong> user/workload, outsourcing strength, role and current privileges.</li>
+                <li><strong>Device:</strong> ownship/management, posture, configuration and supported security controls.</li>
+                <li><strong>Resource:</strong> classification, owner, criticality, addictions and eligible actions.</li>
+                <li><strong>Background:</strong> requested action, session, time and other risk signals if the environment supports them.</li>
+                <li><strong>Telemetry:</strong> Logs and alerts for subsequent evaluation, audit and incident investment.</li>
             </ul>
-            <p>Не всеки внедрен Zero Trust модел има еднакъв набор или качество на сигналите. Политиката трябва да описва какво се случва при липсваща или остаряла информация, а не да приема, че telemetry винаги е пълна.</p>
+            <p>Not every Zero Trust model has the same set or quality of signals. Politics should describe what happens when missing or outdated information and not assume that telemetry is always complete.</p>
 
-            <h2>Как архитектурните функции се свързват с контролите?</h2>
+            <h2>How do architectural functions relate to controls?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Област</th><th>Какво осигурява</th><th>Архитектурен въпрос</th></tr></thead>
+                    <thead><tr><th>Region</th><th>What does it provide?</th><th>Architectural question</th></tr></thead>
                     <tbody>
-                        <tr><th>Identity and access management</th><td>Потребители, workload identities, authentication, роли и lifecycle.</td><td>Кой е субектът и как системата получава актуалните му права?</td></tr>
-                        <tr><th>Device/workload posture</th><td>Signals за състояние и управление на device или workload.</td><td>Кой компонент оценява сигнала и какво действие може да задейства?</td></tr>
-                        <tr><th>Policy decision</th><td>Обединява политиката и достъпния контекст за конкретна заявка.</td><td>Кой owner одобрява политиката, изключенията и промените?</td></tr>
-                        <tr><th>Enforcement</th><td>PEP прилага разрешения/откази на пътя към конкретния ресурс.</td><td>Къде се намират enforcement points и как се избягва незащитен обходен път?</td></tr>
-                        <tr><th>Monitoring and telemetry</th><td>Записва решения, промени и подозрителна активност за наблюдение и преглед.</td><td>Как се открива загуба на логове, drift или неработещо policy enforcement?</td></tr>
+                        <tr><th>Identity and access management</th><td>Users, workload identities, automaticization, roles and lifecycle.</td><td>Who's the unsub and how does the system get his current rights?</td></tr>
+                        <tr><th>Device/workload posture</th><td>Signals for state and management of device or workload.</td><td>Which component evaluates the signal and what action can trigger?</td></tr>
+                        <tr><th>Policy decision</th><td>It combines the policy and the accessible context for a specific request.</td><td>Which owner approves policy, exceptions and changes?</td></tr>
+                        <tr><th>Enforcement</th><td>PEP applies permissions/disclosures on the path to the specific resource.</td><td>Where are enforcement points located and how to avoid an unprotected bypass?</td></tr>
+                        <tr><th>Monitoring and telemetry</th><td>Records solutions, changes and suspicious activity for observation and review.</td><td>How do you detect loss of logs, drift or non-functioning policy enforcement?</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>Един модел, различни реализации</h2>
-            <p>NIST SP 800-207 представя архитектурни функции и примерни deployment подходи; не изисква една конкретна продуктова топология. Организация може да реализира политиките чрез комбинация от identity services, access gateways/proxies, endpoint controls, network segmentation, cloud controls и telemetry systems. При cloud-native и multi-cloud приложения SP 800-207A разглежда допълнителен модел за access control, включително identity-tier и network-tier политики.</p>
-            <p>Важно е логическите роли да са покрити, независимо как се разпределят между продуктите. При избор сравнявайте не само feature списъци, а resource coverage, сигнали, интеграции, policy ownership, availability, logging, управление на изключения и начина за безопасна промяна или възстановяване при отказ.</p>
+            <h2>One model, different implementations</h2>
+            <p>NIST SP 800-207 presents architectural functions and exemplary deployment approaches; does not require a specific product topology. Organisation can implement policies through a combination of identity services, access gateways/proxies, endpoint controls, network selection, cloud controls and telemetry systems. In cloud-native and multi-cloud applications SP 800-207A examines an additional access control model, including identity-tier and network-tier policies.</p>
+            <p>It is important that logical roles are covered regardless of how they are distributed among products. When choosing, compare not only feature lists, but resource coverage, signals, integrations, policy ownership, availability, logging, managing exceptions and how to safely change or recover when refused.</p>
 
-            <h2>Архитектурни решения, които си струва да се документират</h2>
+            <h2>Architectural solutions worth documenting</h2>
             <ul>
-                <li>Кои ресурси и access paths са в първоначалния обхват и как ще се добавят след това.</li>
-                <li>Кои системи са trust-information sources и как се проверяват freshness, integrity и availability на данните.</li>
-                <li>Къде са PE, PA и PEP функциите и какво е тяхното поведение при outage или загубена връзка.</li>
-                <li>Как се дефинират policy owners, одобренията, time-bound exceptions и emergency access.</li>
-                <li>Кои логове и метрики потвърждават, че решенията се прилагат и могат да бъдат разследвани.</li>
-                <li>Как архитектурата се тества с легитимни потребители, администраторски задачи и критични service dependencies.</li>
+                <li>Which resources and access path are in the initial range and how will be added afterwards.</li>
+                <li>Which systems are trust-information sources and how to check freshness, integrity and availability of data.</li>
+                <li>Where are PE, PA and PEP functions and what is their behavior in outage or lost connection.</li>
+                <li>How to define policy owners, approvals, time-bound exemptions and emergency access.</li>
+                <li>Which logs and metrics confirm that decisions are being implemented and can be investigated.</li>
+                <li>How architecture is tested with legitimate users, admin tasks and critical service definitions.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво прави Policy Engine?</h3>
-            <p>PE оценява заявката спрямо политиката и наличната информация за субекта, ресурса и контекста и решава дали достъпът да бъде разрешен, отказан или отнет.</p>
-            <h3>Policy Engine, Policy Administrator и PEP отделни продукти ли са?</h3>
-            <p>Не задължително. В NIST SP 800-207 това са логически компоненти/функции; реализацията им може да бъде разпределена между различни услуги и технологии.</p>
-            <h3>Какво представлява Policy Enforcement Point?</h3>
-            <p>PEP е точката, която посредничи между субекта и ресурса и прилага решението за достъп, включително поддържане или прекратяване на връзката според политиката.</p>
-            <h3>Нужна ли е микросегментация за всяка Zero Trust архитектура?</h3>
-            <p>Не като единствена или универсална реализация. Сегментацията може да е един контрол, но архитектурата се съобразява с ресурсите, риска, наличната telemetry и техническите ограничения.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What does Policy Engine do?</h3>
+            <p>The PE shall assess the application against the policy and available information on the entity, resource and context and decide whether access is to be permitted, refused or revoked.</p>
+            <h3>Policy Engine, Policy Administrator and PEP separate products?</h3>
+            <p>Not necessarily. In NIST SP 800-207 these are logical components/functions; their implementation can be distributed between different services and technologies.</p>
+            <h3>What is Policy Enforcement Point?</h3>
+            <p>PEP is the point to mediate between the entity and the resource and apply the access decision, including maintaining or ending the relationship according to policy.</p>
+            <h3>Is microsegmentation necessary for each Zero Trust architecture?</h3>
+            <p>Not as a single or universal realization. Segmentation may be one control, but architecture respects resources, risk, available telemetry and technical constraints.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture обяснена</a></li>
-                <li><a href="/en/blog/zero-trust-implementation">Zero Trust implementation: поетапен план за внедряване</a></li>
-                <li><a href="/en/blog/what-is-zero-trust">Какво е Zero Trust? Принципи и практическо приложение</a></li>
-                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: мрежова сегментация и достъп до ресурси</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust архитектура и внедряване на DefComs</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR</a></li>
-                <li><a href="/en/services/cloud-security">Cloud Security услуги</a></li>
+                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture Explained</a></li>
+                <li><a href="/en/blog/zero-trust-implementation">Zero Trust implementation: phased implementation plan</a></li>
+                <li><a href="/en/blog/what-is-zero-trust">What's Zero Trust? Principles and practical application</a></li>
+                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: network segmenting and access to resources</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust architecture and implementation of DefComs</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR</a></li>
+                <li><a href="/en/services/cloud-security">Cloud Security Services</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207 — Zero Trust Architecture</a></li>
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/a/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207A — Zero Trust access control for cloud-native, multi-cloud applications</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Картографирайте access decision и enforcement точките</h2>
-                <p>Започнете от критичен ресурс, неговите потребители и workloads, политиките и наличната telemetry.</p>
-                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust архитектура</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете анализ</a>
+                <h2>Map access decision and import points</h2>
+                <p>Start from critical resource, its users and workloads, policies and available telemetry.</p>
+                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust Architecture</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request analysis</a>
             </aside>
         </article>
     </main>

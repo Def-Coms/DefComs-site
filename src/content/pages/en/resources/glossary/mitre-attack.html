@@ -2,38 +2,53 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: MITRE ATT&CK — определение | Речник по киберсигурност | DefComs
-description: MITRE ATT&CK е публично достъпна матрица на тактиките и техниките на нападателите — общ език за откриване, лов и оценка.
+title: "MITRE ATT&CK "
+description: MITRE ATT&CK is a publicly available matrix of tactics and
+  techniques of attackers.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: MITRE ATT&CK — Речник по киберсигурност | DefComs
+ogTitle: "MITRE ATT&CK "
 card:
   list: glossary
   order: 22
   title: MITRE ATT&amp;CK
-  text: <strong>Дефиниция:</strong> Публично достъпна матрица на тактиките и техниките на нападателите — общ език за откриване, лов и оценка.
-  cta: Пълна дефиниция за ATT&amp;CK →
+  text: "<strong>Definition:</strong> Publicly available matrix of tactics and
+    techniques of attackers "
+  cta: Full definition of ATT&amp;CK →
 term:
-  name: MITRE ATT&CK (база с техники на нападателите)
+  name: MITRE ATT&CK (Assault Technique Base)
   short: MITRE ATT&CK
-  badge: Рамка
-  subtitle: "ATT&amp;CK: картата на това какво правят нападателите стъпка по стъпка — от първия достъп до закрепването."
-  definition: MITRE ATT&amp;CK е публично поддържана база от знания и матрица на тактиките (защо се прави дадена стъпка) и техниките и подтехниките (как се прави), описващи поведението на реални нападатели през жизнения цикъл на атаката.
-  importance: ATT&amp;CK дава общ, практически език за описание на заплахи. Организациите го използват за картиране на съществуващите контроли, за писане на правила за откриване, за лов на заплахи и за оценка колко добре всъщност се виждат различните етапи на атаката.
-  how: Всеки етап (първоначален достъп, изпълнение, закрепване, странично движение, екфилтрация) се разлага на техники и подтехники; екипите съпоставят кои техники се детектират от техните инструменти и запълват пропуските.
-  example: SOC екипът проверява дали открива злоупотребата с вградени административни инструменти (техника от ATT&amp;CK) и добавя правила за откриване за пропуснатите техники.
+  badge: Framework
+  subtitle: "ATT&amp;CK: the map of what attackers do step by step from first
+    access to attachment."
+  definition: MITRE ATT&amp;CK is a publicly supported base of knowledge and
+    matrix of tactics (why a step is made) and techniques and subtechnics (how
+    it is done) describing the behavior of real attackers during the life cycle
+    of the attack.
+  importance: ATT&amp;CK provides a common, practical language for describing
+    threats. Organizations use it to map existing controls, to write detection
+    rules, to hunt threats and to assess how well the different stages of the
+    attack are actually visible.
+  how: Each stage (original access, performance, attachment, lateral movement,
+    exfiltration) is decomposed to techniques and subtechnics; the teams compare
+    which techniques are identified by their tools and fill the gaps.
+  example: The SOC team checks whether it detects the misuse of built-in
+    administrative tools (ATT&amp;CK technology) and adds detection rules for
+    missed techniques.
   risks:
-    - ATT&amp;CK е описателна рамка, не методология за зрялост; самото „покриване на кутийки“ не гарантира безопасност.
-    - Без реални данни за откриваемост матрицата остава теоретична.
+    - ATT&amp;CK is a descriptive framework, not a methodology for maturity; the
+      cover of boxes itself does not guarantee safety.
+    - Without real detection data, the matrix remains theoretical.
   practices:
-    - Използвайте ATT&amp;CK, за да картирате реалната си детекция и да приоритизирате пропуските.
-    - Пишете правила за откриване и хипотези за лов, базирани на техники.
-    - Свързвайте оценките с тестове (purple team), за да проверите дали атаката наистина се вижда.
+    - Use ATT&amp;CK to map your real detection and prioritize the gaps.
+    - Write rules for detection and hypotheses for hunting based on techniques.
+    - Connect the scores to tests (purple team) to see if the attack is really
+      visible.
   related:
     - text: Threat hunting
       href: /blog/threat-hunting
-    - text: SOC мониторинг
+    - text: SOC monitoring
       href: /services/soc-monitoring
   sources:
     - text: MITRE ATT&amp;CK

@@ -1,14 +1,18 @@
 ---
 lastmod: 2026-10-10
-title: "Azure Security: ръководство за защита на Azure | DefComs"
-description: "Практично Azure security ръководство: shared responsibility, Microsoft Entra и RBAC, Activity Log, resource logs, network, data, Defender for Cloud и incident response."
+title: "Azure Security: Azure Guide to Protecting DefComs"
+description: "Practical Azure Security Guide: Shared responsibility, Microsoft
+  Entra and RBAC, Activity Log, resource logs, network, data, Defender for Cloud
+  and incident response."
 ogType: article
 image: https://defcoms.eu/images/Webp/Operation_overview.webp
-imageAlt: Илюстративен operations dashboard за сигнали и инциденти, не Azure portal
-ogTitle: "Azure Security: практично ръководство за защита на Azure | DefComs"
-ogDescription: Риск-базиран Azure checklist за идентичности, RBAC, logging, network exposure, data, workloads и incident response.
-twitterTitle: "Azure Security: практично ръководство | DefComs"
-twitterDescription: Основни Azure security области, Microsoft Learn sources и контекст за настройки и лицензи.
+imageAlt: Illustrating operations dashboard for signals and incidents, not Azure portal
+ogTitle: "Azure Security: a practical guide to protecting Azure "
+ogDescription: Risk-based Azure checklist for identities, RBAC, logging, network
+  exposure, data, workloads and incident response.
+twitterTitle: "Azure Security: practical guide "
+twitterDescription: Main Azure security areas, Microsoft Learn sources and
+  context for settings and licenses.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -22,12 +26,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/azure-security#webpage
         url: https://defcoms.eu/blog/azure-security
-        name: "Azure Security: практично ръководство за защита на Azure"
-        inLanguage: bg
+        name: "Azure Security: a practical guide to protecting Azure"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -36,18 +40,20 @@ schema:
           "@id": https://defcoms.eu/blog/azure-security#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/azure-security#article
-        headline: "Azure Security: практично ръководство за защита на Azure"
-        description: Риск-базирана рамка за Azure shared responsibility, Entra identity, RBAC, logging, network exposure, data, workloads и incident response.
+        headline: "Azure Security: a practical guide to protecting Azure"
+        description: Risk-based framework for Azure shared response, Entra identity,
+          RBAC, logging, network exposure, data, workloads and incident
+          response.
         image: https://defcoms.eu/images/Webp/Operation_overview.webp
         datePublished: 2026-10-10
         dateModified: 2026-10-10
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/azure-security#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -62,46 +68,60 @@ schema:
         "@id": https://defcoms.eu/blog/azure-security#faq
         mainEntity:
           - "@type": Question
-            name: Какво да защитя първо в Azure?
+            name: What do I protect first in Azure?
             acceptedAnswer:
               "@type": Answer
-              text: Започнете с привилегирования достъп и account recovery, RBAC scope, logging за важните subscriptions/resources и публичната експозиция. Точният ред зависи от workloads, данните и бизнес impact.
+              text: Start with privileged access and account refund, RBAC scale, logging for
+                important subscriptions/resources and public exposure. The exact
+                order depends on workloads, data and business impact.
           - "@type": Question
-            name: Activity Log събира ли всички Azure логове?
+            name: Does Activity Log collect all Azure logs?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Activity Log записва основно control-plane management operations. Resource logs за data-plane действия не се събират автоматично и изискват diagnostic settings за приложимите ресурси.
+              text: No. Activity Log records mainly control-plane management operations.
+                Resources log for data-plane actions are not collected
+                automatically and require diagnostic settings for applicable
+                resources.
           - "@type": Question
-            name: Трябва ли да използвам Microsoft Defender for Cloud?
+            name: Should I use Microsoft Defender for Cloud?
             acceptedAnswer:
               "@type": Answer
-              text: Defender for Cloud може да подпомогне posture assessment и препоръки, но обхватът, функциите и лицензите зависят от плановете и ресурсите. Оценете стойността и разхода спрямо нуждите, вместо да приемате един задължителен пакет.
+              text: Defender for Cloud can help posture assessment and recommendations, but
+                scope, functions and licenses depend on plans and resources.
+                Rate value and cost relative to needs instead of accepting a
+                mandatory package.
           - "@type": Question
-            name: Microsoft ли отговаря за сигурността на Azure ресурсите ми?
+            name: Is Microsoft responsible for the security of my Azure resources?
             acceptedAnswer:
               "@type": Answer
-              text: Отговорността е споделена и варира според IaaS, PaaS или SaaS. Клиентът запазва отговорности за данни, identities, достъп и конфигурации, а Microsoft управлява инфраструктурни слоеве според услугата.
+              text: The responsibility is shared and varies according to IaaS, PaaS or SaaS.
+                The client retains data responsibilities, identities, access and
+                configurations, and Microsoft manages infrastructure layers
+                according to the service.
           - "@type": Question
-            name: Conditional Access включен ли е във всеки Entra tenant?
+            name: Is Conditional Access included in any Entra tenant?
             acceptedAnswer:
               "@type": Answer
-              text: Някои Conditional Access възможности изискват определен Microsoft Entra ID лиценз. Проверете текущия licensing и deployment scope; Security Defaults са отделна опция за базови защити при подходящи сценарии.
+              text: Some Conditional Access options require a certain Microsoft Entra ID
+                license. Check the current licenses and delegation software;
+                Security Defaults are a separate option for underlying
+                protection in appropriate scenarios.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/azure-security#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Azure Security
             item: https://defcoms.eu/blog/azure-security
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -130,127 +150,128 @@ blog:
     - Azure
   date: 2026-10-10
   order: 3
-  title: "Azure Security: откъде да започнете защитата на Azure среда?"
-  summary: Практически приоритети за Entra, RBAC, logging, network, data, workloads и incident response.
+  title: "Azure Security: Where to start protecting Azure environment?"
+  summary: Practical priorities for Entra, RBAC, logging, network, data, workloads
+    and incident response.
   image: /images/Webp/Operation_overview.webp
-  imageAlt: Илюстративен security operations dashboard; не е Azure portal
+  imageAlt: Illustrated security operations dashboard; not Azure portal
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Azure Security"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Azure Security"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page">Azure Security</span>
         </nav>
         <article>
-            <p class="blog-kicker">Cloud Security · Azure · Практическо ръководство</p>
-            <h1>Azure Security: откъде да започнете защитата на Azure среда?</h1>
-            <p class="blog-deck">Azure security започва с ясно управление на tenants и subscriptions, защита на Microsoft Entra identities, ограничени RBAC права и използваеми logs. Мрежовите правила, данните и workload защитата зависят от услугата и архитектурата; няма един универсален Microsoft пакет или настройка, която да покрива всеки Azure deployment.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-10">10 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-10">10 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/Operation_overview.webp" alt="Илюстративен security operations dashboard; не е Azure portal" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
-            <p class="blog-meta">Изображението е mock operations interface за визуален контекст, не реален Azure dashboard или измерване.</p>
+            <p class="blog-kicker">Cloud Security · Azure · Practical Guide</p>
+            <h1>Azure Security: Where to start protecting Azure environment?</h1>
+            <p class="blog-deck">Azure security starts with clear management of tenants and subscriptions, protection of Microsoft Entra identities, limited RBAC rights and usable logs. Network rules, data and workload protection depend on service and architecture; there is not one universal Microsoft package or setting to cover any Azure delegation.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-10">10 October 2026</time> · Updated: <time datetime="2026-10-10">10 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/Operation_overview.webp" alt="Illustrated security operations dashboard; not Azure portal" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
+            <p class="blog-meta">The image is mock operations interface for visual context, not real Azure dashboard or measurement.</p>
 
-            <p class="blog-callout"><strong>Стартови приоритети:</strong> защитете привилегированите Entra identities и recovery пътищата; ограничете Azure RBAC scope; настройте нужната retention за Activity Log и diagnostic logs; проверете публичните endpoints и достъпа до данни; планирайте workload maintenance и инцидентна реакция.</p>
+            <p class="blog-callout"><strong>Start priorities:</strong> Protect privileged Entra identities and reconvery roads; limit Azure RBAC scope; set up the required retention for Activity Log and diagnostic logics; check public endpoints and access data; plan workload maintenance and accidental response.</p>
 
-            <h2>Какво покрива shared responsibility?</h2>
-            <p>Разпределението на отговорностите между Microsoft и клиента зависи от IaaS, PaaS или SaaS услугата. При Azure Virtual Machines клиентът управлява guest OS updates, приложения и голяма част от мрежовата конфигурация; при PaaS Microsoft управлява повече от platform stack-а, но клиентът остава отговорен за данни, identities, access controls и приложимите настройки. Реалната граница се проверява за всяка услуга.</p>
-            <p>Microsoft Learn описва shared responsibility като governance насока; тя не замества условията на конкретния договор или правната оценка. Инвентаризирайте услугите и запишете кой конфигурира, наблюдава, patch-ва и реагира за всеки слой.</p>
+            <h2>What does Shared responsibility cover?</h2>
+            <p>The distribution of responsibilities between Microsoft and the customer depends on the IaaS, PaaS or SaaS service. In Azure Virtual Machines the client manages guest OS updates, applications and much of the network configuration; in PaaS Microsoft manages more than the platform stack, but the client remains responsible for data, identities, access controls and applicable settings. The real limit is checked for each service.</p>
+            <p>Microsoft Learn describes Shared responsibility as a government direction; it does not replace the terms of the specific contract or legal assessment. Invent services and record who configures, monitors, Patch and reacts for each layer.</p>
 
-            <h2>Основни области за Azure Security</h2>
+            <h2>Main areas for Azure Security</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Област</th><th>Какво да проверите</th><th>Практически въпрос</th></tr></thead>
+                    <thead><tr><th>Region</th><th>What to check</th><th>Practical question</th></tr></thead>
                     <tbody>
-                        <tr><th>Tenant и governance</th><td>Tenant/subscription ownership, management group структура, subscription separation и Azure Policy assignments.</td><td>Кой може да създава subscriptions, променя management groups и изключва policy assignments?</td></tr>
-                        <tr><th>Microsoft Entra и RBAC</th><td>Privileged identities, MFA/Conditional Access, role assignments, scope, emergency access и service principals/workload identities.</td><td>Кои identities имат Owner/User Access Administrator, на какъв scope и с каква business причина?</td></tr>
-                        <tr><th>Logs и monitoring</th><td>Azure Activity Log, diagnostic settings за resource logs, Log Analytics/Event Hub/Storage destinations, retention и alerts.</td><td>Събират ли се нужните control-plane и data-plane събития за всеки критичен ресурс?</td></tr>
-                        <tr><th>Network exposure</th><td>Public IPs, NSGs, routes, firewalls, private endpoints, management paths и service dependencies.</td><td>Кои ресурси са публични по изискване и кой преглежда промените в експозицията?</td></tr>
-                        <tr><th>Data и secrets</th><td>Storage access, encryption settings, Key Vault access, secrets handling, backup и recovery permissions.</td><td>Кой може да чете данните, използва ключовете или изтрива копията?</td></tr>
-                        <tr><th>Workloads</th><td>VM patching, image/configuration baselines, application dependencies, containers и platform-specific protections.</td><td>Кой е owner за updates, vulnerability remediation и service validation?</td></tr>
-                        <tr><th>Posture и detection</th><td>Azure Policy compliance, Defender for Cloud recommendations, security alerts и scope на включените планове.</td><td>Кои subscriptions/resources се оценяват и кой triage-ва findings?</td></tr>
+                        <tr><th>Tenant and Government</th><td>Tenant/subscription ownership, management group structure, subscription separation and Azure Policy assistances.</td><td>Who can create subscriptions, change management groups and exclude policy references?</td></tr>
+                        <tr><th>Microsoft Entra and RBAC</th><td>Privileged identities, MFA/Conditional Access, role indications, skipe, emergency access and service principals/workload identities.</td><td>Which identities have Owner/User Access Administrator, on what scale and for what business reason?</td></tr>
+                        <tr><th>Logs and monitoring</th><td>Azure Activity Log, diagnostic settings for resource log, Log Analytics/Event Hub/Storage definitions, retention and allerts.</td><td>Are the necessary control-plane and data-plane events collected for each critical resource?</td></tr>
+                        <tr><th>Network exposure</th><td>Public IPs, NSGs, routes, firewalls, private endpoints, management paths and service definitions.</td><td>Which resources are public on demand and who reviews changes in exposure?</td></tr>
+                        <tr><th>Data and secrets</th><td>Storage access, encryption sets, Key Vault access, secret handling, backup and repeat permissions.</td><td>Who can read the data, use the keys or delete the copies?</td></tr>
+                        <tr><th>Workloads</th><td>VM patching, image/configuration baselines, application dependencies, contents and platform-specific protections.</td><td>Who is owner for updates, vulnerability remediation and service validation?</td></tr>
+                        <tr><th>Posture and detection</th><td>Azure Policy compliance, Defender for Cloud recommendations, security alarms and scope of included plans.</td><td>Which subscriptions/resources are evaluated and which triage finds?</td></tr>
                     </tbody>
                 </table>
             </div>
 
-            <h2>1. Организирайте tenants, management groups и subscriptions</h2>
-            <p>Започнете с inventory: tenants, management groups, subscriptions, critical resource groups, owners и environments. Разделението на production, development, logging и security workloads може да подпомогне граници и отделно управление, но организационната структура трябва да съответства на deployment, billing, access и operating model.</p>
-            <p>Azure Policy може да оценява или ограничава определени конфигурации на избран scope. Проверявайте effect, exemptions, initiative assignments и remediation permissions; policy control не означава автоматично, че всички ресурси са compliant или че промяна няма operational impact.</p>
+            <h2>1. Organize tenants, management groups and subscriptions</h2>
+            <p>Start with inventory: tenants, management groups, subscriptions, critical resource groups, owners and environments. The division of production, development, logging and security workloads can support boundaries and separate management, but the organisational structure must correspond to the delegation, billing, access and operating model.</p>
+            <p>Azure Policy can evaluate or limit certain configurations of selected scope. Check effect, experiments, initiative indications and remediation permissions; policy control does not automatically mean that all resources are compliant or that there is no operational impact.</p>
 
-            <h2>2. Управлявайте Entra identities и Azure RBAC</h2>
+            <h2>2. Manage Entra identities and Azure RBAC</h2>
             <ul>
-                <li>Използвайте отделни identities за администриране и ежедневна работа и защитете privileged users с подходяща MFA.</li>
-                <li>Давайте Azure RBAC роли на групи, на възможно най-тесен scope и само с нужните permissions; преглеждайте Owner и други privileged assignments.</li>
-                <li>Оценете Microsoft Entra Privileged Identity Management за just-in-time elevation, ако лицензът, мащабът и operational model го оправдават.</li>
-                <li>За workload-и предпочитайте managed identities или подходящи workload identity flows пред client secrets, съхранявани дългосрочно.</li>
-                <li>Проверявайте service principals, app registrations, consent grants, certificates и credential expiry с определен business owner.</li>
-                <li>Conditional Access може да използва identity, device, location или risk signals; достъпността на функциите зависи от Entra лиценза. Тествайте новите policies в report-only/контролирана група, където е възможно, за да намалите риска от admin lockout.</li>
+                <li>Use individual identities for administration and daily work and protect private users with appropriate MFA.</li>
+                <li>Go Azure RBAC roles in groups, on as narrow as possible scope and only with the necessary permissions; browse Owner and other privaled assistants.</li>
+                <li>Rate Microsoft Entra Privileged Identity Management for just-in-time navigation if the license, scale and operational model justify it.</li>
+                <li>For workload-and prefer management identities or appropriate workload identity flows over client secrets stored long-term.</li>
+                <li>Check service principals, app registrations, consent grants, certifications and credit investigation with a certain business owner.</li>
+                <li>Conditional Access can use identity, device, location or risk signals; the availability of functions depends on the Entra license. Test new policies in report-only/controlled group where possible to reduce the risk of admin lockout.</li>
             </ul>
 
-            <h2>3. Разграничете Activity Log от resource logs</h2>
-            <p>Azure Activity Log се събира по подразбиране и записва главно management/control-plane операции като създаване, промяна или изтриване на ресурс. Microsoft задържа Activity Log за 90 дни. Ако е нужна по-дълга retention или централна корелация, настройте export чрез diagnostic settings към подходящ destination.</p>
-            <p>Resource logs описват data-plane операции в самите ресурси, например достъп до secret в Key Vault или заявки към database. Те не се събират автоматично и изискват diagnostic settings за приложимите услуги. Направете log-source matrix за critical resources: какво се събира, къде отива, кой може да го изтрие, колко време се пази и кой получава alert при прекъсване.</p>
-            <p>Log Analytics, Storage и Event Hubs обслужват различни querying, retention и integration нужди и имат собствени разходи и access considerations. Изберете destination според use case, а не по подразбиране; после тествайте дали събитията пристигат и дали дежурните екипи могат да ги използват.</p>
+            <h2>3. Separate Activity Log from Resource Logs</h2>
+            <p>Azure Activity Log is collected by default and recorded mainly management/control-plane operations such as creating, changing or erasing a resource. Microsoft holds Activity Log for 90 days. If longer retention or central correlation is required, set export through diagnostic settings to suitable destination.</p>
+            <p>Resources logs describe data-plane operations in the resources themselves, such as access to secret in Key Vault or requests to database. They do not collect automatically and require diagnostic settings for applicable services. Make log-source matrix for critical resources: what is collected, where it goes, who can delete it, how long it is kept and who gets alert upon interruption.</p>
+            <p>Log Analytics, Storage and Event Hubs serve various quirying, retention and integration needs and have their own costs and access consolidations. Select destination according to use case, not default; then test whether events arrive and whether duty teams can use them.</p>
 
-            <h2>4. Прегледайте network и data access</h2>
-            <p>Инвентаризирайте public IP адреси, exposed services, NSG rules, routes и management access. Ограничавайте inbound достъпа до нужните източници и проверявайте, че private endpoints, firewalls и application gateways отговарят на реалния traffic design. Не премахвайте публичен endpoint или променяйте rule без да проверите приложните и интеграционните зависимости.</p>
-            <p>За storage и databases прегледайте identity и resource policies, network path, encryption, key access и retention. Azure Key Vault roles/access policies и secret rotation следват различни модели според конфигурацията; документирайте кой може да чете secrets и кой може да променя authorization.</p>
+            <h2>4. View network and data access</h2>
+            <p>Invent public IP addresses, exposed services, NSG rules, routes and management access. Limit inbound access to the necessary sources and check that private endpoints, firewalls and application gateways meet the real traffic design. Do not remove public endpoint or change rule without checking applied and integration dependencies.</p>
+            <p>For storage and databases, review identity and resources policies, network path, encryption, key access and retention. Azure Key Valt rolls/access polices and secret rotation follow different configuration models; document who can read secrets and who can change authorization.</p>
 
-            <h2>5. Използвайте posture recommendations с контекст</h2>
-            <p>Defender for Cloud може да предоставя recommendations, security posture views и secure score според onboarding, subscriptions, enabled plans и assessed resources. Score-ът е помощен indicator за приоритизация, не самостоятелно доказателство за сигурност, compliance или липса на риск. Нови subscriptions и ресурси могат да променят оценката, а част от функциите зависят от платени планове.</p>
-            <p>Преглеждайте recommendation-а, конкретния ресурс, основанието, remediation effect и business owner. Оценете коя корекция намалява реалния риск и тествайте промени, които могат да засегнат production. Не включвайте платен план без да потвърдите scope, licensing и кой реагира на findings.</p>
+            <h2>5. Use posture recommendations with context</h2>
+            <p>Defender for Cloud can provide recommendations, security posture views and secure score according to onboarding, subscriptions, enabled plans and assessed resources. The Score is an aide indicator for prioritization, not self-evident proof of security, compliance or lack of risk. New subscriptions and resources can change the assessment and some of the functions depend on paid plans.</p>
+            <p>Check the recommendation, the specific resource, the basis, remediation effect and business owner. Rate which correction reduces real risk and test changes that may affect production. Do not include a paid plan without confirming scope, licensesing and who reacts to findings.</p>
 
-            <h2>6. Подгответе Azure incident response</h2>
+            <h2>6. Prepare Azure effective response</h2>
             <ol>
-                <li>Назначете incident lead, технически и бизнес собственици, заместници и резервни комуникационни канали.</li>
-                <li>Документирайте tenant/subscription IDs, критични resources, Entra recovery identities, log destinations и външните зависимости.</li>
-                <li>Уточнете кой може да revoke sessions/credentials, променя role assignments, блокира network access или изолира workload и кои действия изискват одобрение.</li>
-                <li>Проверете дали Activity Log и нужните resource logs са достъпни при инцидент, запазени за определения период и защитени от неуместна промяна.</li>
-                <li>Упражнете сценарий за компрометирана identity или публично изложен storage/workload; документирайте timeline, decisions, gaps и recovery steps.</li>
+                <li>Hire incident lead, technical and business owners, replacements and backup communication channels.</li>
+                <li>Document tenant/subscription IDs, critical resources, Entra recall identities, log definitions and external dependencies.</li>
+                <li>Specify who can revoke sessions/creditals, alters role signatures, block network access or isolate workload and which actions require approval.</li>
+                <li>Check that Activity Log and the necessary resources log are available in an incident reserved for the specified period and protected from inappropriate change.</li>
+                <li>Exercise a scenario for compromised identity or publicly exposed storage/workload; document timeline, decisions, gaps and repeat steps.</li>
             </ol>
-            <p>Containment може да прекъсне услуга или да премахне достъп за легитимни operators. Следвайте incident response плана, потвърдете засегнатия scope и координирайте решенията според service criticality.</p>
+            <p>Content can interrupt a service or remove access for legitimate operatives. Follow the incident response plan, confirm the Scope affected and coordinate solutions according to service criticality.</p>
 
-            <h2>Поетапен стартов checklist</h2>
+            <h2>Staged start checklist</h2>
             <ol>
-                <li>Потвърдете tenant/subscription inventory, owners, recovery contacts и management group scope.</li>
-                <li>Прегледайте privileged Entra accounts, MFA, emergency access и RBAC role assignments/scopes.</li>
-                <li>Определете кой human/workload access може да използва федерация, managed identity и краткосрочни credentials.</li>
-                <li>Потвърдете Activity Log export, diagnostic settings за критичните resource logs, retention и alert ownership.</li>
-                <li>Прегледайте public IPs, NSGs, exposed resource policies, storage permissions, Key Vault access и backup recovery paths.</li>
-                <li>Изберете нужните Azure Policy/Defender for Cloud capabilities, проверете licensing и назначете finding owners.</li>
-                <li>Тествайте response contacts, privileged recovery и одобрените containment/recovery procedures.</li>
+                <li>Confirm tenant/subscription inventory, owners, repeat contacts and management group scope.</li>
+                <li>Review privaled Entra accounts, MFA, emergency access and RBAC role components/scopes.</li>
+                <li>Determine which human/workload access can use federation, managed identity and short-term credits.</li>
+                <li>Confirm Activity Log export, diagnostic settings for critical resource log, retention and allert ownership.</li>
+                <li>View public IPs, NSGs, exposed resource policies, storage permits, Key Vault access and backup repeaty paths.</li>
+                <li>Choose the necessary Azure Policy/Defender for Cloud Capabilities, check licenses and hire Finding owners.</li>
+                <li>Test response contact, privateed refund and approved content/recovery procedures.</li>
             </ol>
-            <p>Подредете findings според exposure, privilege, data sensitivity и business impact. Microsoft security benchmarks и secure score подпомагат оценката, но не заменят architecture review и проверка на реалната конфигурация.</p>
+            <p>Arrange Findings according to exposition, privatege, data sensitivity and business impact. Microsoft security benchmarks and secure score support the assessment, but do not replace architecture review and check the real configuration.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво да защитя първо в Azure?</h3>
-            <p>Започнете с привилегирования достъп и account recovery, RBAC scope, logging за важните subscriptions/resources и публичната експозиция. Точният ред зависи от workloads, данните и бизнес impact.</p>
-            <h3>Activity Log събира ли всички Azure логове?</h3>
-            <p>Не. Activity Log записва основно control-plane management operations. Resource logs за data-plane действия не се събират автоматично и изискват diagnostic settings за приложимите ресурси.</p>
-            <h3>Трябва ли да използвам Microsoft Defender for Cloud?</h3>
-            <p>Defender for Cloud може да подпомогне posture assessment и препоръки, но обхватът, функциите и лицензите зависят от плановете и ресурсите. Оценете стойността и разхода спрямо нуждите, вместо да приемате един задължителен пакет.</p>
-            <h3>Microsoft ли отговаря за сигурността на Azure ресурсите ми?</h3>
-            <p>Отговорността е споделена и варира според IaaS, PaaS или SaaS. Клиентът запазва отговорности за данни, identities, достъп и конфигурации, а Microsoft управлява инфраструктурни слоеве според услугата.</p>
-            <h3>Conditional Access включен ли е във всеки Entra tenant?</h3>
-            <p>Някои Conditional Access възможности изискват определен Microsoft Entra ID лиценз. Проверете текущия licensing и deployment scope; Security Defaults са отделна опция за базови защити при подходящи сценарии.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What do I protect first in Azure?</h3>
+            <p>Start with privileged access and account refund, RBAC scale, logging for important subscriptions/resources and public exposure. The exact order depends on workloads, data and business impact.</p>
+            <h3>Does Activity Log collect all Azure logs?</h3>
+            <p>No. Activity Log records mainly control-plane management operations. Resources log for data-plane actions are not collected automatically and require diagnostic settings for applicable resources.</p>
+            <h3>Should I use Microsoft Defender for Cloud?</h3>
+            <p>Defender for Cloud can help posture assessment and recommendations, but scope, functions and licenses depend on plans and resources. Rate value and cost relative to needs instead of accepting a mandatory package.</p>
+            <h3>Is Microsoft responsible for the security of my Azure resources?</h3>
+            <p>The responsibility is shared and varies according to IaaS, PaaS or SaaS. The client retains data responsibilities, identities, access and configurations, and Microsoft manages infrastructure layers according to the service.</p>
+            <h3>Is Conditional Access included in any Entra tenant?</h3>
+            <p>Some Conditional Access options require a certain Microsoft Entra ID license. Check the current licenses and delegation software; Security Defaults are a separate option for underlying protection in appropriate scenarios.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-              <li><a href="/en/blog/cloud-incident-response">Cloud incident response: подготовка и реакция при cloud инцидент</a></li>
-              <li><a href="/en/blog/cloud-logging">Cloud logging: как да събирате и използвате cloud logs?</a></li>
-              <li><a href="/en/blog/cloud-iam">Cloud IAM: идентичности, роли и least privilege в облака</a></li>
-                <li><a href="/en/blog/aws-security">AWS Security: практично ръководство за защита на AWS среда</a></li>
-                <li><a href="/en/blog/cloud-pentest">Cloud pentest: как се тества сигурността в облака?</a></li>
-                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture обяснена</a></li>
-                <li><a href="/en/services/cloud-security">Cloud Security услуги на DefComs</a></li>
-                <li><a href="/en/services/backup-disaster-recovery">Backup и Disaster Recovery</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+              <li><a href="/en/blog/cloud-incident-response">Cloud incident response: preparation and response to cloud incident</a></li>
+              <li><a href="/en/blog/cloud-logging">Cloud Logging: how to collect and use cloud loggs?</a></li>
+              <li><a href="/en/blog/cloud-iam">Cloud IAM: identities, roles and least privatege in the cloud</a></li>
+                <li><a href="/en/blog/aws-security">AWS Security: practical AWS environment protection guide</a></li>
+                <li><a href="/en/blog/cloud-pentest">Cloud pentest: how is security tested in the cloud?</a></li>
+                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture Explained</a></li>
+                <li><a href="/en/services/cloud-security">Cloud Security Services of DefComs</a></li>
+                <li><a href="/en/services/backup-disaster-recovery">Backup and Disaster Recovery</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility" target="_blank" rel="noopener noreferrer">Microsoft Learn — Azure shared responsibility</a></li>
                 <li><a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices" target="_blank" rel="noopener noreferrer">Microsoft Learn — Azure RBAC best practices</a></li>
@@ -260,10 +281,10 @@ blog:
             </ul>
 
             <aside class="blog-cta">
-                <h2>Съпоставете Azure controls с реалните workloads</h2>
-                <p>Прегледайте identity, logging, exposure и response спрямо subscription структурата и критичността на услугите.</p>
-                <a class="btn btn-primary" href="/en/services/cloud-security">Cloud Security услуги</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Compare Azure controls with real workloads</h2>
+                <p>View identity, logging, exposure and response to subscription the structure and criticality of services.</p>
+                <a class="btn btn-primary" href="/en/services/cloud-security">Cloud Security Services</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

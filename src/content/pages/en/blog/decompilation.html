@@ -1,13 +1,14 @@
 ---
 lastmod: 2026-11-22
-title: "Декомпилация на изпълними файлове | DefComs"
-description: "Какво е декомпилацията, как се извършва и как се използва в обратното инжеенериране и анализа на софтуер."
+title: Decompilation of executable files
+description: What is decompilation, how it is done and how it is used in reverse
+  injection and analysis of software.
 ogType: article
 image: https://defcoms.eu/images/Webp/pentest-platform-Sentinel.webp
-imageAlt: Декомпилация и анализ на софтуер
-ogDescription: "Декомпилация: обратно инжеенериране на изпълними файлове за сигурностен анализ."
-twitterTitle: "Декомпилация на изпълними файлове | DefComs"
-twitterDescription: "Декомпилация и обратно инжеенериране в сигурността."
+imageAlt: Decompilation and analysis of software
+ogDescription: "Decompilation: reverse injecting executable files for security analysis."
+twitterTitle: Decompilation of executable files
+twitterDescription: Decompilation and back injecting into security.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +22,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/decompilation#webpage
         url: https://defcoms.eu/blog/decompilation
-        name: "Декомпилация на изпълними файлове"
-        inLanguage: bg
+        name: Decompilation of executable files
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +36,19 @@ schema:
           "@id": https://defcoms.eu/blog/decompilation#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/decompilation#article
-        headline: "Декомпилация на изпълними файлове"
-        description: "Какво е декомпилацията, как се извършва и как се използва в обратното инжеенериране и анализа на софтуер."
+        headline: Decompilation of executable files
+        description: What is decompilation, how it is done and how it is used in reverse
+          injection and analysis of software.
         image: https://defcoms.eu/images/Webp/pentest-platform-Sentinel.webp
         datePublished: 2026-11-17
         dateModified: 2026-11-22
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/decompilation#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/k-petrov
-          name: К. Петров
+          name: C. Petrov
           jobTitle: Founder and Chief Analyst Expert
           url: https://defcoms.eu/about/team/author/k-petrov
         publisher:
@@ -56,17 +58,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Декомпилация
+            name: Decompilation
             item: https://defcoms.eu/blog/decompilation
-headExtra: |-
+headExtra: >-
   <style>
     .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
     .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -90,60 +92,63 @@ headExtra: |-
   </style>
 bodyClass: service-landing
 blog:
-  categories: ["Обратно инжеенериране", "Анализ на софтуер"]
+  categories:
+    - Reverse injection
+    - Software Analysis
   date: 2026-11-17
   order: 0
-  title: "Декомпилация на изпълними файлове"
-  summary: "Какво е декомпилацията, как се извършва и как се използва в обратното инжеенериране и анализа на софтуер."
+  title: Decompilation of executable files
+  summary: What is decompilation, how it is done and how it is used in reverse
+    injection and analysis of software.
   image: /images/Webp/pentest-platform-Sentinel.webp
-  imageAlt: Декомпилация и анализ на софтуер
+  imageAlt: Decompilation and analysis of software
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Декомпилация на изпълними файлове"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Decompilable files"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-    <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-        <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-        <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-        <span aria-current="page">Декомпилация</span>
+    <nav class="blog-breadcrumbs" aria-label="Navigation path">
+        <a href="/en/">Start</a><span aria-hidden="true">›</span>
+        <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+        <span aria-current="page">Decompilation</span>
     </nav>
     <article>
-        <p class="blog-kicker">Обратно инжеенериране · Анализ · Инструменти</p>
-        <h1>Декомпилация на изпълними файлове</h1>
-        <p class="blog-deck">Декомпилацията превръща изпълними файлове обратно в код, близък до изходния, което позволява анализ на логиката, находка на уязвимости и разбиране на функционалността.</p>
-        <p class="blog-meta">Автор: <a href="/en/about/team/author/mikhail-georgiev">Михаил Георгиев</a> · Публикувано: <time datetime="2026-11-17">17 ноември 2026 г.</time> · Обновено: <time datetime="2026-11-22">22 ноември 2026 г.</time></p>
-        <img class="blog-hero-image" src="/images/Webp/pentest-platform-Sentinel.webp" alt="Декомпилация и анализ на софтуер" width="1200" height="675" fetchpriority="high">
-        <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и не представлява юридическо тълкуване. За конкретен казус се консултирайте с квалифициран специалист.</p>
-        <p class="blog-callout"><strong>Кратък отговор:</strong> Декомпилацията превръща изпълними файлове обратно в код, близък до изходного, което позволява анализ на логиката, находка на уязвимости и разбиране на функционалността.</p>
-        <h2>Какво представлява декомпилацията</h2>
-        <p>Декомпилацията е процесът на преобразуване на машинен код (изпълнителен файл) обратно във formen код, който може да се чете и анализира от хора. Резултатът обикновено не е идентичен на изходния изходен код, но запазва логиката и структурата.</p>
-        <h2>Инструменти за декомпилация</h2>
-        <p>Популярни инструменти включват Ghidra, IDA Pro, radare2, Binary Ninja и други. Те позволяват дисасемблиране, декомпилация, анализ на управление на потоците и отваряне на нискони функция.</p>
-        <h2>Правни и етични аспекти</h2>
-        <p>Декомпилацията може да е законна за анализ на собствения софтуер или за изучаване на уязвимости, но декомпилация на чужд софтуер без разрешение може да нарушава авторските права и условията за ползване.</p>
-        <h2>Как DefComs използва декомпилацията</h2>
-        <p>Екипът ни анализира зловреден код, изследва уязвимости в приложения и подготвя отчети за сигурност, базиращи на обратно инжеенериране.</p>
-        <h2>Често задавани въпроси</h2>
-        <h3>Еднакво ли е декомпилацията с дисасемблирането?</h3>
-        <p>Не. Дисасемблираният код е на ниво асемблер, а декомпилираният е на ниво closer to high-level language, което го по-лесно за разбиране.</p>
-        <h3>Може се да се декомпилира всеки файл?</h3>
-        <p>Не всички изпълними файлове могат да се декомпилират до четим код — някои са обфусцирани, криптирани или съдържат protection.</p>
-        <h2>Свързани ресурси</h2>
+        <p class="blog-kicker">Back Injection · Analysis · Tools</p>
+        <h1>Decompilation of executable files</h1>
+        <p class="blog-deck">Decompilation converts executable files back into a code close to output, allowing analysis of logic, finding vulnerability and understanding of functionality.</p>
+        <p class="blog-meta">Author: <a href="/en/about/team/author/mikhail-georgiev">Mikhail Georgiev</a> · Posted: <time datetime="2026-11-17">17 November 2026</time> · Updated: <time datetime="2026-11-22">22 November 2026</time></p>
+        <img class="blog-hero-image" src="/images/Webp/pentest-platform-Sentinel.webp" alt="Decompilation and analysis of software" width="1200" height="675" fetchpriority="high">
+        <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and does not constitute a legal interpretation. For a specific case, consult a qualified specialist.</p>
+        <p class="blog-callout"><strong>Short answer:</strong> Decompilation converts executable files back into a code close to baseline, allowing analysis of logic, finding vulnerability and understanding of functionality.</p>
+        <h2>What Decompilation Is</h2>
+        <p>Decompilation is the process of converting machine code (executive file) back into a formen code that can be read and analyzed by people. The result is usually not identical to the source source code, but retains logic and structure.</p>
+        <h2>Decompilation tools</h2>
+        <p>Popular tools include Ghidra, IDA Pro, Radare2, Binary Ninja and others. They allow disassemble, decompilation, flow management analysis and opening of low function.</p>
+        <h2>Legal and ethical aspects</h2>
+        <p>Decompilation may be legal for the analysis of own software or for the study of vulnerability, but decompilation of foreign software without permission may violate copyrights and conditions of use.</p>
+        <h2>How DefComs uses decompilation</h2>
+        <p>Our team analyzes malware code, explores vulnerability in applications and prepares security reports based on reverse injection.</p>
+        <h2>Frequently Asked Questions</h2>
+        <h3>Is decompilation the same as disassemble?</h3>
+        <p>No. The dissembled code is at assembler level, and the decompiled code is at closer level to high-level language, which makes it easier to understand.</p>
+        <h3>Can you decompile any file?</h3>
+        <p>Not all executable files can be decompiled to a readable code </p>
+        <h2>Related resources</h2>
         <ul class="blog-related">
-            <li><a href="/en/blog/reverse-engineering">Reverse engineering на бинарен код</a></li>
-            <li><a href="/en/blog/what-is-ghidra">Какво е Ghidra и как се използва за reverse engineering</a></li>
-            <li><a href="/en/blog/what-is-ida">Какво е IDA Pro и декомпилацията</a></li>
+            <li><a href="/en/blog/reverse-engineering">Reverse engineering of binary code</a></li>
+            <li><a href="/en/blog/what-is-ghidra">What Ghidra is and how it is used for reverse engineering</a></li>
+            <li><a href="/en/blog/what-is-ida">What is IDA Pro and decompilation</a></li>
         </ul>
-        <h2>Официални източници</h2>
+        <h2>Official sources</h2>
         <ul class="blog-source-list">
             <li><a href="https://ghidra-sre.org" target="_blank" rel="noopener noreferrer">NSA Ghidra Software Reverse Engineering Framework</a></li>
             <li><a href="https://radare.org" target="_blank" rel="noopener noreferrer">radare2 Reverse Engineering Framework</a></li>
         </ul>
         <aside class="blog-cta">
-            <h2>Нуждаете ли се от консултация за декомпилация?</h2>
-            <p>Обсъдете анализът на зловреден код и обратното инжеенериране с екипа на DefComs.</p>
-            <a class="btn btn-primary" href="/en/#contact">Заявете консултация</a>
+            <h2>Do you need a consult for decompilation?</h2>
+            <p>Discuss the analysis of malware code and reverse injection with the DefComs team.</p>
+            <a class="btn btn-primary" href="/en/#contact">Request a consultation</a>
         </aside>
     </article>
 </main>

@@ -2,42 +2,57 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: SIEM — определение | Речник по киберсигурност | DefComs
-description: SIEM е платформа, която събира, нормализира и корелира логове и събития от много източници в реално време за откриване на подозрителна активност.
+title: "SIEM "
+description: SIEM is a platform that collects, normalizes and replicates logs
+  and events from many real-time sources to detect suspicious activity.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: SIEM — Речник по киберсигурност | DefComs
+ogTitle: "SIEM "
 card:
   list: glossary
   order: 1
   title: SIEM (Security Information &amp; Event Management)
-  text: <strong>Дефиниция:</strong> Софтуерна платформа, която събира, анализира и корелира системни логове от различни източници в реално време за откриване на подозрителна активност.
-  cta: Пълна дефиниция за SIEM →
+  text: <strong>Definition:</strong> A software platform that collects, analyzes
+    and correlations system logs from different real-time sources to detect
+    suspicious activity.
+  cta: Full definition of SIEM →
 term:
   name: SIEM (Security Information and Event Management)
   short: SIEM
-  badge: Технология
-  subtitle: Платформа за събиране, корелация и анализиране на сигурностни събития от цялата среда на едно място.
-  definition: SIEM (Security Information and Event Management) е софтуерна платформа, която събира, нормализира, съхранява и корелира логове и събития от множество източници — мрежа, сървъри, крайни точки и приложения — и ги превръща в приоритизирани аларми и отчети за разследване.
-  importance: Отделните логове рядко показват атаката; стойността идва от корелацията между тях. SIEM дава обща картина и история, необходими за откриване на многоетапни атаки, за разследване и като доказателства за съответствие.
-  how: Източниците изпращат събития към SIEM, която ги нормализира, прилага правила за откриване (все по-често и машинно обучение), групира свързаните сигнали в инциденти и осигурява екран за търсене, табла и отчети.
-  example: Поредица от неуспешни опити за влизане с различни акаунти, последвана от един успешен и от изтегляне на данни, се свързва от правилото на SIEM в един алармиран инцидент, вместо да остане като десет отделни незначителни записа.
+  badge: Technology
+  subtitle: Platform for collecting, correlation and analyzing security events
+    from the whole environment in one place.
+  definition: SIEM (Security Information and Event Management) is a software
+    platform that collects, normalizes, stores and corrals logs and events from
+    multiple sources .
+  importance: Individual logs rarely show the attack; value comes from correlation
+    between them. SIEM gives a general picture and history needed to detect
+    multi-stage attacks, investigate and as evidence of compliance.
+  how: Sources send events to SIEM, which normalizes them, implements detection
+    rules ( ever more frequent and machine training), group associated signals
+    in incidents and provide a search screen, trays and reports.
+  example: A series of unsuccessful attempts to log in with different accounts
+    followed by a successful and downloading data is linked by the SIEM rule in
+    an alerted incident instead of remaining as ten separate minor records.
   risks:
-    - SIEM без поддържани правила и контекст генерира шум, който скрива истинските атаки.
-    - Непълното покритие на източниците оставя слепи петна в средата.
-    - Липсата на политики за задържане на данни и за контрол на достъпа прави разследванията невъзможни с течение на времето.
+    - SIEM without maintained rules and context generates noise that hides the
+      real attacks.
+    - Incomplete coverage of sources leaves blind spots in the middle.
+    - The lack of data retention and access control policies makes
+      investigations impossible over time.
   practices:
-    - "Покрийте критичните източници: крайни точки, удостоверяване, мрежа, облак и административни дейности."
-    - Поддържайте и тествайте правилата за откриване редовно и премахвайте шума.
-    - Комбинирайте SIEM с EDR и SOC процеси, за да стигате от алармата до реакцията.
+    - "Cover critical sources: endpoints, authentication, network, cloud and
+      administrative activities."
+    - Maintain and test the detection rules regularly and remove noise.
+    - Combine SIEM with EDR and SOC processes to get from alarm to response.
   related:
-    - text: SOC срещу SIEM
+    - text: SOC vs. SIEM
       href: /blog/soc-vs-siem
-    - text: SOC мониторинг
+    - text: SOC monitoring
       href: /services/soc-monitoring
   sources:
-    - text: NIST SP 800-92 — наръчник за управление на логове
+    - text: "NIST SP 800-92 "
       href: https://csrc.nist.gov/publications/detail/sp/800-92/final
       external: true
   updated: 21.10.2026

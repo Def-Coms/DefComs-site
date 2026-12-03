@@ -2,50 +2,74 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: SOC — определение | Речник по киберсигурност | DefComs
-description: SOC е екип от анализатори, процеси и технологии, който денонощно наблюдава ИКТ средата, открива и анализира заплахи и координира реакцията при инциденти.
+title: "SOC "
+description: SOC is a team of analysts, processes and technologies, which 24/7
+  monitors the ICT environment, detects and analyzes threats and coordinates the
+  response to incidents.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: SOC — Речник по киберсигурност | DefComs
+ogTitle: "SOC "
 card:
   list: glossary
   order: 0
   title: SOC (Security Operations Center)
-  text: <strong>Дефиниция:</strong> Централизиран оперативен център за сигурност, съставен от екип от аналитици, процеси и технологии, който мониторира, открива, анализира и реагира на киберзаплахи 24/7/365.
-  cta: Пълна дефиниция за SOC →
+  text: <strong>Definition:</strong> Centralized Security Operations Centre
+    composed of a team of analysts, processes and technologies that monitors,
+    detects, analyzes and responds to cyber threats 24/7/365.
+  cta: Full definition of SOC →
 term:
   name: SOC (Security Operations Center)
   short: SOC
-  badge: Операции
-  subtitle: "Център за операционна сигурност: хора, процеси и технологии, които наблюдават, откриват и реагират на киберзаплахи 24/7."
-  definition: SOC (Security Operations Center, център за операционна сигурност) е организирана функция, която съчетава екип от анализатори, дефинирани процеси и технологии и денонощно наблюдава ИКТ средата на организацията, открива и анализира сигурностни събития и координира реакцията при инциденти.
-  importance: Повечето атаки се възползват от прозорци, в които никой не следи телеметрията. SOC съкращава времето между заразяването и откриването (MTTD) и между откриването и овладяването (MTTR), като превръща десетки хиляди сурови събития в малък брой приоритетни и разбираеми инциденти.
-  how: SOC събира телеметрия (логове, мрежови потоци, аларми от EDR, файрволи и облачни услуги) в централна платформа, корелира я по правила и контекст, приоритизира реалните сигнали (триаж) и стартира документирани стъпки за реакция с ескалация към отговорните лица.
-  example: Опит за влизане с откраднати удостоверения от нетипична локация се съчетава с аномален обем трафик към файлово хранилище. SOC блокира акаунта, изолира засегнатата машина и отваря инцидент, преди данните да са компрометирани или шифровани.
+  badge: Operations
+  subtitle: "Operations Security Centre: people, processes and technologies that
+    monitor, detect and respond to cyber threats 24/7."
+  definition: SOC (Security Operations Center, Operational Security Centre) is an
+    organized function that combines a team of analysts, defined processes and
+    technologies and 24/7 monitors the ICT environment of the organization,
+    detects and analyzes security events and coordinates the response to
+    incidents.
+  importance: Most attacks take advantage of windows where no one monitors
+    telemetry. SOC shortens the time between infection and detection (MTTD) and
+    between detection and management (MTTR), turning tens of thousands of raw
+    events into a small number of priority and understandable incidents.
+  how: SOC collects telemetry (logs, network flows, EDR alarms, firewalls and
+    cloud services) in a central platform, correlations it by rules and context,
+    prioritizes real signals (triage) and launches documented steps to respond
+    with escalation to the responsible persons.
+  example: An attempt to log in with stolen certificates from an atypical location
+    is combined with an anomaly of traffic to a file repository. SOC blocks the
+    account, isolates the affected machine and opens an incident before the data
+    is compromised or encrypted.
   risks:
-    - SOC без ясен обхват и приоритети се превръща в „фабрика за аларми“, която екипът не успява да обработи.
-    - Разчитането единствено на автоматизация пропуска бавни и тихи атаки, които изискват човешка преценка.
-    - Липсата на договорени права за реакция забавя овладяването в критичния момент.
+    - SOC with no clear scope and priorities becomes a service provider that the
+      team fails to process.
+    - Reading only automation misses slow and quiet attacks that require human
+      judgment.
+    - The lack of agreed response rights slows down the resolution at the
+      critical moment.
   practices:
-    - Дефинирайте кои източници се наблюдават и какви действия екипът има право да предприема.
-    - Измервайте MTTD и MTTR и ги преглеждайте периодично.
-    - Документирайте сценарии за реакция за най-честите ситуации (фишинг, ransomware, компрометиран акаунт).
-    - Свържете SOC с EDR, политиката за backup и ясно обозначената отговорност при инцидент.
+    - Define which sources are being monitored and what actions the team is
+      entitled to undertake.
+    - Measure MTTD and MTTR and review them periodically.
+    - Document reaction scenarios for the most common situations (fishing,
+      ransomware, compromised account).
+    - Connect SOC to EDR, backup policy and clearly identified liability in an
+      accident.
   related:
-    - text: SOC мониторинг 24/7
+    - text: SOC monitoring 24/7
       href: /services/soc-monitoring
-    - text: Какво е SOC?
+    - text: What's SOC?
       href: /blog/what-is-soc
-    - text: Как работи SOC мониторингът
+    - text: How the SOC monitoring works
       href: /blog/how-soc-monitoring-works
-    - text: SOC срещу SIEM
+    - text: SOC vs. SIEM
       href: /blog/soc-vs-siem
   sources:
-    - text: NIST SP 800-61 Rev. 2 — наръчник за обработка на инциденти
+    - text: NIST SP 800-61 Rev. 2
       href: https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
       external: true
-    - text: ENISA — реагиране при инциденти
+    - text: ENISA incident response
       href: https://www.enisa.europa.eu/topics/incident-response
       external: true
   updated: 21.10.2026

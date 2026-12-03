@@ -364,6 +364,40 @@ body .header .logo img {
     color: var(--text-light);
 }
 
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    margin-left: var(--space-md);
+    flex-shrink: 0;
+}
+
+.lang-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 20px;
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.lang-btn svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.lang-btn:hover {
+    transform: translateY(-1px);
+    border-color: var(--secondary-cyan);
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.35);
+}
+
 /* Old cta-button styles removed to avoid conflict */
 
 .hamburger {

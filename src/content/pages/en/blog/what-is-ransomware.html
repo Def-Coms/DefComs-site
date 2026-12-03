@@ -1,13 +1,15 @@
 ---
 lastmod: 2026-10-06
-title: Какво е ransomware? Видове, риск и въздействие | DefComs
-description: Какво представлява ransomware, как се различават криптиране и data extortion и какви последици може да има за бизнеса.
+title: What is ransomware? Types, risk and impact
+description: What Ransomware is, how encryption and data expansion differ and
+  what consequences it can have for business.
 ogType: article
 image: https://defcoms.eu/images/PR_image/Киберсигурност_за_бизнес_оцеляване.webp
-imageAlt: Ransomware риск и въздействие върху бизнеса
-ogDescription: "Обяснение на ransomware и data extortion: какво правят, как се различават и защо засягат работата на организациите."
-twitterTitle: Какво е ransomware? | DefComs
-twitterDescription: Кратко ръководство за ransomware, криптиране, data extortion и бизнес въздействие.
+imageAlt: Ransomware risk and impact on business
+ogDescription: "Explanations of ransomware and data expansion: what they do, how
+  they differ and why they affect the work of organizations."
+twitterTitle: What is ransomware? DefComs
+twitterDescription: Short guide for ransomware, encryption, data expansion and business impact.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +23,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/what-is-ransomware#webpage
         url: https://defcoms.eu/blog/what-is-ransomware
-        name: Какво е ransomware? Криптиране, data extortion и риск
-        inLanguage: bg
+        name: What is ransomware? Cryptography, data expansion and risk
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +37,20 @@ schema:
           "@id": https://defcoms.eu/blog/what-is-ransomware#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/what-is-ransomware#article
-        headline: Какво е ransomware? Криптиране, data extortion и риск
-        description: Въведение в ransomware като malware за блокиране/криптиране на данни и съпътстваща или самостоятелна data extortion, с фокус върху бизнес въздействието и ограниченията на общите определения.
+        headline: What is ransomware? Cryptography, data expansion and risk
+        description: Introduction to ransomware as malware for blocking/encrypting data
+          and accompanying or independent data expansion, focusing on business
+          impact and limitations of general definitions.
         image: https://defcoms.eu/images/PR_image/Киберсигурност_за_бизнес_оцеляване.webp
         datePublished: 2026-10-06
         dateModified: 2026-10-06
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/what-is-ransomware#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -60,17 +64,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Какво е ransomware?
+            name: What is ransomware?
             item: https://defcoms.eu/blog/what-is-ransomware
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -96,116 +100,116 @@ bodyClass: service-landing
 blog:
   categories:
     - Ransomware
-    - Основи
+    - Fundamentals
   date: 2026-10-06
   order: 28
-  title: Какво е ransomware? Криптиране, изнудване и риск за бизнеса
-  summary: Криптиране, data extortion, double extortion и реалното въздействие върху операциите.
+  title: What is ransomware? Encryption, extortion and risk to business
+  summary: Cryptography, data expansion, double expansion and real impact on operations.
   image: /images/SocNoc/Audit.webp
-  imageAlt: Ransomware риск и въздействие върху организацията
+  imageAlt: Ransomware risk and impact on the organisation
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Какво е ransomware?"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: What is ransomware?"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Какво е <a href="/en/resources/glossary/ransomware">ransomware</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">What is it? <a href="/en/resources/glossary/ransomware">ransomware</a>?</span>
         </nav>
         <article>
             <p class="blog-kicker">Ransomware · Cybersecurity fundamentals</p>
-            <h1>Какво е ransomware? Криптиране, изнудване и риск за бизнеса</h1>
-            <p class="blog-deck">Ransomware е вид зловреден софтуер, който може да криптира файлове или по друг начин да ограничи достъпа до данни и системи, след което извършителите искат плащане. Съвременните инциденти могат също да включват кражба на информация и заплаха за публикуването ѝ; това е свързано изнудване с данни и може да се случи и без криптиране.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-06">6 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-06">6 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81_%D0%BE%D1%86%D0%B5%D0%BB%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5.webp" alt="Ransomware риск и въздействие върху организацията" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>What is ransomware? Encryption, extortion and risk to business</h1>
+            <p class="blog-deck">Ransomware is a type of malware that can encrypt files or otherwise limit access to data and systems, then the perpetrators ask for payment. Modern incidents may also include theft of information and a threat to its publication; it is related to data blackmail and can happen without encryption.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-06">6 October 2026</time> · Updated: <time datetime="2026-10-06">6 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81_%D0%BE%D1%86%D0%B5%D0%BB%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5.webp" alt="Ransomware risk and impact on the organisation" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> Ransomware е malware, използван за блокиране или криптиране на данни и последващо искане на откуп. Някои кампании съчетават криптиране с кражба на данни и заплаха за разкриването им („double extortion“); други разчитат основно на data extortion. Инцидентът може да прекъсне работа и да засегне възстановяването, поверителността и доверието, но точният ефект зависи от средата и конкретния случай.</p>
+            <p class="blog-callout"><strong>In short:</strong> Ransomware is a malware used to block or encryption data and subsequent ransom demand. Some campaigns combine encryption with data theft and a threat to their disclosure (. The incident may interrupt work and affect recovery, confidentiality and trust, but the exact effect depends on the environment and the specific case.</p>
 
-            <h2>Какво се случва при ransomware инцидент?</h2>
-            <p>На практика ransomware рядко е само един файл или едно съобщение на екрана. Инцидентът може да включва неразрешен достъп до акаунти или системи, опит за достигане до допълнителни активи, повлияване на резервните копия, изтичане на данни, криптиране и изнудване. Поредността и комбинацията от действия се различават между инцидентите; криптирането може да бъде крайният видим ефект, а не първото събитие.</p>
-            <p>Изразът „ransomware attack“ често се използва широко за цялата кампания. За анализ и реакция е полезно да се разделят наблюдаваните факти: дали е имало криптиране, какви данни са засегнати, има ли доказателства за достъп/изтичане и кои услуги са прекъснати. Не правете извод за кражба на данни единствено от наличието на ransom note.</p>
+            <h2>What happens in a ransomware accident?</h2>
+            <p>Practically ransomware is rarely just one file or one message on the screen. The incident may include unauthorised access to accounts or systems, attempt to reach additional assets, influence backups, data leaks, encryption and extortion. The order and combination of actions differ between incidents; encryption can be the ultimate visible effect rather than the first event.</p>
+            <p>The expression  For analysis and response, it is useful to separate the observed facts: whether there has been encryption, what data are affected, if there is evidence of access/exit and which services have been interrupted. Do not conclude that data is stolen only from the presence of ransom note.</p>
 
-            <h2>Криптиране и data extortion не са едно и също</h2>
+            <h2>Crypto and data expansion are not the same</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Сценарий</th><th>Какво може да се случи?</th><th>Какво трябва да се установи?</th></tr></thead>
+                    <thead><tr><th>Scenario</th><th>What could happen?</th><th>What should be established?</th></tr></thead>
                     <tbody>
-                        <tr><th>Криптиране и искане на откуп</th><td>Файлове или системи стават недостъпни; извършителите искат плащане за предполагаемо възстановяване на достъпа.</td><td>Кои системи и копия са засегнати, дали възстановяване е възможно и какво е прекъснато.</td></tr>
-                        <tr><th>Кражба на данни и изнудване</th><td>Извършителите твърдят, че са придобили информация и заплашват да я разкрият или продадат.</td><td>Какви данни са доказано засегнати, кои системи/акаунти са достъпени и какви уведомителни задължения може да има.</td></tr>
-                        <tr><th>Double extortion</th><td>Комбинират се криптиране и заплаха за разкриване на откраднати данни.</td><td>Отделно се оценяват operational disruption и възможното изтичане; твърденията на извършителя не са самостоятелно доказателство.</td></tr>
-                        <tr><th>Други форми на прекъсване или изнудване</th><td>Натискът може да включва заплаха за прекъсване, DDoS или разкриване на информация без криптиране.</td><td>Кой е засегнат, какво реално е наблюдавано и кои инцидентни процедури трябва да се задействат.</td></tr>
+                        <tr><th>Crypting and ransom demand</th><td>Files or systems become inaccessible; the perpetrators ask for payment for allegedly restoring access.</td><td>Which systems and copies are affected, whether recovery is possible and what is interrupted.</td></tr>
+                        <tr><th>Data theft and extortion</th><td>The perpetrators claim to have acquired information and threaten to expose or sell it.</td><td>What data have been proven affected, which systems/accounts are accessible and what notification obligations may be available.</td></tr>
+                        <tr><th>Double extortion</th><td>It combines encryption and a threat to detect stolen data.</td><td>A separate assessment of operational disruption and possible leakage shall be made; the claims of the perpetrators shall not be self-evident.</td></tr>
+                        <tr><th>Other forms of interruption or extortion</th><td>Pressure may include a threat of interruption, DDoS or disclosure of information without encryption.</td><td>Who is affected, what is actually observed and which accidental procedures should be triggered.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Терминологията може да варира в advisories и разследвания. Разграничавайте технически наблюдения, потвърдени доказателства и непотвърдени твърдения.</p>
+            <p>Terminology may vary in advisories and investigations. Diffuse technical observations, confirmed evidence and unconfirmed statements.</p>
 
-            <h2>Как може да започне или да се развие рискът?</h2>
-            <p>Няма един универсален входен път. Публичните advisories описват различни случаи, включително злоупотреба с компрометирани идентичности, изложени или уязвими услуги, <a href="/en/resources/glossary/phishing">phishing</a>, precursor malware и third-party достъп. В отделна кампания могат да участват няколко фактора и организациите не трябва да приемат, че всеки ransomware започва с прикачен файл или че използва еднаква последователност.</p>
-            <p>След неразрешен достъп въздействието може да се разшири, ако акаунти имат излишни права, мрежовите зони са слабо разделени, администраторските инструменти не се наблюдават или резервните копия са достижими от същата среда. Тези условия са рискови фактори, не доказателство, че дадена организация ще бъде компрометирана.</p>
+            <h2>How can the risk begin or develop?</h2>
+            <p>There's not one universal entry route. Public advisors describe different cases, including abuse of compromised identities, exposed or vulnerable services, <a href="/en/resources/glossary/phishing">phishing</a>, Precursor malware and third-party access. In a separate campaign may participate several factors and organizations should not accept that each ransomware starts with an attachment or that uses the same sequence.</p>
+            <p>After unauthorised access, the impact may be extended if accounts have surplus rights, network areas are poorly separated, the admin tools are not monitored or backup copies are achievable from the same environment. These conditions are risk factors, not proof that an organization will be compromised.</p>
 
-            <h2>Какво е бизнес въздействието?</h2>
+            <h2>What's the business impact?</h2>
             <ul>
-                <li><strong>Наличност:</strong> прекъсване на достъпа до системи и данни, забавено обслужване или нужда от временни процеси.</li>
-                <li><strong>Възстановяване:</strong> разход и време за изолиране, анализ, rebuild, проверка на копията и връщане към работа.</li>
-                <li><strong>Поверителност:</strong> възможно излагане на данни, което трябва да се установи чрез разследване, не само чрез твърдение на извършителя.</li>
-                <li><strong>Операции и вериги на зависимост:</strong> партньори, клиенти, доставчици или критични бизнес функции могат да бъдат засегнати.</li>
-                <li><strong>Управленски и правни решения:</strong> комуникация, запазване на доказателства, приложими уведомявания и действия към засегнати страни може да изискват специализирана преценка.</li>
+                <li><strong>Availability:</strong> interruption of access to systems and data, delayed service or need for temporary processes.</li>
+                <li><strong>Recovery:</strong> cost and time for isolation, analysis, rebound, check copies and return to work.</li>
+                <li><strong>Confidentiality:</strong> possible exposure to data to be established by an investigation, not only by the perpetrator's statement.</li>
+                <li><strong>Operation and chain of dependence:</strong> partners, customers, suppliers or critical business functions may be affected.</li>
+                <li><strong>Management and legal decisions:</strong> communication, retention of evidence, applicable notifications and actions to affected parties may require specialised judgement.</li>
             </ul>
-            <p>Не приемайте, че плащане гарантира работещ ключ за дешифриране, предотвратява публикуване на данни или възстановява нормалната работа. Решение при изнудване включва правни, оперативни, застрахователни и правоохранителни фактори и следва да се взема от отговорните лица и професионални съветници.</p>
+            <p>Do not assume that payment ensures a working key to decipher, prevents publication of data or restores normal operation. A blackmail decision includes legal, operational, insurance and law enforcement factors and should be taken by the persons responsible and professional advisors.</p>
 
-            <h2>Ransomware готовността е lifecycle, не един продукт</h2>
-            <p>Подходът за намаляване на риска обхваща подготовка, защита, откриване, реакция и възстановяване. CISA #StopRansomware Guide препоръчва, наред с други практики, защитени и offline backups с редовни тестове, incident response и комуникационни планове, управление на идентичности, patching, logging и анализ на потенциално засегнатите системи. Изборът на мерки трябва да съответства на риска, архитектурата и наличните ресурси.</p>
+            <h2>Ransomware readiness is lifecycle, not one product</h2>
+            <p>The risk mitigation approach covers preparation, protection, detection, response and recovery. CISA #StopRansomware Guide recommends, among other practices, protected and offline backups with regular tests, incident response and communication plans, identity management, patching, logging and analysis of potentially affected systems. The choice of measures must correspond to the risk, architecture and available resources.</p>
             <ul>
-                <li>поддържайте инвентар на критичните активи, собственици и зависимости;</li>
-                <li>използвайте MFA и least privilege, особено за администраторски и remote-access акаунти;</li>
-                <li>поддържайте защитени backup копия и упражнявайте възстановяването;</li>
-                <li>ограничавайте ненужните network paths и контролирайте third-party access;</li>
-                <li>събирайте релевантни endpoint, identity, network, cloud и backup logs според политиката;</li>
-                <li>договорете incident contacts, decision authority и комуникационен процес предварително.</li>
+                <li>maintain inventory of critical assets, owners and dependencies;</li>
+                <li>use MFA and least privatee, especially for admin and remote-access accounts;</li>
+                <li>maintain protected backup copies and exercise recovery;</li>
+                <li>limit unnecessary network paths and control third-party access;</li>
+                <li>collect relevant endpoint, identity, network, cloud and backup logs according to policy;</li>
+                <li>agree incident contacts, decision authority and communication process in advance.</li>
             </ul>
 
-            <h2>Какво да направите при подозрение за инцидент?</h2>
-            <p>Следвайте утвърдения incident response plan и свържете незабавно отговорните security/IT лица. Изолация, запазване на доказателства, изключване на система, уведомяване и възстановяване са контекстни решения: прибързано действие може да загуби важна информация или да засегне услуги. Ако няма план или екип, потърсете квалифицирана incident response помощ и компетентни институции според приложимия контекст.</p>
-            <p>Тази статия е общо образователно съдържание, не оперативен playbook за конкретен инцидент и не правен съвет. Документирайте какво е наблюдавано и кога, пазете наличните записи по вътрешна процедура и не приемайте, че всички файлове или системи са чисти само защото ransom note е изчезнал.</p>
+            <h2>What can you do if you suspect an accident?</h2>
+            <p>Follow the established incident response plan and contact the responsible security/IT persons immediately. Isolation, retention of evidence, exclusion of a system, notification and recovery are contextual solutions: hasty action can lose important information or affect services. If there is no plan or team, seek qualified incident response assistance and competent institutions according to the applicable context.</p>
+            <p>This article is general educational content, not operational playbook for a specific incident and non-legal advice. Document what is observed and when, keep available records by internal procedure and do not assume that all files or systems are clean just because ransom note is missing.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Ransomware винаги ли криптира данни?</h3>
-            <p>Криптирането е характерна форма, но в някои случаи данните могат да бъдат откраднати и използвани за изнудване без криптиране. Затова трябва да се установи какво действително е станало в конкретния инцидент.</p>
-            <h3>Ransomware същото ли е като data breach?</h3>
-            <p>Не. Ransomware може да причини криптиране или прекъсване без доказателство за изтичане. Data breach се отнася до неразрешен достъп или разкриване на данни; един инцидент може да включва и двете, но оценката е отделна.</p>
-            <h3>Backup гарантира ли възстановяване?</h3>
-            <p>Не сам по себе си. Важни са изолацията и защитата на копията, целостта им, наличността, процедурите и редовната практическа проверка на възстановяването.</p>
-            <h3>Може ли SOC да предотврати всеки ransomware инцидент?</h3>
-            <p>Не. <a href="/en/resources/glossary/soc">SOC</a> може да подобри наблюдението, triage и ескалацията в рамките на договореното покритие, но не гарантира откриване или спиране на всеки инцидент.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does Ransomware always encrypt data?</h3>
+            <p>Encryption is a characteristic form, but in some cases data can be stolen and used for blackmail without encryption. It is therefore necessary to establish what really happened in the specific incident.</p>
+            <h3>Is Ransomware the same as data break?</h3>
+            <p>No. Ransomware can cause encryption or interruption without proof of leakage. Data break refers to unauthorised access or disclosure of data; one incident may include both, but the assessment is separate.</p>
+            <h3>Does Backup guarantee recovery?</h3>
+            <p>Not by itself. The isolation and protection of copies, their integrity, availability, procedures and regular practical verification of recovery are important.</p>
+            <h3>Can SOC prevent any ransomware incident?</h3>
+            <p>No. <a href="/en/resources/glossary/soc">SOC</a> can improve monitoring, triage and escalation within the agreed coverage, but does not guarantee detection or suspension of any incident.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/how-to-protect-business-from-ransomware">Как да защитим фирма от ransomware? Практичен план</a></li>
-                <li><a href="/en/blog/how-ransomware-works">Как работи ransomware? Етапи на една атака</a></li>
-                <li><a href="/en/blog/how-soc-detects-ransomware">Как SOC открива ransomware? Ранни сигнали и реакция</a></li>
-                <li><a href="/en/blog/pentest-report">Pentest report: находки, доказателства и remediation</a></li>
-                <li><a href="/en/blog/retesting">Pentest retesting: проверка след корекции</a></li>
-                <li><a href="/en/services/ransomware-protection">Ransomware защита и превенция на DefComs</a></li>
-                <li><a href="/en/services/backup-disaster-recovery">Backup и Disaster Recovery услуги</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/how-to-protect-business-from-ransomware">How to protect a company from ransomware? Practical plan</a></li>
+                <li><a href="/en/blog/how-ransomware-works">How does ransomware work? Stages of an attack</a></li>
+                <li><a href="/en/blog/how-soc-detects-ransomware">How does SOC detect ransomware? Early signals and reaction</a></li>
+                <li><a href="/en/blog/pentest-report">Pentest report: findings, evidence and remediation</a></li>
+                <li><a href="/en/blog/retesting">Pentest retesting: check after adjustments</a></li>
+                <li><a href="/en/services/ransomware-protection">Ransomware protection and prevention of DefComs</a></li>
+                <li><a href="/en/services/backup-disaster-recovery">Backup and Disaster Recovery Services</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
-                <li><a href="https://www.cisa.gov/stopransomware/ransomware-101" target="_blank" rel="noopener noreferrer">CISA — Ransomware 101: определение и основни ресурси</a></li>
-                <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA, FBI, NSA и MS-ISAC — #StopRansomware Guide: prevention, response и recovery</a></li>
+                <li><a href="https://www.cisa.gov/stopransomware/ransomware-101" target="_blank" rel="noopener noreferrer">CISA </a></li>
+                <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA, FBI, NSA and MS-ISAC </a></li>
                 <li><a href="https://csrc.nist.gov/pubs/ir/8374/r1/final" target="_blank" rel="noopener noreferrer">NIST IR 8374 Rev. 1 — Ransomware Risk Management: A Cybersecurity Framework Profile</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Подгответе организацията преди инцидент</h2>
-                <p>Свържете превенцията с наблюдението, ясната ескалация и проверено възстановяване на критичните услуги.</p>
-                <a class="btn btn-primary" href="/en/services/ransomware-protection">Ransomware защита</a>
-                <a class="btn btn-secondary" href="/en/services/backup-disaster-recovery">Backup и Disaster Recovery</a>
+                <h2>Prepare the organization before an accident</h2>
+                <p>Connect prevention to monitoring, clear escalation and verified restoration of critical services.</p>
+                <a class="btn btn-primary" href="/en/services/ransomware-protection">Ransomware Protection</a>
+                <a class="btn btn-secondary" href="/en/services/backup-disaster-recovery">Backup and Disaster Recovery</a>
             </aside>
         </article>
     </main>

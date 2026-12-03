@@ -1,13 +1,17 @@
 ---
 lastmod: 2026-10-09
-title: Какво е XDR? Extended Detection and Response | DefComs
-description: Какво е XDR и как свързва security сигнали от крайни устройства, идентичности, email, мрежа и cloud. Възможности, ограничения и критерии за оценка.
+title: "What's an XDR? Advanced Determination and Response "
+description: What is XDR and how it connects security signals from finite
+  devices, identities, email, network and cloud. Opportunities, limitations and
+  assessment criteria.
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
-imageAlt: Свързване на контроли и сигнали от различни области на киберсигурността
-ogDescription: Как XDR може да корелира сигнали от различни security домейни и какво да проверите за покритие, интеграции, response и vendor ограничения.
-twitterTitle: Какво е XDR? | DefComs
-twitterDescription: Разберете как XDR свързва security телеметрия и как да оцените реалното покритие и response процеса.
+imageAlt: Connecting controls and signals from different cybersecurity areas
+ogDescription: How XDR can replicate signals from different security domains and
+  what to check for coverage, integrations, response and vendor restrictions.
+twitterTitle: What's an XDR? DefComs
+twitterDescription: Find out how XDR connects security telemetry and how to
+  evaluate the real coverage and response process.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +25,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/what-is-xdr#webpage
         url: https://defcoms.eu/blog/what-is-xdr
-        name: Какво е XDR? Extended Detection and Response
-        inLanguage: bg
+        name: What's an XDR? Advanced Determination and Response
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +39,20 @@ schema:
           "@id": https://defcoms.eu/blog/what-is-xdr#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/what-is-xdr#article
-        headline: Какво е XDR? Extended Detection and Response
-        description: Обяснение на XDR като подход за корелация на security telemetry от различни домейни, разграничение от EDR, SIEM и SOC и критерии за покритие и response.
+        headline: What's an XDR? Advanced Determination and Response
+        description: An explanation of the XDR as an approach to correlation security
+          telemetry from different domains, a distinction from EDR, SIEM and SOC
+          and coverage criteria and response.
         image: https://defcoms.eu/images/Webp/Киберсигурност_за_модерния_бизнес.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/what-is-xdr#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -57,41 +63,54 @@ schema:
         "@id": https://defcoms.eu/blog/what-is-xdr#faq
         mainEntity:
           - "@type": Question
-            name: Какво означава XDR?
+            name: What does XDR mean?
             acceptedAnswer:
               "@type": Answer
-              text: XDR означава Extended Detection and Response. Терминът обикновено описва подход или платформа за свързване на security сигнали от повече от един домейн, но конкретното покритие зависи от доставчика и конфигурацията.
+              text: XDR means Extended Determination and Response. The term usually describes
+                an approach or platform to connect security signals from more
+                than one domain, but the specific coverage depends on the
+                supplier and configuration.
           - "@type": Question
-            name: XDR заменя ли EDR?
+            name: Does XDR replace EDR?
             acceptedAnswer:
               "@type": Answer
-              text: Не непременно. EDR се фокусира върху endpoint telemetry и действия, а XDR цели да корелира endpoint сигнали с други домейни. Много XDR предложения включват или интегрират EDR, но това трябва да се потвърди за конкретното решение.
+              text: Not necessarily. EDR focuses on endpoint telemetry and actions, and XDR
+                aims to replicate endpoint signals with other domains. Many XDR
+                proposals include or integrate EDR, but this must be confirmed
+                for the specific solution.
           - "@type": Question
-            name: XDR същото ли е като SIEM?
+            name: Is XDR the same as SIEM?
             acceptedAnswer:
               "@type": Answer
-              text: Не винаги. SIEM обичайно събира и корелира логове според конфигурирани правила и източници; XDR предложенията обикновено наблягат на свързан detection и response в поддържаните security домейни. Функциите може да се припокриват и термините се използват различно от доставчиците.
+              text: Not always. SIEM usually collects and corroborates logs according to
+                configured rules and sources; XDR proposals usually emphasize
+                related detection and response in supported security domains.
+                Functions may overlap and terms are used differently from
+                suppliers.
           - "@type": Question
-            name: Нужен ли е SOC, ако има XDR?
+            name: Does SOC need an XDR?
             acceptedAnswer:
               "@type": Answer
-              text: Да има XDR платформа не означава автоматично, че сигналите се наблюдават и обработват. Организацията трябва да определи owner за triage, ескалация и одобрение на response действията, вътрешно или чрез външен екип.
+              text: To have an XDR platform does not automatically mean that signals are
+                monitored and processed. The organisation shall designate an
+                owner for triage, escalation and approval of response actions,
+                internal or external.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/what-is-xdr#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Какво е XDR?
+            name: What's an XDR?
             item: https://defcoms.eu/blog/what-is-xdr
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -120,131 +139,132 @@ blog:
     - XDR
   date: 2026-10-09
   order: 10
-  title: Какво е XDR (Extended Detection and Response)?
-  summary: Как XDR свързва сигнали от различни security домейни и как да оценим реалното покритие и response процеса.
+  title: What is XDR?
+  summary: How XDR connects signals from different security domains and how to
+    evaluate the real coverage and response process.
   image: /images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp
-  imageAlt: Свързване на контроли и сигнали от различни области на киберсигурността
+  imageAlt: Connecting controls and signals from different cybersecurity areas
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Какво е XDR?"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: What's an XDR?"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Какво е <a href="/en/resources/glossary/xdr">XDR</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">What is it? <a href="/en/resources/glossary/xdr">XDR</a>?</span>
         </nav>
         <article>
             <p class="blog-kicker">Extended Detection &amp; Response · Security Operations</p>
-            <h1>Какво е XDR (Extended Detection and Response)?</h1>
-            <p class="blog-deck">XDR описва подход или платформа, която цели да свърже сигнали от няколко security домейна, за да подпомогне откриването, разследването и реакцията. Това може да включва endpoint, identity, email, network и cloud данни, но няма универсален списък от задължителни източници или функции: конкретният обхват е различен при отделните доставчици и конфигурации.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Свързване на контроли и сигнали от различни области на киберсигурността" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>What is XDR?</h1>
+            <p class="blog-deck">XDR describes an approach or platform that aims to connect signals from several security domains to help detect, investigate and react. This may include endpoint, identity, email, network and cloud data, but there is no universal list of mandatory sources or functions: the specific range is different for individual suppliers and configurations.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_%D0%B7%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="Connecting controls and signals from different cybersecurity areas" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Накратко:</strong> XDR се стреми да събере и корелира релевантни detections от повече от един security домейн в общ investigation и response процес. Името само по себе си не гарантира конкретни конектори, пълна видимост, автоматизирана реакция или 24/7 наблюдение. Проверявайте точно какво е включено и кой поема оперативната работа.</p>
+            <p class="blog-callout"><strong>In short:</strong> XDR strives to collect and correct relevant detections from more than one security domain in a common investigation and response process. The name alone does not guarantee specific connectors, full visibility, automated response or 24/7 observation. Check exactly what's on and who's taking over the operation.</p>
 
-            <h2>Какво означава XDR?</h2>
-            <p>XDR е съкращение от <em>Extended Detection and Response</em>. В практиката терминът се използва за решения, които разширяват endpoint-focused detection отвъд отделното устройство и свързват събития от няколко security области. Целта е анализаторът да може да прегледа свързана активност като общ инцидент, вместо да съпоставя несвързани alerts ръчно между конзоли.</p>
-            <p>XDR не е единен технически стандарт със задължителна архитектура или фиксиран feature set. Един продукт може да използва собствени native sensors и услуги; друг може да разчита на интеграции с инструменти на различни доставчици. Затова означения като „native“ или „open XDR“ са полезни само ако се проверят срещу реалните източници, конектори, права, лицензиране и поддържани response действия.</p>
+            <h2>What does XDR mean?</h2>
+            <p>XDR stands for <em>Extended Detection and Response</em>. In practice, the term is used for solutions that expand endpoint-focused detection beyond the separate device and connect events from several security areas. The aim is to be able to review related activity as a general incident instead of comparing unrelated allerts manually between consoles.</p>
+            <p>XDR is not a single technical standard with mandatory architecture or fixed feature set. One product can use its own naive sensors and services; another can rely on integrations with tools of different suppliers. Therefore, indications such as </p>
 
-            <h2>Какви сигнали може да свързва?</h2>
-            <p>В зависимост от продукта, deployment и интеграциите XDR платформа може да приема сигнали от някои от следните области:</p>
+            <h2>What signals can it connect?</h2>
+            <p>Depending on the product, deflation and integrations XDR platform may receive signals from some of the following areas:</p>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Източник</th><th>Примерни сигнали</th><th>Какво добавя към разследването</th></tr></thead>
+                    <thead><tr><th>Source</th><th>Example signals</th><th>What adds to the investigation</th></tr></thead>
                     <tbody>
-                        <tr><th>Endpoint / <a href="/en/resources/glossary/edr">EDR</a></th><td>Процеси, файлови и системни събития, device alerts, agent health.</td><td>Контекст за действия на устройство и връзки между процеси или засегнати endpoints.</td></tr>
-                        <tr><th>Identity</th><td>Входове, промени в акаунти и права, authentication alerts или sign-in риск, когато са налични.</td><td>Помага да се свърже endpoint активност с потребител, акаунт и authentication контекст.</td></tr>
-                        <tr><th>Email и collaboration</th><td>Сигнали за подозрително съобщение, attachment, URL или активност в поддържани приложения.</td><td>Може да допълни историята за първоначален контакт или последваща активност.</td></tr>
-                        <tr><th>Network</th><td>Избрани firewall, DNS, proxy или network detection събития.</td><td>Добавя комуникационен контекст, ако са налични и свързани подходящите източници.</td></tr>
-                        <tr><th>Cloud и приложения</th><td>Сигнали от cloud инфраструктура, workloads, SaaS или security услуги.</td><td>Може да разшири investigation отвъд управляваните крайни устройства.</td></tr>
+                        <tr><th>Endpoint / <a href="/en/resources/glossary/edr">EDR</a></th><td>Processes, file and system events, device alarms, agent health.</td><td>A context for device actions and links between processes or affected endpoints.</td></tr>
+                        <tr><th>Identity</th><td>Logins, changes in accounts and rights, autohetication allerts or sign-in risk when available.</td><td>Helps to connect endpoint activity with user, account and automatic context.</td></tr>
+                        <tr><th>Email and collaboration</th><td>Signals for suspicious message, attack, URL or activity in supported applications.</td><td>It can complement the story of initial contact or subsequent activity.</td></tr>
+                        <tr><th>Network</th><td>Selected firewall, DNS, proxy or network detection events.</td><td>Adds a communication context if appropriate sources are available and connected.</td></tr>
+                        <tr><th>Cloud and Applications</th><td>Signals from cloud infrastructure, workloads, SaaS or security services.</td><td>It can expand investment beyond the controlled end devices.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Таблицата е примерна, не спецификация. Някои източници може да не са поддържани, да изискват отделен лиценз или да предоставят само ограничени данни. Проверете и посоката на интеграцията: дали платформата само приема alerts, дали може да обогатява telemetry и дали response действие може да се изпълни обратно в изходната система.</p>
+            <p>The table is indicative, not a specification. Some sources may not be supported, require a separate licence or provide only limited data. Check the direction of integration: whether the platform only accepts allerts, whether it can enrich telemetry and whether response action can be performed back into the starting system.</p>
 
-            <h2>Как протича XDR detection и response?</h2>
+            <h2>How does XDR detection and response occur?</h2>
             <ol>
-                <li><strong>Приемане на telemetry:</strong> сигнали идват от поддържани агенти, услуги и конектори.</li>
-                <li><strong>Нормализиране и обогатяване:</strong> платформата може да преобразува събитията и да добави наличен asset, account или threat контекст.</li>
-                <li><strong>Корелация:</strong> правила или аналитика свързват събития, които изглеждат част от една активност или incident chain.</li>
-                <li><strong>Investigation:</strong> анализаторът преглежда timeline, засегнати identities/устройства, увереността на сигнала и пропуските в данните.</li>
-                <li><strong>Response:</strong> екипът решава дали да ескалира, блокира индикатор, ограничи акаунт или изолира устройство, ако интеграцията и предварително разрешените роли позволяват това.</li>
+                <li><strong>Accept telemetry:</strong> signals come from supported agents, services and connectors.</li>
+                <li><strong>Normalisation and enrichment:</strong> the platform may convert events and add an existing asset, account or thread context.</li>
+                <li><strong>Corporation:</strong> rules or analysts connect events that seem to be part of an activity or incident chain.</li>
+                <li><strong>Investigation:</strong> The analyst examines timeline, affected identities / devices, signal confidence and data gaps.</li>
+                <li><strong>Response:</strong> the team decides whether to escalate, block an indicator, limit an account or isolate a device if integration and previously permitted roles allow it.</li>
             </ol>
-            <p>Автоматизацията не трябва да се приема за даденост. Преди да разрешите автоматични containment действия, тествайте ефекта, определете кои активи са критични и уточнете как се отменя действие, което нарушава легитимен процес.</p>
+            <p>Automation should not be taken for granted. Before authorising automatic content actions, test the effect, determine which assets are critical and specify how action is cancelled that violates a legitimate process.</p>
 
-            <h2>XDR, EDR, SIEM и SOC</h2>
+            <h2>XDR, EDR, SIEM and SOC</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Термин</th><th>Какво описва</th><th>Практическо разграничение</th></tr></thead>
+                    <thead><tr><th>Term</th><th>What it describes</th><th>Practical distinction</th></tr></thead>
                     <tbody>
-                        <tr><th>EDR</th><td>Технология за endpoint telemetry, detection, investigation и response.</td><td>Фокусира се върху крайни устройства; може да бъде един от източниците или компонентите в XDR решение.</td></tr>
-                        <tr><th>XDR</th><td>Подход или продуктова категория за свързване на detections през няколко security домейна.</td><td>Степента на интеграция, източници и действия зависи от платформата; терминът няма единен задължителен обхват.</td></tr>
-                        <tr><th><a href="/en/resources/glossary/siem">SIEM</a></th><td>Система за събиране, съхранение, търсене и корелация на логове според конфигурираните източници и правила.</td><td>Може да има голяма гъвкавост за логове и корелация; конкретните response и detection функции варират и се припокриват с XDR.</td></tr>
-                        <tr><th><a href="/en/resources/glossary/soc">SOC</a></th><td>Оперативен екип или функция за мониторинг, triage, разследване, ескалация и response според обхвата.</td><td>Това са хора, процеси и отговорности; XDR/SIEM/EDR са технологии, които SOC може да използва.</td></tr>
+                        <tr><th>EDR</th><td>Technology for endpoint telemetry, detection, investigation and response.</td><td>Focus on end devices; may be one of the sources or components in an XDR solution.</td></tr>
+                        <tr><th>XDR</th><td>Approach or product category to connect detections through several security domains.</td><td>The degree of integration, sources and actions depends on the platform; the term does not have a uniform mandatory scope.</td></tr>
+                        <tr><th><a href="/en/resources/glossary/siem">SIEM</a></th><td>System for collection, storage, search and correlation of logs according to configured sources and rules.</td><td>There may be great flexibility for logs and correlation; specific response and detection functions vary and overlap with XDR.</td></tr>
+                        <tr><th><a href="/en/resources/glossary/soc">SOC</a></th><td>Operational team or monitoring function, triage, investigation, escalation and response according to range.</td><td>These are people, processes and responsibilities; XDR/SIEM/EDR are technologies that SOC can use.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>На пазара има припокриващи се възможности и различна продуктова терминология. Сравнявайте use cases, източници и operational outcomes, а не само имената на категориите. За endpoint основите вижте <a href="/en/blog/what-is-edr">ръководството за EDR</a>.</p>
+            <p>There are overlapping possibilities on the market and different product terminology. Compare use cases, sources and operational outcomes, not just the names of the categories. For endpoint foundations see <a href="/en/blog/what-is-edr">EDR Guide</a>.</p>
 
-            <h2>Как да оцените XDR платформа?</h2>
+            <h2>How to rate XDR platform?</h2>
             <ol>
-                <li><strong>Започнете с incident сценарии:</strong> изберете няколко реалистични случая, например подозрителен вход, последван от endpoint alert или необичайна cloud активност.</li>
-                <li><strong>Картографирайте източниците:</strong> запишете кои endpoints, identity системи, email услуги, cloud и network logs са налични и какви са пропуските.</li>
-                <li><strong>Проверете интеграциите:</strong> уточнете native/API конекторите, нужните права, честотата на обновяване, данните, които не се прехвърлят, и зависимостите от лицензи.</li>
-                <li><strong>Потвърдете ownership:</strong> определете кой следи alerts, кога се ескалират и кой одобрява блокиране на акаунт или изолиране на устройство.</li>
-                <li><strong>Оценете данните и privacy:</strong> проверете retention, достъп до чувствителна telemetry, местоположение на обработка и приложимите вътрешни правила.</li>
-                <li><strong>Пилотирайте и измервайте:</strong> използвайте представителни сценарии и проверявайте качеството на корелацията, false positives, данни, които липсват, и времето за triage.</li>
+                <li><strong>Start with incident scenarios:</strong> select some realistic cases, e.g. suspicious input, followed by endpoint alert or unusual cloud activity.</li>
+                <li><strong>Map sources:</strong> save which endpoints, identity systems, email services, cloud and network logs are available and what are the gaps.</li>
+                <li><strong>Check integrations:</strong> specify the naive/API connectors, the necessary rights, frequency of update, data not transferred and license dependencies.</li>
+                <li><strong>Confirm ownership:</strong> determine who monitors allerts, when escalates and who approves blocking an account or isolating a device.</li>
+                <li><strong>Rate the data and privacy:</strong> check retention, access to sensitive telemetry, processing location and applicable internal rules.</li>
+                <li><strong>Pilot and measure:</strong> use representative scenarios and check correlation quality, false positives, missing data, and triage time.</li>
             </ol>
 
-            <h2>Ползи и ограничения</h2>
+            <h2>Benefits and Restrictions</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Възможна полза</th><th>Условие или ограничение</th></tr></thead>
+                    <thead><tr><th>Possible Benefit</th><th>Condition or restriction</th></tr></thead>
                     <tbody>
-                        <tr><td>По-малко ръчно превключване между конзоли при свързани източници.</td><td>Интеграциите може да са частични, еднопосочни, платени отделно или да изискват допълнителна поддръжка.</td></tr>
-                        <tr><td>Общ контекст за свързани сигнали и incident timeline.</td><td>Корелацията е толкова полезна, колкото са пълни, точни и навременни входящите данни.</td></tr>
-                        <tr><td>Възможност за response действия през интегрирани инструменти.</td><td>Правата и автоматизацията могат да повлияят на критични устройства, акаунти или услуги и изискват контролирано тестване.</td></tr>
-                        <tr><td>Един изглед върху няколко поддържани security области.</td><td>Един интерфейс не означава пълно покритие на всички активи или замяна на специализираните контроли и екипи.</td></tr>
+                        <tr><td>Less manual switching between consoles at connected sources.</td><td>Integrations may be partial, one-way, paid separately or require additional support.</td></tr>
+                        <tr><td>Common context for connected signals and incident timeline.</td><td>The correlation is as useful as full, accurate and timely input data.</td></tr>
+                        <tr><td>Opportunity for response actions through integrated tools.</td><td>Rights and automation can affect critical devices, accounts or services and require controlled testing.</td></tr>
+                        <tr><td>One view over several maintained security areas.</td><td>An interface does not mean full coverage of all assets or replacement of specialized controls and teams.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Често срещани рискове са vendor lock-in, твърде широки API права, непроверени конектори, прекомерен шум от alerts и автоматизация без ясна отмяна. Платформа не замества incident response процес, а консолидацията на alerts не означава автоматично, че има човек, който ги наблюдава.</p>
+            <p>Common risks are vendor lock-in, too wide API rights, unchecked connectors, excessive noise from allerts and automation without clear cancellation. Platform does not replace an incident response process, and consolidation of allerts does not automatically mean that there is a person watching them.</p>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво означава XDR?</h3>
-            <p>XDR означава Extended Detection and Response. Терминът обикновено описва подход или платформа за свързване на security сигнали от повече от един домейн, но конкретното покритие зависи от доставчика и конфигурацията.</p>
-            <h3>XDR заменя ли EDR?</h3>
-            <p>Не непременно. EDR се фокусира върху endpoint telemetry и действия, а XDR цели да корелира endpoint сигнали с други домейни. Много XDR предложения включват или интегрират EDR, но това трябва да се потвърди за конкретното решение.</p>
-            <h3>XDR същото ли е като SIEM?</h3>
-            <p>Не винаги. SIEM обичайно събира и корелира логове според конфигурирани правила и източници; XDR предложенията обикновено наблягат на свързан detection и response в поддържаните security домейни. Функциите може да се припокриват и термините се използват различно от доставчиците.</p>
-            <h3>Нужен ли е SOC, ако има XDR?</h3>
-            <p>Да има XDR платформа не означава автоматично, че сигналите се наблюдават и обработват. Организацията трябва да определи owner за triage, ескалация и одобрение на response действията, вътрешно или чрез външен екип.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What does XDR mean?</h3>
+            <p>XDR means Extended Determination and Response. The term usually describes an approach or platform to connect security signals from more than one domain, but the specific coverage depends on the supplier and configuration.</p>
+            <h3>Does XDR replace EDR?</h3>
+            <p>Not necessarily. EDR focuses on endpoint telemetry and actions, and XDR aims to replicate endpoint signals with other domains. Many XDR proposals include or integrate EDR, but this must be confirmed for the specific solution.</p>
+            <h3>Is XDR the same as SIEM?</h3>
+            <p>Not always. SIEM usually collects and corroborates logs according to configured rules and sources; XDR proposals usually emphasize related detection and response in supported security domains. Functions may overlap and terms are used differently from suppliers.</p>
+            <h3>Does SOC need an XDR?</h3>
+            <p>To have an XDR platform does not automatically mean that signals are monitored and processed. The organisation shall designate an owner for triage, escalation and approval of response actions, internal or external.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/edr-vs-xdr">EDR vs XDR: разлики, избор и съвместна употреба</a></li>
-                <li><a href="/en/blog/what-is-edr">Какво е EDR? Endpoint Detection and Response</a></li>
-                <li><a href="/en/blog/edr-vs-ransomware">EDR срещу ransomware: как помага и къде са границите?</a></li>
-                <li><a href="/en/blog/what-is-soc">Какво е SOC? Мониторинг, анализ и реакция</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: разлики и как работят заедно</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR услуги на DefComs</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/edr-vs-xdr">EDR vs XDR: differences, choice and joint use</a></li>
+                <li><a href="/en/blog/what-is-edr">What's an EDR? Endpoint Determination and Response</a></li>
+                <li><a href="/en/blog/edr-vs-ransomware">EDR vs ransomware: how does it help and where are the borders?</a></li>
+                <li><a href="/en/blog/what-is-soc">What's SOC? Monitoring, analysis and reaction</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/blog/soc-vs-siem">SOC vs SIEM: differences and how they work together</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR services of DefComs</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
-                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 — incident response в контекста на cybersecurity risk management (не дефинира XDR продуктова категория)</a></li>
+                <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Свържете detection с ясен response процес</h2>
-                <p>Определете кои източници са важни, кой преглежда сигналите и как се одобряват действията при инцидент.</p>
-                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC мониторинг</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете консултация</a>
+                <h2>Connect detection to a clear response process</h2>
+                <p>Determine which sources are important, who examines the signals and how incident actions are approved.</p>
+                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC monitoring</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request a consultation</a>
             </aside>
         </article>
     </main>

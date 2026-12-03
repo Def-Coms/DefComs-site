@@ -24,6 +24,7 @@ function idFor(root: string, file: string): { id: string; locale: string } {
   const parts = rel.split('/');
   const locale = LOCALES.includes(parts[0] as 'bg' | 'en') ? parts.shift()! : 'bg';
   const pathId = parts.join('/').replace(/(^|\/)index$/, '') || 'index';
+  if (pathId === 'index') return { id: locale, locale };
   // Include locale in ID to avoid collisions between bg/ and en/ pages
   return { id: `${locale}/${pathId}`, locale };
 }

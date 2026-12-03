@@ -1,14 +1,18 @@
 ---
 lastmod: 2026-10-10
-title: "Cloud logging: събиране и работа с cloud logs | DefComs"
-description: "Cloud logging в AWS, Azure и Google Cloud: типове събития, default coverage и retention, export, защита, monitoring, разходи и проверка на pipeline-а."
+title: "Cloud Logging: collecting and working with cloud logs"
+description: "Cloud logging in AWS, Azure and Google Cloud: event types, default
+  coverage and retraction, export, protection, monitoring, costs and
+  verification of the pipeline."
 ogType: article
 image: https://defcoms.eu/images/Webp/SIEM_Alert.webp
-imageAlt: Демонстрационна таблица с примерни security alerts, не реален SIEM или cloud log archive
-ogTitle: "Cloud logging: как да събирате, пазите и използвате cloud logs | DefComs"
-ogDescription: Сравнение на AWS CloudTrail, Azure Activity/resource logs и Google Cloud Audit Logs с покритие, retention, routing и cost caveats.
-twitterTitle: "Cloud logging: практическо ръководство | DefComs"
-twitterDescription: От cloud event sources и retention до централизирано routing, alerting, integrity и pipeline monitoring.
+imageAlt: Display table with sample security alarms, not real SIEM or cloud log archive
+ogTitle: "Cloud logging: how to collect, save and use cloud loggs"
+ogDescription: Comparison of AWS CloudTrail, Azure Activity/resource Logs and
+  Google Cloud Audit Logs with coverage, retention, route and cost caveats.
+twitterTitle: "Cloud logging: practical guide "
+twitterDescription: From cloud event sources and retention to centralized
+  routing, alerting, integration and pipeline monitoring.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -22,12 +26,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/cloud-logging#webpage
         url: https://defcoms.eu/blog/cloud-logging
-        name: "Cloud logging: как да събирате, пазите и използвате cloud logs"
-        inLanguage: bg
+        name: "Cloud logging: how to collect, keep and use cloud loggs"
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -36,18 +40,20 @@ schema:
           "@id": https://defcoms.eu/blog/cloud-logging#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/cloud-logging#article
-        headline: "Cloud logging: как да събирате, пазите и използвате cloud logs"
-        description: Практическо cloud logging ръководство за event coverage, различия между control и data plane, retention, routing, защита, monitoring и cost в AWS, Azure и Google Cloud.
+        headline: "Cloud logging: how to collect, keep and use cloud loggs"
+        description: Practical cloud logging guide for event coverage, differences
+          between control and data plane, restoration, routing, protection,
+          monitoring and cost in AWS, Azure and Google Cloud.
         image: https://defcoms.eu/images/Webp/SIEM_Alert.webp
         datePublished: 2026-10-10
         dateModified: 2026-10-10
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/cloud-logging#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -62,46 +68,62 @@ schema:
         "@id": https://defcoms.eu/blog/cloud-logging#faq
         mainEntity:
           - "@type": Question
-            name: Cloud logging покрива ли всички дейности в cloud средата?
+            name: Does Cloud Logging cover all activities in cloud environment?
             acceptedAnswer:
               "@type": Answer
-              text: Не автоматично. Default coverage се различава по provider и service. Някои data-plane или resource logs изискват изрична конфигурация, а application, OS и network logs може да са отделни източници.
+              text: Not automatically. Default coverage differs by provider and service. Some
+                data-plane or resource logs require explicit configuration, and
+                application, OS and network log can be separate sources.
           - "@type": Question
-            name: Колко дълго се пазят cloud logs по подразбиране?
+            name: How long are cloud logs kept by default?
             acceptedAnswer:
               "@type": Answer
-              text: Няма един общ срок. Например AWS CloudTrail Event history и Azure Activity Log имат 90-дневен обхват, докато Google Cloud Logging използва различни срокове за _Required и _Default bucket. Проверете актуалния provider scope, retention настройки и отделните архиви.
+              text: There's not a single term. For example AWS CloudTrail Event history and
+                Azure Activity Log have a 90-day range, while Google Cloud
+                Logging uses different deadlines for  Required and  Defat
+                Bucket. Check the current provider scope, retention settings and
+                individual archives.
           - "@type": Question
-            name: Логовете генерират ли се автоматично?
+            name: Are the logs generated automatically?
             acceptedAnswer:
               "@type": Answer
-              text: Само част от тях. AWS Event history и Azure Activity Log включват определени management events; AWS data events, Azure resource logs и повечето Google Cloud Data Access audit logs изискват service-specific конфигурация, с provider/service exceptions.
+              text: Just some of them. AWS Event history and Azure Activity Log include
+                certain management events; AWS data events, Azure resource logs
+                and most Google Cloud Data Access audio logs require
+                service-specific configuration, with provider/service
+                extensions.
           - "@type": Question
-            name: Достатъчно ли е логовете да се съхраняват?
+            name: Is it enough to store the logs?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Определете кой ги преглежда, как се създават alerts, кой може да променя routing/retention, как се открива прекъсване на ingestion и какви са escalation действията.
+              text: No. Determine who examines them, how to create allerts, who can change
+                routing/retention, how to detect an interruption of the
+                ingestion and what are the escalation actions.
           - "@type": Question
-            name: Как да контролирам разходите за cloud logging?
+            name: How do I control the costs of cloud logging?
             acceptedAnswer:
               "@type": Answer
-              text: Започнете от нужните event categories и retention/use cases. Изберете подходящите sources и destinations, измервайте ingestion и storage, включете разхода от data events и analytics и филтрирайте само след оценка на audit/response последствията.
+              text: Start with the necessary event categories and retension/use cases. Choose
+                the appropriate sources and definitions, measure ingestion and
+                storage, turn on data events and analytics consumption and
+                filter only after evaluation of the audience/response
+                consequences.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/cloud-logging#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
             name: Cloud logging
             item: https://defcoms.eu/blog/cloud-logging
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -130,122 +152,123 @@ blog:
     - Logging
   date: 2026-10-10
   order: 1
-  title: "Cloud logging: как да събирате и използвате логовете?"
-  summary: Сравнение на event coverage, retention, routing, integrity, alerting и разходите при cloud logs.
+  title: "Cloud Logging: How to collect and use logs?"
+  summary: Comparison of event coverage, retension, route, integration, alerting
+    and costs for cloud log.
   image: /images/Webp/SIEM_Alert.webp
-  imageAlt: Демонстрационна таблица с примерни security alerts, не реален SIEM или cloud log archive
+  imageAlt: Display table with sample security alarms, not real SIEM or cloud log archive
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Cloud logging"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: Cloud Logging"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
             <span aria-current="page">Cloud logging</span>
         </nav>
         <article>
             <p class="blog-kicker">Cloud Security · Audit · Monitoring</p>
-            <h1>Cloud logging: как да събирате и използвате логовете?</h1>
-            <p class="blog-deck">Cloud logging е проектиран процес за събиране, маршрутизиране, защита, търсене и преглед на събития от cloud control plane, ресурси и workloads. Наличието на provider activity history не гарантира пълно coverage, достатъчна retention, централно копие или alerts; всяка от тези цели изисква отделно решение и проверка.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-10">10 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-10">10 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/SIEM_Alert.webp" alt="Демонстрационна таблица с примерни security alerts, не реален SIEM или cloud log archive" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
-            <p class="blog-meta">Изображението е mock alerts dashboard за визуален контекст, не provider portal или реално log хранилище.</p>
+            <h1>Cloud Logging: How to collect and use logs?</h1>
+            <p class="blog-deck">Cloud Logging is a designed process for collecting, routing, protecting, searching and reviewing events from cloud control plane, resources and workloads. The availability of provider activity history does not guarantee complete coverage, sufficient retraction, central copy or allerts; each of these objectives requires a separate solution and verification.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-10">10 October 2026</time> · Updated: <time datetime="2026-10-10">10 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/SIEM_Alert.webp" alt="Display table with sample security alarms, not real SIEM or cloud log archive" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
+            <p class="blog-meta">The image is mock alarms dashboard for visual context, not provider portal or real log repository.</p>
 
-            <p class="blog-callout"><strong>Кратък модел:</strong> определете какво трябва да знаете, включете правилните event sources, маршрутизирайте към защитени destinations, задайте retention и права, направете detection/use cases и алармирайте при спиране на самия logging pipeline. Събирайте повече data само когато това оправдава privacy, операционния и финансовия разход.</p>
+            <p class="blog-callout"><strong>Short model:</strong> Define what you need to know, turn on the right event sources, route to protected destinies, set retention and rights, make detection/use cases and alert when stopping the logging pipe itself. Collect more data only when this justifies privacy, operating and financial costs.</p>
 
-            <h2>Какво наричаме cloud log?</h2>
-            <p>Тази статия се фокусира върху събития, полезни за security, audit и incident investigation; metrics и traces са различни сигнали за monitoring и performance.</p>
+            <h2>What do we call cloud log?</h2>
+            <p>This article focuses on events useful for security, audience and incident investment; metrics and tracks are different signals for monitoring and performance.</p>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Тип събитие</th><th>Какво показва</th><th>Пример</th></tr></thead>
+                    <thead><tr><th>Type of event</th><th>What does it show?</th><th>Example</th></tr></thead>
                     <tbody>
-                        <tr><th>Control plane / management</th><td>Промени по ресурси, identities, policies и provider configuration.</td><td>Създаден cloud account/resource, role assignment променен или logging setting изключен.</td></tr>
-                        <tr><th>Data plane / resource access</th><td>Операции върху данни или действия вътре в конкретна услуга.</td><td>S3 object read, Key Vault secret access, database query или GCP Data Access event.</td></tr>
-                        <tr><th>Workload / application</th><td>Събития от OS, runtime, containers, application code и dependencies.</td><td>Application authentication failure, OS security event или container runtime activity.</td></tr>
-                        <tr><th>Network / security tooling</th><td>Наблюдения от firewall, flow logs, WAF, identity/security tools и detections.</td><td>Неочаквана комуникация, denied request или security finding, според услугата и конфигурацията.</td></tr>
+                        <tr><th>Control plane / management</th><td>Changes in resources, identities, policies and provider configuration.</td><td>Created cloud account/resource, role assign changed or logging setting off.</td></tr>
+                        <tr><th>Data plane / resource access</th><td>Data operations or actions within a specific service.</td><td>S3 object read, Key Vault secret access, database request or GCP Data Access event.</td></tr>
+                        <tr><th>Workload / application</th><td>Events from OS, runtime, contents, application code and dependencies.</td><td>Application automatic failure, OS security event or contains runtime activity.</td></tr>
+                        <tr><th>Network / security tooling</th><td>Observations by firewall, flow logs, WAF, identity/security tools and detections.</td><td>Unexpected communication, denied request or security finding, according to service and configuration.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Provider audit logs покриват конкретни control/data-plane операции; те не са заместител на всички application, host, container, database и network logs. Направете source inventory за всеки critical workload и отбележете кои източници изискват отделна инсталация, diagnostic setting или платен data event capture.</p>
+            <p>Provider audio log covers specific control/data-plane operations; they are not a substitute for all application, host, content, database and network logs. Make source inventory for each critical workload and tick which sources require a separate installation, diagnostic setting or paid data event capture.</p>
 
-            <h2>Какво се включва по подразбиране?</h2>
+            <h2>What is default?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Платформа</th><th>Наличен default audit слой</th><th>Coverage/retention caveat</th></tr></thead>
+                    <thead><tr><th>Platform</th><th>Available default audio layer</th><th>Coverage/retention caveat</th></tr></thead>
                     <tbody>
-                        <tr><th>AWS</th><td>CloudTrail Event history дава searchable history за management events; trails по подразбиране записват management events.</td><td>Event history е 90 дни, за един account и Region, и не показва data events. Trails/event data stores не записват data events по подразбиране; избират се ресурсите/event types и се проверява цената.</td></tr>
-                        <tr><th>Azure</th><td>Activity Log се генерира автоматично за основни Azure management/control-plane операции.</td><td>Activity Log retention е 90 дни. Resource logs/data-plane operations не се събират по подразбиране; diagnostic settings определят categories и destinations.</td></tr>
-                        <tr><th>Google Cloud</th><td>Admin Activity и System Event audit logs се генерират по подразбиране и не могат да бъдат изключени; Policy Denied logs също се генерират по подразбиране.</td><td>Data Access logs са изключени по подразбиране за повечето услуги, с изключения като някои BigQuery logs, и могат да увеличат volume/cost. `_Required` bucket пази определени audit logs 400 дни; `_Default` е 30 дни по подразбиране.</td></tr>
+                        <tr><th>AWS</th><td>CloudTrail Event history gives searchable history for management events; trails by default record management events.</td><td>Event history is 90 days, for one account and Region, and shows no data events. Trails/event data stores do not record data events by default; resources/event types are selected and price checked.</td></tr>
+                        <tr><th>Azure</th><td>Activity Log is generated automatically for basic Azure management/control-plane operations.</td><td>Activity Log retention is 90 days. Resources logs/data-plane operations are not collected by default; diagnostic sets define categories and definitions.</td></tr>
+                        <tr><th>Google Cloud</th><td>Admin Activity and System Event Audit Logs are generated by default and cannot be disabled; Policy Denied Logs are also generated by default.</td><td>Data Access Logs are disabled by default for most services, with exceptions such as some BigQuery Logs, and can increase volume/cost. </td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Таблицата обобщава избрани provider defaults, не всички услуги или event categories. Проверката на конкретна конфигурация и актуалната документация са задължителни преди да разчитате на log source при audit или incident response.</p>
+            <p>The table summarises selected providedr defaults, not all services or event categories. Checking specific configuration and up-to-date documentation is mandatory before relying on log source for an audience or incident response.</p>
 
-            <h2>От източника до investigation</h2>
+            <h2>From Source to Investigation</h2>
             <ol>
-                <li><strong>Определете use case.</strong> Например да се вижда промяна в production <a href="/en/resources/glossary/iam">IAM</a>, четене на чувствителен object или спиране на audit pipeline.</li>
-                <li><strong>Изберете източниците и categories.</strong> Mapping-ът трябва да покрива accounts/subscriptions/projects, Regions, resources, management и data-plane events и workload logs.</li>
-                <li><strong>Маршрутизирайте данните.</strong> Използвайте provider destinations или централизиран log/<a href="/en/resources/glossary/siem">SIEM</a> pipeline според анализ, retention, privacy, location и availability изискванията.</li>
-                <li><strong>Защитете logs и routing.</strong> Ограничете кой може да чете, изтрива или променя logs, sinks, trails и diagnostic settings; отделете administration на хранилището от workload owners, където моделът го позволява.</li>
-                <li><strong>Направете searches и detections.</strong> Съпоставете actor, timestamp, resource, action, result и related events; настройте alert criteria с owner и escalation path.</li>
-                <li><strong>Проверявайте pipeline-а.</strong> Алармирайте при прекъсната ingestion, спрян trail, премахнат diagnostic setting, неочаквано паднал event volume или грешка в routing destination.</li>
-                <li><strong>Упражнете разследването.</strong> Проверете дали логовете се намират, корелират между accounts/services, запазват нужните details и стигат до responders.</li>
+                <li><strong>Determine use case.</strong> For example, see change in product <a href="/en/resources/glossary/iam">IAM</a>, reading a sensitive object or stopping an audience pipeline.</li>
+                <li><strong>Select sources and categories.</strong> The Mapping must cover accounts/subscriptions/projects, Regions, resources, management and data-plane events and workload loges.</li>
+                <li><strong>Route the data.</strong> Use provider definitions or centralised log/<a href="/en/resources/glossary/siem">SIEM</a> pipeline according to analysis, retention, privacy, location and availability requirements.</li>
+                <li><strong>Protect logs and rowing.</strong> Limit who can read, delete or modify loggs, sinks, trails and diagnostic settings; separate administration of the repository from workload owners where the model allows it.</li>
+                <li><strong>Do searches and detections.</strong> Compare actor, timestamp, resource, action, result and related events; set alert criteria with owner and calculation path.</li>
+                <li><strong>Check the pipe.</strong> Alert at interrupted ingestion, stopped trail, removed diagnostic setting, unexpectedly fallen event volume or error in routing destination.</li>
+                <li><strong>Practice the investigation.</strong> Check that the logs are located, correlated between accounts/services, retain the necessary details and reach the records.</li>
             </ol>
 
-            <h2>Централизация, integrity и достъп</h2>
-            <p>Централното хранилище може да помогне за корелация между accounts и да отдели audit records от ежедневното управление на workloads. Определете отделни permissions за routing, log administration и read-only investigation; ограничете промяната на log retention и delete/stop operations до малък брой identities и логвайте и тези действия.</p>
-            <p>При нужда от доказателства или дълга retention изберете подходящи integrity, versioning, immutable/locked storage или provider validation capabilities и проверете operational consequences. Не приемайте, че всяка централизирана destination е автоматично immutable или че всички provider logs имат еднакви guarantees.</p>
-            <p>Планирайте часови източници и timestamp interpretation, Region/resource identifiers, field normalization и account/tenant mapping. Липсващ actor context, различни schemas или ingestion delay може да затруднят timeline; документирайте gaps вместо да третирате отсъствието на запис като доказателство, че действие не е имало.</p>
+            <h2>Centralization, integration and access</h2>
+            <p>The central repository can help correlation accounts and separate audio records from the daily management of workloads. Determine individual permissions for rowing, log administration and read-only investment; limit the change of log retention and delete/stop operations to a small number of identities and log these actions.</p>
+            <p>If you need evidence or long retention, select appropriate integrity, versioning, impossible/locked storage or providedr validation capacities and check operational consequences. Do not assume that any centralised destiny is automatically impossible or that all provider log have the same guaranteees.</p>
+            <p>Plan time sources and timestamp interpretation, Region/source identities, field normalization and account/tenant mapping. Missing actor content, different schemas or anestion display may make timeline difficult; document gaps instead of treating the absence of record as proof that there was no action.</p>
 
-            <h2>Retention, privacy и cost</h2>
+            <h2>Retention, privacy and cost</h2>
             <ul>
-                <li><strong>Retention:</strong> задайте срок по audit, investigation, contract и applicable requirements; разделете interactive query period от archive period, ако е нужно.</li>
-                <li><strong>Cost:</strong> включете ingestion, storage, queries, exports и cross-region/third-party transfer; AWS data events и Google Data Access logs могат да добавят обем и такси.</li>
-                <li><strong>Coverage:</strong> не изключвайте важни categories само заради обем без да разберете какво губите за audit/response.</li>
-                <li><strong>Privacy:</strong> логовете може да съдържат identities, IPs, resource names и application payloads; minimization, access, location и retention изискват policy и owner.</li>
-                <li><strong>Secrets:</strong> не логвайте access tokens, passwords, signing keys или чувствителни payloads; ревизирайте custom application logs и debug modes.</li>
-                <li><strong>Alerts:</strong> настройвайте прагове и дедупликация спрямо use case; шумните или необработвани alerts не са полезно monitoring.</li>
+                <li><strong>Retention:</strong> set a time limit by audience, investment, contract and application requirements; divide interactive request period by archive period if necessary.</li>
+                <li><strong>Cost:</strong> Turn on the ingestion, storage, warrants, exports and cross-region/third-party transfer; AWS data events and Google Data Access Logs can add volume and fees.</li>
+                <li><strong>Coverage:</strong> do not exclude important categories just because of volume without finding out what you are losing for audience/response.</li>
+                <li><strong>Privacy:</strong> Logs may contain identities, IPs, resource names and application payloads; minimization, access, location and retention require policy and owner.</li>
+                <li><strong>Secrets:</strong> do not log in access tokens, passwords, signaling keys or sensitive payloads; revise custom application logs and debug models.</li>
+                <li><strong>Alerts:</strong> adjust thresholds and deduplication to use case; noisy or untreated alerts are not useful monitoring.</li>
             </ul>
 
-            <h2>Практичен deployment checklist</h2>
+            <h2>Practical definition checklist</h2>
             <ol>
-                <li>Опишете critical accounts/projects/subscriptions, services, data owners и incident scenarios.</li>
-                <li>Направете log-source matrix с control-plane, data-plane, workload и network/security sources.</li>
-                <li>Отбележете default coverage, categories, Regions/scopes и gaps, които изискват явна конфигурация.</li>
-                <li>Изберете retention, destinations, access model, integrity protection, data location и estimated cost.</li>
-                <li>Определете detection owner, alert routing, response contacts и pipeline health checks.</li>
-                <li>Изпълнете safe test event за всяка critical source и потвърдете ingestion, query, alert и escalation.</li>
-                <li>Преглеждайте source coverage, permissions и spend при добавяне на service/account и поне според вътрешния review cycle.</li>
+                <li>Describe critical accounts/projects/subscriptions, services, data owners and incident scenearios.</li>
+                <li>Make log-source matrix with control-plane, data-plane, workload and network/security sources.</li>
+                <li>Mark default coverage, categories, Regions/scopes and gaps that require a clear configuration.</li>
+                <li>Choose retention, definitions, access model, integration protection, data location and estimated cost.</li>
+                <li>Determine detection owner, allert routing, response contacts and pipeline health checks.</li>
+                <li>Perform safe test event for each critical source and confirm ingestion, request, allert and extraction.</li>
+                <li>Check source coverage, permissions and spend when adding service/account and at least according to internal review cycle.</li>
             </ol>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Cloud logging покрива ли всички дейности в cloud средата?</h3>
-            <p>Не автоматично. Default coverage се различава по provider и service. Някои data-plane или resource logs изискват изрична конфигурация, а application, OS и network logs може да са отделни източници.</p>
-            <h3>Колко дълго се пазят cloud logs по подразбиране?</h3>
-            <p>Няма един общ срок. Например AWS CloudTrail Event history и Azure Activity Log имат 90-дневен обхват, докато Google Cloud Logging използва различни срокове за _Required и _Default bucket. Проверете актуалния provider scope, retention настройки и отделните архиви.</p>
-            <h3>Логовете генерират ли се автоматично?</h3>
-            <p>Само част от тях. AWS Event history и Azure Activity Log включват определени management events; AWS data events, Azure resource logs и повечето Google Cloud Data Access audit logs изискват service-specific конфигурация, с provider/service exceptions.</p>
-            <h3>Достатъчно ли е логовете да се съхраняват?</h3>
-            <p>Не. Определете кой ги преглежда, как се създават alerts, кой може да променя routing/retention, как се открива прекъсване на ingestion и какви са escalation действията.</p>
-            <h3>Как да контролирам разходите за cloud logging?</h3>
-            <p>Започнете от нужните event categories и retention/use cases. Изберете подходящите sources и destinations, измервайте ingestion и storage, включете разхода от data events и analytics и филтрирайте само след оценка на audit/response последствията.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Does Cloud Logging cover all activities in cloud environment?</h3>
+            <p>Not automatically. Default coverage differs by provider and service. Some data-plane or resource logs require explicit configuration, and application, OS and network log can be separate sources.</p>
+            <h3>How long are cloud logs kept by default?</h3>
+            <p>There's not a single term. For example AWS CloudTrail Event history and Azure Activity Log have a 90-day range, while Google Cloud Logging uses different deadlines for  Required and  Defat Bucket. Check the current provider scope, retention settings and individual archives.</p>
+            <h3>Are the logs generated automatically?</h3>
+            <p>Just some of them. AWS Event history and Azure Activity Log include certain management events; AWS data events, Azure resource logs and most Google Cloud Data Access audio logs require service-specific configuration, with provider/service extensions.</p>
+            <h3>Is it enough to store the logs?</h3>
+            <p>No. Determine who examines them, how to create allerts, who can change routing/retention, how to detect an interruption of the ingestion and what are the escalation actions.</p>
+            <h3>How do I control the costs of cloud logging?</h3>
+            <p>Start with the necessary event categories and retension/use cases. Choose the appropriate sources and definitions, measure ingestion and storage, turn on data events and analytics consumption and filter only after evaluation of the audience/response consequences.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/cloud-incident-response">Cloud incident response: подготовка и реакция при cloud инцидент</a></li>
-                <li><a href="/en/blog/aws-security">AWS Security: практично ръководство за защита на AWS среда</a></li>
-                <li><a href="/en/blog/azure-security">Azure Security: практично ръководство за защита на Azure</a></li>
-                <li><a href="/en/blog/cloud-iam">Cloud IAM: идентичности, роли и least privilege в облака</a></li>
-                <li><a href="/en/blog/what-does-soc-monitor">Какво наблюдава SOC? Системи, логове и сигнали</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/services/cloud-security">Cloud Security услуги на DefComs</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a></li>
+                <li><a href="/en/blog/cloud-incident-response">Cloud incident response: preparation and response to cloud incident</a></li>
+                <li><a href="/en/blog/aws-security">AWS Security: practical AWS environment protection guide</a></li>
+                <li><a href="/en/blog/azure-security">Azure Security: a practical guide to protecting Azure</a></li>
+                <li><a href="/en/blog/cloud-iam">Cloud IAM: identities, roles and least privatege in the cloud</a></li>
+                <li><a href="/en/blog/what-does-soc-monitor">What's SOC watching? Systems, logs and signals</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/services/cloud-security">Cloud Security Services of DefComs</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html" target="_blank" rel="noopener noreferrer">AWS CloudTrail — Event history and management events</a></li>
                 <li><a href="https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html" target="_blank" rel="noopener noreferrer">AWS CloudTrail — Data events</a></li>
@@ -257,10 +280,10 @@ blog:
             </ul>
 
             <aside class="blog-cta">
-                <h2>Свържете log coverage с реален use case</h2>
-                <p>Определете кои събития са нужни, къде се пазят, кой ги преглежда и как се открива прекъсване на потока.</p>
-                <a class="btn btn-primary" href="/en/services/cloud-security">Cloud Security услуги</a>
-                <a class="btn btn-secondary" href="/en/services/soc-monitoring">SOC мониторинг</a>
+                <h2>Connect log coverage to real use case</h2>
+                <p>Determine which events are needed, where they are guarded, who examines them and how a disruption of the flow is detected.</p>
+                <a class="btn btn-primary" href="/en/services/cloud-security">Cloud Security Services</a>
+                <a class="btn btn-secondary" href="/en/services/soc-monitoring">SOC monitoring</a>
             </aside>
         </article>
     </main>

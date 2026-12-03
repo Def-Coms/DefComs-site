@@ -2,41 +2,59 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: EDR — определение | Речник по киберсигурност | DefComs
-description: EDR е решение за наблюдение на крайни устройства, което засича зловредна активност, позволява разследване и намеса като изолиране на машината.
+title: "EDR "
+description: EDR is a solution for monitoring finite devices that detects
+  malicious activity, allows investigation and intervention such as isolation of
+  the machine.
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: EDR — Речник по киберсигурност | DefComs
+ogTitle: "EDR "
 card:
   list: glossary
   order: 2
   title: EDR (Endpoint Detection &amp; Response)
-  text: <strong>Дефиниция:</strong> Инструмент за защита на крайните устройства (работни станции, сървъри), осигуряващ денонощна телеметрия, детекция на заканващи се процеси и възможност за мрежова изолация.
-  cta: Пълна дефиниция за EDR →
+  text: <strong>Definition:</strong> A tool for protecting end devices (work
+    stations, servers) providing 24/7 telemetry, detection of invulnerable
+    processes and network insulation.
+  cta: Full definition of EDR →
 term:
   name: EDR (Endpoint Detection and Response)
   short: EDR
-  badge: Защита
-  subtitle: "Защита на крайните точки: непрекъсната телеметрия, засичане на атаки и възможност за бърза намеса."
-  definition: EDR (Endpoint Detection and Response) е решение, инсталирано на крайни устройства (работни станции и сървъри), което събира поведенческа телеметрия, засича подозрителна дейност, съхранява данни за разследване и позволява намеса — прекъсване на процес, изолиране на машината или връщане на промени.
-  importance: Класическият антивирус разчита предимно на известни подписи и често пропуска нови и безфайлови атаки. EDR добавя контекст и поведение, което позволява да се открие и разследва атака, която вече е минала периметъра.
-  how: Агентът на крайната точка записва процеси, файлови и регистърни операции, мрежови връзки и опити за отдалечен контрол; данните се анализират локално и в облак, съпоставят се с техники от MITRE ATT&amp;CK и водят до аларми с данни за разследване и намеса.
-  example: Скрипт от прикачен файл стартира PowerShell с кодирани параметри и опитва шифриране; EDR агентът изолира машината и показва дървото на процесите, преди щетите да се разпространят.
+  badge: Protection
+  subtitle: "Endpoint protection: continuous telemetry, detection of attacks and
+    possibility of rapid interference."
+  definition: EDR (Endpoint Detection and Response) is a solution installed on end
+    devices (work stations and servers) that collects behavioral telemetry,
+    detects suspicious activity, stores investigative data and allows
+    intervention to interrupt a process, isolate the machine or return changes.
+  importance: The classic antivirus relies mostly on known signatures and often
+    misses new and non-File attacks. EDR adds context and behavior that allows
+    to detect and investigate an attack that has already passed the perimeter.
+  how: The endpoint agent records processes, file and registry operations, network
+    connections and attempts at remote control; data is analyzed locally and in
+    cloud, compared with techniques by MITRE ATT&amp;CK and lead to alarms with
+    investigative and interference data.
+  example: An attachment script launches PowerShell with encrypted parameters and
+    tries ciphering; the EDR agent isolates the machine and shows the process
+    tree before the damage spreads.
   risks:
-    - EDR без екип или процес, който да обработва алармите, остава непълна защита.
-    - Липсата на покритие върху сървъри и стари системи създава уязвими точки.
-    - Правилата за предотвратяване и засичане без тестване могат да спрат легитимни бизнес процеси.
+    - EDR without a team or process to process alarms remains incomplete
+      protection.
+    - The lack of coverage on servers and old systems creates vulnerable points.
+    - The rules for prevention and detection without testing can stop legitimate
+      business processes.
   practices:
-    - Покрийте всички критични крайни точки, включително сървъри.
-    - Свържете EDR алармите със SOC мониторинга и със сценариите за реакция.
-    - Редовно тествайте механизмите за изолация и връщане и настройвайте правилата, без да спирате бизнеса.
+    - Cover all critical endpoints including servers.
+    - Connect EDR alarms to SOC monitoring and response scenarios.
+    - Regularly test the isolation and return mechanisms and adjust the rules
+      without stopping business.
   related:
-    - text: Какво е EDR?
+    - text: What's an EDR?
       href: /blog/what-is-edr
-    - text: EDR срещу антивирус
+    - text: EDR against antivirus
       href: /blog/edr-vs-antivirus
-    - text: Защита на крайни точки (EDR/XDR)
+    - text: Endpoint Protection (EDR/XDR)
       href: /services/edr-xdr
   sources:
     - text: MITRE ATT&amp;CK

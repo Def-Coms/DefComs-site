@@ -1,13 +1,17 @@
 ---
 lastmod: 2026-10-09
-title: Какво е Zero Trust? Принципи и практическо приложение | DefComs
-description: "Какво означава Zero Trust: проверка на всяка заявка според идентичност, устройство, контекст и права, с практически стъпки и ограничения според NIST SP 800-207."
+title: "What's Zero Trust? Principles and practical application "
+description: "What Zero Trust means: check each request according to identity,
+  device, context and rights, with practical steps and limitations according to
+  NIST SP 800-207."
 ogType: article
 image: https://defcoms.eu/images/Webp/Киберсигурност_4.0__Пътна_карта.webp
-imageAlt: Илюстрация на Zero Trust среда, идентичности и защитени ресурси
-ogDescription: Zero Trust защитава достъпа до ресурси чрез проверка на идентичност, устройство и контекст, вместо доверие само по мрежово местоположение.
-twitterTitle: Какво е Zero Trust? | DefComs
-twitterDescription: Разберете основните Zero Trust принципи и как да започнете внедряването им поетапно.
+imageAlt: Illustration of Zero Trust environment, identities and protected resources
+ogDescription: Zero Trust protects access to resources by checking identity,
+  device and context instead of trust only on a network location.
+twitterTitle: What's Zero Trust? DefComs
+twitterDescription: Find out the basic Zero Trust principles and how to start
+  implementing them gradually.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -21,12 +25,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/what-is-zero-trust#webpage
         url: https://defcoms.eu/blog/what-is-zero-trust
-        name: Какво е Zero Trust? Принципи и практическо приложение
-        inLanguage: bg
+        name: What's Zero Trust? Principles and practical application
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -35,18 +39,20 @@ schema:
           "@id": https://defcoms.eu/blog/what-is-zero-trust#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/what-is-zero-trust#article
-        headline: Какво е Zero Trust? Принципи и практическо приложение
-        description: "Въведение в Zero Trust според NIST SP 800-207: защита на ресурси, заявка-базиран достъп, идентичност, състояние на устройството и оценка на контекста."
+        headline: What's Zero Trust? Principles and practical application
+        description: "Introduction to Zero Trust according to NIST SP 800-207: resource
+          protection, request-based access, identity, device status and context
+          assessment."
         image: https://defcoms.eu/images/Webp/Киберсигурност_4.0__Пътна_карта.webp
         datePublished: 2026-10-09
         dateModified: 2026-10-09
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/what-is-zero-trust#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/alexander-petrov
-          name: Инж. Александър Петров
+          name: Eng. Alexander Petrov
           jobTitle: Lead Cyber Security Architect
           url: https://defcoms.eu/about/team/author/alexander-petrov
         publisher:
@@ -57,41 +63,49 @@ schema:
         "@id": https://defcoms.eu/blog/what-is-zero-trust#faq
         mainEntity:
           - "@type": Question
-            name: Какво е Zero Trust с едно изречение?
+            name: What is Zero Trust with one sentence?
             acceptedAnswer:
               "@type": Answer
-              text: Zero Trust е подход за архитектура и политики, при който достъпът до конкретен ресурс се разрешава след проверка на идентичността, устройството и контекста, вместо да се приема доверие само по мрежово местоположение.
+              text: Zero Trust is an approach to architecture and policies where access to a
+                specific resource is allowed after verification of identity,
+                device and context, instead of accepting trust only on a network
+                location.
           - "@type": Question
-            name: Zero Trust означава ли да премахнем VPN?
+            name: Does Zero Trust mean to remove VPN?
             acceptedAnswer:
               "@type": Answer
-              text: Не непременно. VPN може да остане част от защитения транспорт, но сам по себе си не осигурява всички Zero Trust решения за идентичност, права, състояние на устройството и достъп до конкретен ресурс.
+              text: Not necessarily. VPN may remain part of protected transport, but does not
+                in itself provide all Zero Trust solutions for identity, rights,
+                device status and access to a specific resource.
           - "@type": Question
-            name: Zero Trust продукт ли е?
+            name: Is Zero Trust a product?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Това е архитектурен подход, реализиран чрез съгласувани политики, процеси и технологии; отделен продукт не превръща самостоятелно средата в Zero Trust.
+              text: No. This is an architectural approach, implemented through concerted
+                policies, processes and technologies; a separate product does
+                not self-make the environment into Zero Trust.
           - "@type": Question
-            name: Подходящ ли е Zero Trust само за cloud?
+            name: Is Zero Trust suitable only for cloud?
             acceptedAnswer:
               "@type": Answer
-              text: Не. Моделът може да се приложи към cloud, on-premises, хибридни ресурси, потребители, устройства и workloads според архитектурата и риска.
+              text: No. The model can be applied to cloud, on-premises, hybrid resources,
+                users, devices and workloads according to architecture and risk.
       - "@type": BreadcrumbList
         "@id": https://defcoms.eu/blog/what-is-zero-trust#breadcrumb
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Какво е Zero Trust?
+            name: What's Zero Trust?
             item: https://defcoms.eu/blog/what-is-zero-trust
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -117,118 +131,119 @@ bodyClass: service-landing
 blog:
   categories:
     - Zero Trust
-    - Архитектура
+    - Architecture
   date: 2026-10-09
   order: 18
-  title: Какво е Zero Trust? Принципи и практическо приложение
-  summary: Как се проверяват идентичност, устройство и контекст преди достъп до конкретен ресурс.
+  title: What's Zero Trust? Principles and practical application
+  summary: How to check identity, device and context before access to a specific
+    resource.
   image: /images/SocNoc/dashboard_1.png
-  imageAlt: Zero Trust като стълб на съвременната киберсигурност
+  imageAlt: Zero Trust as a pillar of modern cybersecurity
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Какво е Zero Trust"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: What is Zero Trust"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Какво е <a href="/en/resources/glossary/zero-trust">Zero Trust</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">What is it? <a href="/en/resources/glossary/zero-trust">Zero Trust</a>?</span>
         </nav>
         <article>
-            <p class="blog-kicker">Zero Trust · Архитектура · Контрол на достъпа</p>
-            <h1>Какво е Zero Trust? Принципи и практическо приложение</h1>
-            <p class="blog-deck">Zero Trust е архитектурен подход за защита на ресурси, при който достъпът не се приема за безопасен само защото заявката идва от вътрешна мрежа или познато устройство. Решението за достъп се взема спрямо конкретния ресурс, идентичност, устройство и контекст и се ограничава до необходимото.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/alexander-petrov">Инж. Александър Петров</a> · Публикувано: <time datetime="2026-10-09">9 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-09">9 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%9F%D1%8A%D1%82%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0.webp" alt="Схема на Zero Trust като един от стълбовете на съвременната защита" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <p class="blog-kicker">Zero Trust · Architecture · Access Control</p>
+            <h1>What's Zero Trust? Principles and practical application</h1>
+            <p class="blog-deck">Zero Trust is an architectural resource protection approach where access is not considered safe only because the request comes from an internal network or a familiar device. The decision on access shall be taken in relation to the specific resource, identity, device and context and shall be limited to what is necessary.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/alexander-petrov">Eng. Alexander Petrov</a> · Posted: <time datetime="2026-10-09">9 October 2026</time> · Updated: <time datetime="2026-10-09">9 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/Webp/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82_4.0__%D0%9F%D1%8A%D1%82%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0.webp" alt="Zero Trust scheme as one of the pillars of modern protection" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Кратко определение:</strong> Zero Trust означава да проектирате достъпа около защитата на отделни ресурси и да проверявате всяка заявка според идентичност, състояние на устройството, политика и контекст. Това не е един продукт, еднократна настройка или обещание за нулев риск.</p>
+            <p class="blog-callout"><strong>Short definition:</strong> Zero Trust means designing access to the protection of individual resources and checking each request according to identity, condition of the device, policy and context. This is not a product, a single setting or a promise of zero risk.</p>
 
-            <h2>Защо „вътрешната мрежа“ не е достатъчна гаранция?</h2>
-            <p>Традиционният периметров модел често третира вътрешната мрежа като по-доверена зона. Но потребители, приложения и данни вече са разпределени между офиси, облачни услуги, мобилни устройства и външни доставчици. Компрометирани акаунти, неправилни права или нездраво устройство могат да направят местоположението лош заместител на проверката.</p>
-            <p>NIST SP 800-207 описва Zero Trust като развиващ се набор от принципи, които преместват защитата от статични мрежови периметри към потребители, активи и ресурси. Целта е защитен достъп до конкретни ресурси, а не доверие към цяла мрежа по подразбиране.</p>
+            <h2>Why is the internal network not a sufficient guarantee?</h2>
+            <p>The traditional perimeter model often treats the internal network as a more trusted area. But users, applications and data are already distributed between offices, cloud services, mobile devices and external suppliers. Compromised accounts, incorrect straight or unhealthy device can make the location a bad substitute for the check.</p>
+            <p>NIST SP 800-207 describes Zero Trust as a developing set of principles that shift protection from static network perimeters to users, assets and resources. The objective is to secure access to specific resources, not trust to an entire default network.</p>
 
-            <h2>Основни принципи</h2>
+            <h2>Basic Principles</h2>
             <ul>
-                <li><strong>Защитете ресурсите.</strong> Данни, приложения, услуги и устройства са обект на политика за достъп независимо къде са разположени.</li>
-                <li><strong>Проверявайте идентичността и контекста.</strong> Оценявайте потребител или workload, устройството, заявения ресурс, нивото на риск и приложимата политика.</li>
-                <li><strong>Давайте минимално необходим достъп.</strong> Ограничете правата по задача, ресурс и време; отделяйте администраторски дейности от ежедневните акаунти.</li>
-                <li><strong>Правете решенията конкретни за сесията.</strong> Удостоверяването и разрешаването на достъп са отделни решения; промяна в състоянието или риска може да изисква преоценка.</li>
-                <li><strong>Използвайте telemetry и наблюдение.</strong> Информация за идентичности, устройства, приложения и мрежа подпомага решенията и откриването на аномалии.</li>
-                <li><strong>Автоматизирайте последователно, с контрол.</strong> Политиките трябва да са разбираеми, тествани и съобразени с критичността на услугата и оперативния ефект.</li>
+                <li><strong>Protect the resources.</strong> Data, applications, services and devices are subject to an access policy wherever they are located.</li>
+                <li><strong>Check identity and context.</strong> Rate user or workload, device, requested resource, level of risk and applicable policy.</li>
+                <li><strong>Give minimal access.</strong> Limit rights by task, resource and time; separate administrative activities from daily accounts.</li>
+                <li><strong>Make the decisions specific to the session.</strong> Authentication and authorisation of access are separate solutions; change in condition or risk may require re-evaluation.</li>
+                <li><strong>Use telemetry and observation.</strong> Information on identities, devices, applications and network supports solutions and detection of anomalies.</li>
+                <li><strong>Automate in sequence, with control.</strong> Policies shall be understandable, tested and tailored to the criticality of the service and the operational effect.</li>
             </ul>
 
-            <h2>Как изглежда заявка за достъп в Zero Trust модел?</h2>
+            <h2>What does an access request look like in Zero Trust model?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Проверка</th><th>Примерен въпрос</th><th>Възможно решение на политиката</th></tr></thead>
+                    <thead><tr><th>Verification</th><th>Example question</th><th>Possible policy decision</th></tr></thead>
                     <tbody>
-                        <tr><th>Идентичност</th><td>Кой потребител, услуга или workload отправя заявката?</td><td>Потвърждение на идентичност и подходящо ниво на authentication.</td></tr>
-                        <tr><th>Ресурс и действие</th><td>Към кои данни или приложение се иска достъп и какво действие е необходимо?</td><td>Разрешение само за конкретния ресурс и позволените действия.</td></tr>
-                        <tr><th>Устройство</th><td>Управлява ли се устройството и отговаря ли на приложимите posture изисквания?</td><td>Допускане, допълнителна проверка, ограничен достъп или отказ според риска.</td></tr>
-                        <tr><th>Контекст и риск</th><td>Има ли сигнал за необичайна сесия, локация, време или поведение?</td><td>Повторна проверка, допълнителна authentication стъпка или по-строги ограничения.</td></tr>
-                        <tr><th>Наблюдение</th><td>Има ли достатъчно telemetry за оценка и последващ преглед?</td><td>Логване, сигнализиране и преглед на решенията според политиката.</td></tr>
+                        <tr><th>Identity</th><td>Which user, service or workload makes the request?</td><td>Confirmation of identity and appropriate level of automaticization.</td></tr>
+                        <tr><th>Resources and Action</th><td>Which data or application is required for access and what action is needed?</td><td>Authorisation only for the specific resource and the actions allowed.</td></tr>
+                        <tr><th>Device</th><td>Does the device control and meet the applicable posture requirements?</td><td>Allowance, additional verification, restricted access or risk refusal.</td></tr>
+                        <tr><th>Background and risk</th><td>Is there a signal for unusual session, location, time or behavior?</td><td>Re-check, further automaticisation step or stricter restrictions.</td></tr>
+                        <tr><th>Monitoring</th><td>Is there enough telemetry to evaluate and review?</td><td>Login, alert and review policy decisions.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Това е опростено описание на логиката, не схема, която диктува един и същ workflow за всички технологии. Конкретните enforcement точки зависят от архитектурата, ресурсите и възможностите на системите.</p>
+            <p>This is a simplified description of logic, not a scheme that dictates the same workflow for all technologies. The specific enforcement points depend on the architecture, resources and capabilities of the systems.</p>
 
-            <h2>Zero Trust не е един продукт</h2>
-            <p>Нито VPN, MFA, identity provider, endpoint agent или network segmentation самостоятелно представляват Zero Trust. Те могат да бъдат компоненти в по-широк модел, ако политиките, идентичностите, устройствата, ресурсите и логовете са свързани в последователна архитектура.</p>
-            <p>Zero Trust също не означава, че мрежовият периметър или VPN трябва непременно да бъдат премахнати. Тези контроли могат да продължат да осигуряват транспортна защита, докато достъпът до конкретно приложение се управлява отделно и по-контекстно.</p>
+            <h2>Zero Trust is not a single product</h2>
+            <p>Neither VPN, MFA, identity provider, endpoint agent or network selection alone represent Zero Trust. They may be components in a wider model if policies, identities, devices, resources and logs are linked in a consistent architecture.</p>
+            <p>Zero Trust also does not mean that the network perimeter or VPN must necessarily be removed. Those controls may continue to provide transport protection while access to a specific application is managed separately and more contextively.</p>
 
-            <h2>Откъде да започнете?</h2>
+            <h2>Where do you start?</h2>
             <ol>
-                <li><strong>Изберете критичен бизнес поток.</strong> Опишете потребители, устройства, приложения, данни, администраторски пътища и външни зависимости.</li>
-                <li><strong>Картографирайте текущия достъп.</strong> Проверете акаунти, привилегии, service accounts, remote access и системи, които не подават telemetry.</li>
-                <li><strong>Намерете най-рисковите пропуски.</strong> Приоритизирайте прекомерни права, shared credentials, unmanaged devices и незащитени пътища към критични услуги.</li>
-                <li><strong>Определете желаната политика.</strong> Запишете кой има достъп до кой ресурс, при какви условия, с какви ограничения и кой одобрява изключенията.</li>
-                <li><strong>Пилотирайте поетапно.</strong> Започнете с ограничен обхват, тествайте потребителски и service workflows, проверете отказите и осигурете rollback/exception process.</li>
-                <li><strong>Измервайте и разширявайте.</strong> Следете покритие, рискови изключения, инциденти, оперативни затруднения и дали достъпът остава подходящ при промяна.</li>
+                <li><strong>Choose a critical business stream.</strong> Describe users, devices, applications, data, admin routes and external dependencies.</li>
+                <li><strong>Map current access.</strong> Check accounts, privileges, service accounts, remote access and systems that do not submit telemetry.</li>
+                <li><strong>Find the most risky gaps.</strong> Prioritize excessive rights, shared credits, unmanaged devices and unprotected roads to critical services.</li>
+                <li><strong>Determine the desired policy.</strong> Write down who has access to which resource, under what conditions, with what restrictions and who approves the exceptions.</li>
+                <li><strong>Pilot in step.</strong> Start with a limited range, test user and service workflows, check rejections and provide rollback/accession process.</li>
+                <li><strong>Measure and expand.</strong> Watch coverage, risk exceptions, incidents, operating difficulties and whether access remains suitable for change.</li>
             </ol>
 
-            <h2>Чести заблуди</h2>
+            <h2>Common delusions</h2>
             <ul>
-                <li><strong>„Поставихме MFA, значи имаме Zero Trust.“</strong> MFA е полезен контрол, но не покрива самостоятелно всички ресурси, права, устройства и контекст.</li>
-                <li><strong>„Zero Trust означава да не се доверяваме на никого.“</strong> Практическият фокус е върху проверими политики и конкретни решения за достъп, не върху недоверие към служителите.</li>
-                <li><strong>„Трябва да сменим всичко наведнъж.“</strong> Архитектурата може да се развива поетапно според риска и зависимостите; рязка миграция може да наруши легитимни процеси.</li>
-                <li><strong>„Това е само cloud подход.“</strong> Принципите могат да се прилагат към cloud, on-premises и хибридни ресурси, макар изпълнението да се различава.</li>
-                <li><strong>„Zero Trust премахва нуждата от другите защити.“</strong> Backup, vulnerability management, endpoint security, incident response и recovery остават важни.</li>
+                <li><strong>„We put the MFA, so we have Zero Trust.</strong> MFA is useful control, but does not cover all resources, rights, devices and context alone.</li>
+                <li><strong>„Zero Trust means not trusting anyone.</strong> The practical focus is on verifiable policies and specific access decisions, not on mistrust of employees.</li>
+                <li><strong>„We have to change everything at once.</strong> Architecture can develop gradually according to risk and dependence; sharp migration can disrupt legitimate processes.</li>
+                <li><strong>„It's just a cloud approach.</strong> Principles can be applied to cloud, on-premises and hybrid resources, although implementation differs.</li>
+                <li><strong>„Zero Trust eliminates the need for other protections.</strong> Backup, vulnerability management, endpoint security, incident response and recovery remain important.</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Какво е Zero Trust с едно изречение?</h3>
-            <p>Архитектурен подход, при който достъпът до конкретен ресурс се разрешава след оценка на идентичността, устройството и контекста, а не само защото заявката идва от вътрешна мрежа.</p>
-            <h3>Zero Trust означава ли да премахнем VPN?</h3>
-            <p>Не непременно. VPN може да остане част от защитения транспорт, но сам по себе си не осигурява всички решения за идентичност, права, състояние на устройството и достъп до конкретен ресурс.</p>
-            <h3>Zero Trust продукт ли е?</h3>
-            <p>Не. Това е архитектурен подход, реализиран чрез съгласувани политики, процеси и технологии; отделен продукт не превръща самостоятелно средата в Zero Trust.</p>
-            <h3>Подходящ ли е Zero Trust само за cloud?</h3>
-            <p>Не. Подходът може да се приложи към cloud, on-premises и хибридни ресурси, потребители, устройства и workloads според архитектурата и риска.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>What is Zero Trust with one sentence?</h3>
+            <p>Architectural approach where access to a specific resource is permitted after evaluation of identity, device and context, and not only because the application comes from an internal network.</p>
+            <h3>Does Zero Trust mean to remove VPN?</h3>
+            <p>Not necessarily. VPN may remain part of protected transport, but does not in itself provide all solutions for identity, rights, condition of the device and access to a particular resource.</p>
+            <h3>Is Zero Trust a product?</h3>
+            <p>No. This is an architectural approach, implemented through concerted policies, processes and technologies; a separate product does not self-make the environment into Zero Trust.</p>
+            <h3>Is Zero Trust suitable only for cloud?</h3>
+            <p>No. The approach can be applied to cloud, on-premises and hybrid resources, users, devices and workloads according to architecture and risk.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture обяснена</a></li>
-                <li><a href="/en/blog/zero-trust-implementation">Zero Trust implementation: поетапен план за внедряване</a></li>
-                <li><a href="/en/blog/zero-trust-vs-vpn">Zero Trust vs VPN: разлики, избор и съвместна употреба</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust Architecture: компоненти и поток на достъп</a></li>
-                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: мрежова сегментация и достъп до ресурси</a></li>
-                <li><a href="/en/services/zero-trust">Zero Trust архитектура и внедряване на DefComs</a></li>
-                <li><a href="/en/blog/nis2-requirements">NIS2 изисквания: мерки за киберсигурност и докладване</a></li>
-                <li><a href="/en/services/edr-xdr">Endpoint Security и EDR</a></li>
+                <li><a href="/en/blog/nist-sp-800-207">NIST SP 800-207: Zero Trust Architecture Explained</a></li>
+                <li><a href="/en/blog/zero-trust-implementation">Zero Trust implementation: phased implementation plan</a></li>
+                <li><a href="/en/blog/zero-trust-vs-vpn">Zero Trust vs VPN: differences, choice and joint use</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust Architecture: components and access flow</a></li>
+                <li><a href="/en/blog/zero-trust-network">Zero Trust Network: network segmenting and access to resources</a></li>
+                <li><a href="/en/services/zero-trust">Zero Trust architecture and implementation of DefComs</a></li>
+                <li><a href="/en/blog/nis2-requirements">NIS2 requirements: cybersecurity and reporting measures</a></li>
+                <li><a href="/en/services/edr-xdr">Endpoint Security and EDR</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener noreferrer">NIST SP 800-207 — Zero Trust Architecture</a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Оценете пътищата към критичните ресурси</h2>
-                <p>Картографирайте идентичности, устройства, приложения и права, преди да разширявате контролите.</p>
-                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust услуги</a>
-                <a class="btn btn-secondary" href="/en/#contact">Заявете анализ</a>
+                <h2>Rate the roads to critical resources</h2>
+                <p>Map identities, devices, applications and rights before expanding controls.</p>
+                <a class="btn btn-primary" href="/en/services/zero-trust">Zero Trust Services</a>
+                <a class="btn btn-secondary" href="/en/#contact">Request analysis</a>
             </aside>
         </article>
     </main>

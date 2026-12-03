@@ -1,12 +1,16 @@
 ---
 lastmod: 2026-10-06
-title: Как SOC открива ransomware? Сигнали и реакция | DefComs
-description: "Как SOC открива ransomware: endpoint, identity, network, backup и cloud сигнали, корелация, триаж и координирана реакция без обещания за 100% детекция."
+title: "How does SOC detect ransomware? Signals &amp; Response "
+description: "How SOC detects ransomware: endpoint, identity, network, backup
+  and cloud signals, correlation, triage and coordinated reaction without
+  promises of 100% detection."
 ogType: article
-imageAlt: SOC анализира подозрителни ransomware сигнали от различни системи
-ogTitle: Как SOC открива ransomware? | DefComs
-ogDescription: Разгледайте ранни сигнали от endpoint-и, identity, мрежа и backup системи и как SOC ги корелира и ескалира.
-twitterDescription: Сигнали, корелация, триаж и координирана реакция при потенциална ransomware атака.
+imageAlt: SOC analyzes suspicious ransomware signals from different systems
+ogTitle: How does SOC detect ransomware? DefComs
+ogDescription: Explore early signals from endpoints, identity, network and
+  backup systems and how SOC correlates and escalates them.
+twitterDescription: Signals, correlation, triage and coordinated reaction to
+  potential ransomware attack.
 schema:
   - "@context": https://schema.org
     "@graph":
@@ -20,12 +24,12 @@ schema:
         name: DefComs
         publisher:
           "@id": https://defcoms.eu/#organization
-        inLanguage: bg
+        inLanguage: en
       - "@type": WebPage
         "@id": https://defcoms.eu/blog/how-soc-detects-ransomware#webpage
         url: https://defcoms.eu/blog/how-soc-detects-ransomware
-        name: Как SOC открива ransomware? Сигнали, корелация и реакция
-        inLanguage: bg
+        name: How does SOC detect ransomware? Signals, correlation and reaction
+        inLanguage: en
         isPartOf:
           "@id": https://defcoms.eu/#website
         breadcrumb:
@@ -34,18 +38,20 @@ schema:
           "@id": https://defcoms.eu/blog/how-soc-detects-ransomware#article
       - "@type": BlogPosting
         "@id": https://defcoms.eu/blog/how-soc-detects-ransomware#article
-        headline: Как SOC открива ransomware? Сигнали, корелация и реакция
-        description: Обзор на ransomware detection от SOC чрез endpoint, identity, network, backup и cloud telemetry и координация на incident response.
+        headline: How does SOC detect ransomware? Signals, correlation and reaction
+        description: An overview of ransomware detection by SOC through endpoint,
+          identity, network, backup and cloud telemetry and coordination of
+          incident response.
         image: https://defcoms.eu/images/PR_image/Киберсигурността__Щит_на_модерния_бизнес.webp
         datePublished: 2026-10-06
         dateModified: 2026-10-06
-        inLanguage: bg
+        inLanguage: en
         mainEntityOfPage:
           "@id": https://defcoms.eu/blog/how-soc-detects-ransomware#webpage
         author:
           "@type": Person
           "@id": https://defcoms.eu/about/team/author/georgi-todorov
-          name: Георги Тодоров
+          name: Georgi Todorov
           jobTitle: SOC Operations Manager (24/7)
           url: https://defcoms.eu/about/team/author/georgi-todorov
         publisher:
@@ -59,17 +65,17 @@ schema:
         itemListElement:
           - "@type": ListItem
             position: 1
-            name: Начало
+            name: Start
             item: https://defcoms.eu/
           - "@type": ListItem
             position: 2
-            name: Блог
+            name: Blog
             item: https://defcoms.eu/blog
           - "@type": ListItem
             position: 3
-            name: Как SOC открива ransomware?
+            name: How does SOC detect ransomware?
             item: https://defcoms.eu/blog/how-soc-detects-ransomware
-headExtra: |-
+headExtra: >-
   <style>
           .blog-breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 28px; }
           .blog-breadcrumbs a { color: var(--secondary-cyan); }
@@ -98,126 +104,127 @@ blog:
     - Ransomware
   date: 2026-10-06
   order: 40
-  title: Как SOC открива ransomware? Ранни сигнали и реакция
-  summary: Endpoint, identity, network, backup и cloud сигнали, корелация, триаж и координирана ескалация.
+  title: How does SOC detect ransomware? Early signals and reaction
+  summary: Endpoint, identity, network, backup and cloud signals, correlation,
+    triage and coordinated escalation.
   image: /images/Persevs/perservs.webp
-  imageAlt: SOC анализира ransomware сигнали от endpoints, identities и мрежа
+  imageAlt: SOC analyzes ransomware signals from endpoints, identities and network
   imageWidth: 1200
   imageHeight: 675
-  ariaLabel: "Прочетете: Как SOC открива ransomware?"
-  cta: Прочетете ръководството →
+  ariaLabel: "Read: How does SOC detect ransomware?"
+  cta: Read the guide →
 ---
 <main class="blog-article">
-        <nav class="blog-breadcrumbs" aria-label="Навигационна пътека">
-            <a href="/en/">Начало</a><span aria-hidden="true">›</span>
-            <a href="/en/blog">Блог</a><span aria-hidden="true">›</span>
-            <span aria-current="page">Как <a href="/en/resources/glossary/soc">SOC</a> открива <a href="/en/resources/glossary/ransomware">ransomware</a>?</span>
+        <nav class="blog-breadcrumbs" aria-label="Navigation path">
+            <a href="/en/">Start</a><span aria-hidden="true">›</span>
+            <a href="/en/blog">Blog</a><span aria-hidden="true">›</span>
+            <span aria-current="page">How? <a href="/en/resources/glossary/soc">SOC</a> open <a href="/en/resources/glossary/ransomware">ransomware</a>?</span>
         </nav>
         <article>
             <p class="blog-kicker">SOC · Ransomware · Detection &amp; response</p>
-            <h1>Как SOC открива ransomware? Ранни сигнали и реакция</h1>
-            <p class="blog-deck">SOC търси комбинации от сигнали, които могат да показват подготовка, разпространение, криптиране или опит за изнудване с ransomware. Откриването зависи от наличната telemetry, покритието и правилата; нито един инструмент не гарантира, че всеки инцидент ще бъде засечен навреме.</p>
-            <p class="blog-meta">Автор: <a href="/en/about/team/author/georgi-todorov">Георги Тодоров</a> · Публикувано: <time datetime="2026-10-06">6 октомври 2026 г.</time> · Обновено: <time datetime="2026-10-06">6 октомври 2026 г.</time></p>
-            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="SOC анализира ransomware сигнали от endpoints, identities, мрежа и cloud" width="1200" height="675" fetchpriority="high">
-            <p class="blog-legal-notice"><strong>⚠️ Важна бележка:</strong> Тази публикация е с информационна и образователна цел и <strong>не представлява юридическо или правно тълкуване</strong> на приложимото законодателство. Обстоятелствата варират, а нормативните изисквания се променят. При конкретен казус се консултирайте с квалифициран юрист.</p>
+            <h1>How does SOC detect ransomware? Early signals and reaction</h1>
+            <p class="blog-deck">SOC is looking for combinations of signals that can show preparation, dissemination, encryption or attempted blackmail with ransomware. The detection depends on the telemetry available, coverage and rules; no instrument ensures that any incident will be detected on time.</p>
+            <p class="blog-meta">Author: <a href="/en/about/team/author/georgi-todorov">Georgi Todorov</a> · Posted: <time datetime="2026-10-06">6 October 2026</time> · Updated: <time datetime="2026-10-06">6 October 2026</time></p>
+            <img class="blog-hero-image" src="/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp" alt="SOC analyzes ransomware signals from endpoints, identities, network and cloud" width="1200" height="675" fetchpriority="high">
+            <p class="blog-legal-notice"><strong>⚠️ Important note:</strong> This publication is for information and educational purposes and <strong>does not constitute a legal or legal interpretation</strong> the applicable legislation. The circumstances vary and the regulatory requirements change. In a specific case, consult a qualified lawyer.</p>
 
-            <p class="blog-callout"><strong>Кратък отговор:</strong> SOC не разчита само на ransom note или файлове с ново разширение. Ранни сигнали могат да бъдат необичайни входове, промени в привилегии, подозрителни endpoint процеси, необичайно движение между системи, масови промени по файлове, намеса в backup/защитни механизми и необичаен изходящ трафик. Анализаторите съпоставят тези сигнали, оценяват въздействието и ескалират според runbook-а и предварително договорените права за реакция.</p>
+            <p class="blog-callout"><strong>Short answer:</strong> SOC does not rely only on ransom note or new extension files. Early signals may be unusual inputs, changes in privileges, suspicious endpoint processes, unusual movement between systems, mass changes in files, interference in backup/defense mechanisms and unusual outgoing traffic. Analysts compare these signals, assess the impact and escalate according to runbook and previously agreed reaction rights.</p>
 
-            <h2>Ransomware е повече от криптиране</h2>
-            <p>Съвременният ransomware инцидент може да включва компрометирани идентичности, неправомерен достъп, странично придвижване, опит за кражба на данни, прекъсване на защита и след това криптиране или изнудване. Затова SOC може да търси предшественици и съпътстващи дейности, а не само финалния ефект върху файловете.</p>
-            <p><a href="/en/resources/glossary/mitre-attack">MITRE ATT&amp;CK</a> описва криптирането на данни за въздействие в техниката T1486; CISA #StopRansomware Guide препоръчва на организациите да запазват логове и да съпоставят endpoint, network, cloud и identity информация при detection and analysis. Точните индикатори се различават между инциденти, платформи и среда.</p>
+            <h2>Ransomware is more than an encryption</h2>
+            <p>Modern ransomware incident may include compromised identities, incorrect access, lateral movement, attempted data theft, disruption of protection and then encryption or extortion. So SOC can look for predecessors and accompanying activities, not just the final effect on the files.</p>
+            <p><a href="/en/resources/glossary/mitre-attack">MITRE ATT&amp;CK</a> describes the encryption of impact data in the T1486 technique; CISA #StopRansomware Guide recommends organizations to keep logs and compare endpoint, network, cloud and identity information in detection and analysis. The exact indicators differ between accidents, platforms and environment.</p>
 
-            <h2>Какви сигнали могат да са важни?</h2>
+            <h2>What signals could be important?</h2>
             <div class="blog-table-wrap">
                 <table>
-                    <thead><tr><th>Източник</th><th>Примерни аномалии за проверка</th><th>Какво добавя SOC анализът</th></tr></thead>
+                    <thead><tr><th>Source</th><th>Example anomalies for verification</th><th>What SOC analysis adds</th></tr></thead>
                     <tbody>
-                        <tr><th>Identity и remote access</th><td>Необичаен вход, MFA промени, нови/привилегировани акаунти, atypical VPN/RDP access.</td><td>Съпоставяне с потребител, устройство, локация, обичайно поведение и други промени по акаунта.</td></tr>
-                        <tr><th>Endpoint и сървъри</th><td>Непознати процеси, необичайно масово четене/презаписване на файлове, промени в защита или системни настройки.</td><td>Хронология на процеси и родители, потребителски контекст, <a href="/en/resources/glossary/edr">EDR</a> telemetry и свързани хостове.</td></tr>
-                        <tr><th>Файлове и споделени ресурси</th><td>Рязко увеличение на rename/write действия, засегнати споделени папки, повтарящи се промени по много файлове.</td><td>Обхват, скорост, засегнати собственици и дали поведението съвпада с легитимен batch job.</td></tr>
-                        <tr><th>Backup и security controls</th><td>Неочаквани промени по backup задания, защити, retention или logging; alerts за изключване на защитни средства.</td><td>Проверка на actor, change approval, управление на достъп и събития в съседни платформи.</td></tr>
-                        <tr><th>Мрежа и външна комуникация</th><td>Необичайни връзки между endpoints/сървъри, нетипичен изходящ обем, нови домейни или remote management дейност.</td><td>Корелация на DNS, firewall, VPN, proxy, <a href="/en/resources/glossary/ndr">NDR</a> и endpoint данни спрямо baseline-а.</td></tr>
-                        <tr><th>Cloud и SaaS</th><td>Неочакван достъп до множество обекти, масови изтривания/промени, нови cloud credentials или configuration changes.</td><td>Проверка на API/audit events, principal, роля, сесия, target resources и recovery опциите.</td></tr>
+                        <tr><th>Identity and remote access</th><td>Unusual input, MFA changes, new/privileged accounts, atypical VPN/RDP access.</td><td>Compare with user, device, location, usual behavior and other changes to the account.</td></tr>
+                        <tr><th>Endpoint and servers</th><td>Unknown processes, unusual mass reading/rewrite files, changes in protection or system settings.</td><td>Process history and parents, consumer context, <a href="/en/resources/glossary/edr">EDR</a> telemetry and connected hosts.</td></tr>
+                        <tr><th>Files and Shared Resources</th><td>A sharp increase in rename/write actions affected shared folders, repeated changes on many files.</td><td>Range, speed, affected owners and whether behaviour coincides with legitimate batch job.</td></tr>
+                        <tr><th>Backup and security controls</th><td>Unexpected changes to backup jobs, protection, retention or logging; allerts to disable protective devices.</td><td>Check the actor, change approach, access management and events on neighbouring platforms.</td></tr>
+                        <tr><th>Network and external communication</th><td>Unusual links between endpoints/servers, atypical output volume, new domains or remote management activity.</td><td>DNS correlation, firewall, VPN, proxy, <a href="/en/resources/glossary/ndr">NDR</a> and endpoint data relative to baseline.</td></tr>
+                        <tr><th>Cloud and SaaS</th><td>Unexpected access to multiple objects, mass deletions/changes, new cloud credits or configuration changes.</td><td>Check API/aud events, principal, role, session, target resources and repeat options.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p>Това са примери за defensive detection, не сигнатури за универсално блокиране. Подобни активности могат да бъдат легитимни административни или бизнес задачи; нужни са baseline, change context и проверка от отговорен екип.</p>
+            <p>These are examples of defensive detection, not universal blocking signatures. Such activities can be legitimate administrative or business tasks; you need baseline, change context and inspection by a responsible team.</p>
 
-            <h2>Как SOC корелира сигналите?</h2>
+            <h2>How does SOC correct signals?</h2>
             <ol>
-                <li><strong>Събира контекст:</strong> потвърждава кой asset, identity и услуга са засегнати и кои log източници са налични.</li>
-                <li><strong>Подрежда времевата линия:</strong> сравнява входове, промени в достъпа, процеси, файлови събития, network activity и security alerts.</li>
-                <li><strong>Оценява обхвата и увереността:</strong> разделя потвърдени факти от хипотези и определя дали сигналът може да е свързан с инцидент.</li>
-                <li><strong>Проверява въздействието:</strong> използва inventory и business context, за да идентифицира критични системи и зависимости.</li>
-                <li><strong>Ескалира и документира:</strong> уведомява определения incident contact, посочва evidence, неизвестни и следващи безопасни действия.</li>
+                <li><strong>Collects context:</strong> confirms which asset, identity and service are affected and which log sources are available.</li>
+                <li><strong>Arranges the timeline:</strong> compares inputs, access changes, processes, file events, network activity and security alarms.</li>
+                <li><strong>Evaluate scope and confidence:</strong> divides confirmed facts from hypotheses and determines whether the signal may be related to an incident.</li>
+                <li><strong>Checks the impact:</strong> use inventory and business context to identify critical systems and dependencies.</li>
+                <li><strong>Escalate and document:</strong> inform the designated incident contact, indicate awareness, unknown and subsequent safe actions.</li>
             </ol>
-            <p>Корелацията е толкова добра, колкото е качеството, покритието и времевата синхронизация на логовете. Липсваща telemetry или пропуснати системи могат да оставят слепи зони, които трябва да се показват в coverage документацията.</p>
+            <p>The correlation is as good as the quality, coverage and timing of the logs. Missing telemetry or missed systems may leave blind areas to be displayed in the coverage documentation.</p>
 
-            <h2>Каква е ролята на клиента при реакция?</h2>
-            <p>SOC доставчикът може да открива, анализира и ескалира сигналите, но правото да изолира устройство, блокира акаунт или спира услуга трябва да бъде изрично договорено. Непланирано автоматично блокиране може да прекъсне критичен процес; забавено одобрение също може да увеличи въздействието.</p>
-            <p>Организацията трябва да има предварително определени дежурни контакти и incident response план. При реален или вероятен ransomware инцидент следвайте вътрешния IR plan и указанията на компетентните специалисти; решенията за изолация, запазване на доказателства, уведомяване и възстановяване се координират според ситуацията. Тази статия не е инструкция за самостоятелно разследване или заместител на incident response услуга.</p>
+            <h2>What is the client's role in reaction?</h2>
+            <p>The SOC provider may detect, analyse and escalate signals, but the right to isolate a device, block an account or suspend a service must be explicitly agreed. Unplanned automatic blocking may interrupt a critical process; delayed approval may also increase the impact.</p>
+            <p>The organisation must have pre-defined on-call contacts and incident response plan. In case of a real or probable accident, follow the internal IR plan and the instructions of the competent specialists; decisions on isolation, retention of evidence, notification and recovery shall be coordinated according to the situation. This article is not an instruction for an independent investigation or a substitute for an incident response service.</p>
 
-            <h2>Данни и покритие, които помагат за откриването</h2>
+            <h2>Data and coverage that help detect</h2>
             <ul>
-                <li>актуален inventory на endpoint-и, сървъри, cloud ресурси и критични услуги;</li>
-                <li>централизирани endpoint, identity, firewall/VPN, DNS и cloud audit сигнали, където са налични и договорени;</li>
-                <li>надеждни timestamps, достатъчно log retention и аларми за прекъснато подаване на данни;</li>
-                <li>контекст за административни акаунти, approved remote tools, промени и maintenance windows;</li>
-                <li>backup status и защита на логове/backup management събития от неразрешени промени;</li>
-                <li>процедура за contact, escalation, containment approval и координирана възстановка.</li>
+                <li>current inventory of endpointes, servers, cloud resources and critical services;</li>
+                <li>centralised endpoint, identity, firewall/VPN, DNS and cloud audience signals where available and agreed;</li>
+                <li>reliable timestamps, sufficient log reading and data interruption alarms;</li>
+                <li>context for administrative accounts, applied remote tools, changes and maintenance windows;</li>
+                <li>backup status and log protection/backup management events from unauthorised changes;</li>
+                <li>procedure for contact, calculation, maintenance application and coordinated reconstruction.</li>
             </ul>
-            <p>Не е необходимо да се събира всяко поле от всяка система. Изборът на telemetry трябва да е пропорционален на риска, полезен за конкретни detection use cases и съобразен с поверителността, достъпа и retention правилата.</p>
+            <p>It is not necessary to collect each field from each system. The selection of telemetry must be proportionate to the risk useful for specific detection use cases and consistent with confidentiality, access and retention rules.</p>
 
-            <h2>Какво да попитате SOC доставчик?</h2>
+            <h2>Ask SOC supplier what?</h2>
             <ul>
-                <li>Кои конкретни ransomware сценарии и telemetry източници са включени в обхвата?</li>
-                <li>Как се отличават масова легитимна file activity и подозрително поведение?</li>
-                <li>Какви са сроковете и каналите за critical escalation извън работно време?</li>
-                <li>Кой може да задейства endpoint/network isolation и как се одобрява това?</li>
-                <li>Как доставчикът проверява gaps в лог ingest и непокрити системи?</li>
-                <li>Как се свързва SOC процесът с backup, IR, legal, management и external response екипите?</li>
-                <li>Какви отчети и exercises проверяват дали откритият сигнал води до приложимо действие?</li>
+                <li>Which specific ransomware scenarios and telemetry sources are covered?</li>
+                <li>How are mass legitimate file activity distinguished and suspicious behavior?</li>
+                <li>What are the deadlines and channels for critical calculation outside working hours?</li>
+                <li>Who can activate endpoint/network isolation and how is this approved?</li>
+                <li>How does the supplier check gaps in log singlest and uncovered systems?</li>
+                <li>How does the SOC process connect with backup, IR, legal, management and external response teams?</li>
+                <li>What reports and exercises check whether the detected signal leads to an applicable action?</li>
             </ul>
 
-            <h2>Често задавани въпроси</h2>
-            <h3>Може ли SOC да открие ransomware преди криптирането?</h3>
-            <p>Понякога могат да се видят ранни сигнали от identity, endpoint, network или backup системи преди видимото криптиране. Това зависи от конкретното поведение, telemetry покритието и правилата; не може да се гарантира ранно откриване във всеки случай.</p>
-            <h3>EDR достатъчен ли е за ransomware detection?</h3>
-            <p>EDR може да предоставя важни endpoint сигнали, но самостоятелната му ефективност зависи от конфигурацията, покритието, лицензирането и процеса за преглед и response. Корелацията с identity, network, cloud и backup данни може да добави контекст.</p>
-            <h3>Може ли аларма за масово преименуване да значи ransomware?</h3>
-            <p>Това е повод за проверка, не окончателна диагноза. Легитимна миграция или batch задача също може да промени множество файлове; SOC проверява контекста, източника и съпътстващите сигнали.</p>
-            <h3>SOC гарантира ли спиране на ransomware?</h3>
-            <p>Не. SOC може да подобри видимостта и да подпомогне по-бърза ескалация и реакция, но не елиминира риска и не гарантира, че всеки инцидент ще бъде открит или спрян преди въздействие.</p>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Can SOC detect ransomware before encryption?</h3>
+            <p>Sometimes early signals from identity, endpoint, network or backup systems can be seen before visible encryption. This depends on specific behaviour, telemetry coverage and rules; early detection cannot be guaranteed in any case.</p>
+            <h3>Is EDR enough for ransomware detection?</h3>
+            <p>EDR may provide important endpoint signals but its self-efficiency depends on configuration, coverage, licensing and review process and response. The correlation with identity, network, cloud and backup data can add context.</p>
+            <h3>Could a mass renaming alarm mean ransomware?</h3>
+            <p>This is a cause for verification, not a definitive diagnosis. Legitimate migration or batch task can also change multiple files; SOC checks the context, source and accompanying signals.</p>
+            <h3>Does SOC guarantee stopping ransomware?</h3>
+            <p>No. SOC can improve visibility and help to accelerate escalation and reaction, but does not eliminate risk and does not ensure that any incident will be detected or stopped before impact.</p>
 
-            <h2>Свързани ресурси</h2>
+            <h2>Related resources</h2>
             <ul class="blog-related">
-                <li><a href="/en/blog/what-is-ransomware">Какво е ransomware? Криптиране, изнудване и риск за бизнеса</a></li>
-                <li><a href="/en/blog/how-ransomware-works">Как работи ransomware? Етапи на една атака</a></li>
-                <li><a href="/en/blog/edr-vs-ransomware">EDR срещу ransomware: възможности и ограничения</a></li>
-                <li><a href="/en/blog/soc-vs-ransomware">SOC срещу ransomware: роля и отговорности</a></li>
-                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: координирани действия и ескалация</a></li>
-                <li><a href="/en/blog/soc-and-nis2">SOC и NIS2: как мониторингът може да подпомогне изискванията</a></li>
-                <li><a href="/en/blog/what-does-soc-monitor">Какво наблюдава SOC? Системи, логове и сигнали</a></li>
-                <li><a href="/en/blog/how-soc-monitoring-works">Как работи SOC мониторингът?</a></li>
-                <li><a href="/en/blog/what-is-soc">Какво е SOC и как помага на бизнеса?</a></li>
-                <li><a href="/en/services/ransomware-protection">Ransomware превенция и устойчивост</a></li>
-                <li><a href="/en/services/backup-disaster-recovery">Backup и Disaster Recovery</a></li>
-                <li><a href="/en/services/incident-response">Incident Response услуги</a></li>
-                <li><a href="/en/services/soc-monitoring">SOC мониторинг 24/7/365 от DefComs</a></li>
+                <li><a href="/en/blog/what-is-ransomware">What is ransomware? Encryption, extortion and risk to business</a></li>
+                <li><a href="/en/blog/how-ransomware-works">How does ransomware work? Stages of an attack</a></li>
+                <li><a href="/en/blog/edr-vs-ransomware">EDR versus ransomware: opportunities and limitations</a></li>
+                <li><a href="/en/blog/soc-vs-ransomware">SOC against ransomware: role and responsibilities</a></li>
+                <li><a href="/en/blog/ransomware-incident-response">Ransomware incident response: coordinated actions and escalation</a></li>
+                <li><a href="/en/blog/soc-and-nis2">SOC and NIS2: how monitoring can help requirements</a></li>
+                <li><a href="/en/blog/what-does-soc-monitor">What's SOC watching? Systems, logs and signals</a></li>
+                <li><a href="/en/blog/how-soc-monitoring-works">How does SOC monitor work?</a></li>
+                <li><a href="/en/blog/what-is-soc">What is SOC and how does it help business?</a></li>
+                <li><a href="/en/services/ransomware-protection">Ransomware prevention and sustainability</a></li>
+                <li><a href="/en/services/backup-disaster-recovery">Backup and Disaster Recovery</a></li>
+                <li><a href="/en/services/incident-response">Incident Response Services</a></li>
+                <li><a href="/en/services/soc-monitoring">SOC monitoring 24/7/365 by DefComs</a></li>
             </ul>
 
-            <h2>Официални източници</h2>
+            <h2>Official sources</h2>
             <ul class="blog-source-list">
                 <li><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener noreferrer">CISA et al. — #StopRansomware Guide: prevention, detection and response checklist</a></li>
                 <li><a href="https://attack.mitre.org/techniques/T1486/" target="_blank" rel="noopener noreferrer">MITRE ATT&amp;CK T1486 — Data Encrypted for Impact, detection strategy and mitigations</a></li>
-                <li><a href="https://doi.org/10.6028/NIST.SP.800-61r3" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 (април 2025 г.) — incident response в контекста на управлението на риска</a></li>
+                <li><a href="https://doi.org/10.6028/NIST.SP.800-61r3" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 3 (April 2025) </a></li>
             </ul>
 
             <aside class="blog-cta">
-                <h2>Подготвени ли са сигналите и ескалациите ви за ransomware инцидент?</h2>
-                <p>Проверете endpoint, identity, network и backup видимостта, контактите за дежурство и предварително одобрените действия за containment.</p>
-                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC мониторинг 24/7/365</a>
-                <a class="btn btn-secondary" href="/en/services/incident-response">Incident Response услуги</a>
+                <h2>Are your signals and escalations prepared for a ransomware incident?</h2>
+                <p>Check endpoint, identity, network and backup visibility, duty contacts and pre-approved maintenance actions.</p>
+                <a class="btn btn-primary" href="/en/services/soc-monitoring">SOC monitoring 24/7/365</a>
+                <a class="btn btn-secondary" href="/en/services/incident-response">Incident Response Services</a>
             </aside>
         </article>
     </main>

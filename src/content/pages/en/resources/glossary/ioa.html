@@ -2,38 +2,46 @@
 lastmod: 2026-10-21
 changefreq: monthly
 priority: 0.7
-title: IOA — определение | Речник по киберсигурност | DefComs
-description: IOA е модел на поведение, насочено към цел, който показва атака в ход — по-устойчив от единичен IOC.
+title: "IOA "
+description: "IOA is a model of behaviour aimed at a target that shows an attack
+  in progress "
 robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 ogType: article
 image: https://defcoms.eu/images/Logos/DefComs-logo.svg
-ogTitle: IOA — Речник по киберсигурност | DefComs
+ogTitle: "IOA "
 card:
   list: glossary
   order: 18
   title: IOA (Indicator of Attack)
-  text: <strong>Дефиниция:</strong> Модел на поведение, насочено към цел, който показва атака в ход — по-устойчив от единичен IOC.
-  cta: Пълна дефиниция за IOA →
+  text: "<strong>Definition:</strong> A pattern of behavior aimed at a target that
+    shows an attack in motion "
+  cta: Full definition of IOA →
 term:
   name: IOA (Indicator of Attack)
   short: IOA
-  badge: Данни
-  subtitle: "Индикатор за атака: гледате поведението и намерението, не само статичната следа."
-  definition: IOA (Indicator of Attack) е описание на поредица от действия или поведения (например злоупотреба с законен инструмент за отдалечено изпълнение след фишинг), които показват, че е в ход насочена атака — независимо от конкретните IOC като адреси и хешове.
-  importance: IOA са по-устойчиви от IOC, защото нападателите сменят индикаторите, но техниките остават сходни. Поведенческият фокус позволява откриване и на нови, непознати атаки, чиито IOC все още не са известни.
-  how: IOA се дефинират чрез съчетание от събития в контекст (кой какво прави, в каква последователност) и се вграждат в правилата за откриване на EDR/SIEM или в лова на заплахи.
-  example: Правилото „процес от браузъра стартира PowerShell, който декодира и изпълнява код в паметта“ хваща атаката по поведение, дори хешовете и адресите да са нови.
+  badge: Data
+  subtitle: "Attack indicator: watch the behavior and intent, not just the static trail."
+  definition: IOA (Indicator of Attack) is a description of a series of actions or
+    behaviors (e.g. abuse of a legal tool for remote execution after phishing),
+    which indicate that a targeted attack is underway . . . regardless of the
+    specific IOC as addresses and hash.
+  importance: IOA is more resistant than IOC because attackers change indicators,
+    but techniques remain similar. Behavioural focus allows the detection of
+    new, unknown attacks whose IOC are not yet known.
+  how: IIA is defined by a combination of events in context (who does, in what
+    order) and is embedded in EDR/SIEM detection rules or in threat hunting.
+  example: "The rule "
   risks:
-    - Прекалено широките IOA дават фалшиви тревоги и натоварват екипа.
-    - Изискват качествена телеметрия и поддръжка, за да останат точни.
+    - Too wide the IOA give false alarms and burden the team.
+    - They require quality telemetry and maintenance to remain accurate.
   practices:
-    - Базирайте IOA на техники от MITRE ATT&amp;CK и на реалното поведение у вас.
-    - Тествайте и настройвайте правилата постепенно, за да сведете шума до минимум.
-    - Комбинирайте IOA с IOC и CTI за пълна картина.
+    - Based IOA on techniques by MITRE ATT&amp;CK and your real behavior.
+    - Test and adjust the rules gradually to minimize noise.
+    - Combine IOA with IOC and CTI for full picture.
   related:
     - text: Threat hunting
       href: /blog/threat-hunting
-    - text: Защита на крайни точки (EDR/XDR)
+    - text: Endpoint Protection (EDR/XDR)
       href: /services/edr-xdr
   sources:
     - text: MITRE ATT&amp;CK
