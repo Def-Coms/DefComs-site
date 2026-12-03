@@ -38,18 +38,19 @@ export function faqSchema(items: { q: string; a: string }[]) {
 }
 
 // JSON-LD (Service, WebPage, BreadcrumbList, FAQPage) derived from the service record
-export function serviceMeta(s: Service, id: string, title: string) {
+export function serviceMeta(s: Service, id: string, title: string, locale: 'bg' | 'en' = 'bg') {
   const url = `https://defcoms.eu/${id}`;
+  const isBg = locale === 'bg';
   const name = plain(s.short ?? s.name);
   const svcName = s.schemaName ? plain(s.schemaName) : name;
   const faq = s.sections.filter((b) => b.type === 'faq').flatMap((b) => b.items ?? []);
   const graph: Record<string, unknown>[] = [
     { '@type': 'Organization', '@id': 'https://defcoms.eu/#organization', name: 'DefComs', url: 'https://defcoms.eu/' },
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, inLanguage: 'bg', isPartOf: { '@id': 'https://defcoms.eu/#website' }, breadcrumb: { '@id': `${url}#breadcrumb` }, publisher: { '@id': 'https://defcoms.eu/#organization' } },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, inLanguage: isBg ? 'bg' : 'en', isPartOf: { '@id': 'https://defcoms.eu/#website' }, breadcrumb: { '@id': `${url}#breadcrumb` }, publisher: { '@id': 'https://defcoms.eu/#organization' } },
     { '@type': 'Service', '@id': `${url}#service`, name: svcName, ...(s.serviceType ? { serviceType: s.serviceType } : {}), url, provider: { '@id': 'https://defcoms.eu/#organization' }, areaServed: { '@type': 'Country', name: 'Bulgaria' }, ...(s.summary ? { description: s.summary } : {}) },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Начало', item: 'https://defcoms.eu/' },
-      { '@type': 'ListItem', position: 2, name: 'Услуги', item: 'https://defcoms.eu/services' },
+      { '@type': 'ListItem', position: 1, name: isBg ? 'Начало' : 'Home', item: `https://defcoms.eu/${locale}` },
+      { '@type': 'ListItem', position: 2, name: isBg ? 'Услуги' : 'Services', item: `https://defcoms.eu/${locale}/services` },
       { '@type': 'ListItem', position: 3, name, item: url },
     ] },
   ];

@@ -75,3 +75,66 @@ export const resources: Record<string, ResourceList> = {
     ],
   },
 };
+
+export const resourcesEn: Record<string, ResourceList> = {
+  guides: {
+    id: 'guides',
+    title: 'Practical Cybersecurity Guides',
+    description: 'Detailed technical guidance and practical steps for protecting networks, cloud environments and regulatory compliance.',
+    breadcrumb: 'Guides',
+    cards: [
+      {
+        title: 'NIS2 Readiness Guide',
+        description: 'A step-by-step plan for technical and organizational readiness under Article 21 of the NIS2 directive.',
+        href: '/en/blog/nis2-requirements',
+        buttonText: 'Read the guide →',
+      },
+      {
+        title: 'How Does SOC Monitoring Work?',
+        description: 'From signal ingestion and triage to coordinated incident response with EDR and SIEM.',
+        href: '/en/blog/how-soc-monitoring-works',
+        buttonText: 'Read the guide →',
+      },
+      {
+        title: 'Implementing a Zero Trust Architecture',
+        description: 'A phased plan for integrating Zero Trust principles per NIST SP 800-207 in a corporate environment.',
+        href: '/en/blog/zero-trust-implementation',
+        buttonText: 'Read the guide →',
+      },
+    ],
+  },
+  whitepapers: {
+    id: 'whitepapers',
+    title: 'Strategic Whitepapers & Analyses',
+    description: 'In-depth technical and regulatory analyses for security leaders (CISO), IT directors and managers.',
+    breadcrumb: 'Whitepapers',
+    cards: [
+      {
+        title: 'Implementing Zero Trust in Bulgarian Enterprises',
+        description: 'A practical guide to moving from perimeter defense to a Zero Trust architecture per NIST SP 800-207.',
+        href: '/en/blog/zero-trust-architecture',
+        buttonText: 'Read the analysis →',
+      },
+      {
+        title: 'DORA and ICT Provider Resilience',
+        description: 'A detailed audit of third-party management requirements and penetration testing (TLPT) for the financial sector.',
+        href: '/en/blog/dora-penetration-testing',
+        buttonText: 'Read the analysis →',
+      },
+    ],
+  },
+  reports: {
+    id: 'reports',
+    title: 'Cybersecurity Reports & Studies',
+    description: 'Official annual analyses, threat research and readiness surveys of Bulgarian companies.',
+    breadcrumb: 'Reports & Studies',
+    cards: [
+      {
+        title: 'State of Cybersecurity in Bulgarian Business 2026',
+        description: 'A detailed report on NIS2/DORA readiness, EDR adoption and the challenges facing SOC teams in Bulgaria.',
+        href: '/en/resources/reports/state-of-cybersecurity-bulgaria-2026',
+        buttonText: 'View the full report →',
+      },
+    ],
+  },
+};

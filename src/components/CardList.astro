@@ -2,21 +2,29 @@
 import { getCollection } from 'astro:content';
 import { cityCardText } from '../lib/city';
 
-const { list, group } = Astro.props;
-const all = await getCollection('pages', ({ data }) => !data.draft && !!data.card);
+interface Props {
+  list: string;
+  group?: string;
+  locale?: 'bg' | 'en';
+}
+
+const { list, group, locale = 'bg' } = Astro.props;
+const isBg = locale === 'bg';
+const all = await getCollection('pages', ({ data }) => !data.draft && data.locale === locale && !!data.card);
 const cards = all
-  .flatMap(({ id, data }) => [data.card].flat().map((c) => data.city && c.list === 'cities' ? { ...c, title: data.city.name, text: cityCardText(data.city) } : data.term && c.list === 'glossary' ? { ...c, badge: data.term.badge } : c).map((card) => ({ id, card })))
-  .filter(({ card }) => card.list === list && (!group || card.group === group))
-  .sort((a, b) => a.card.order - b.card.order);
+  .flatMap(({ id, data }) => [data.card].flat().map((c: any) => data.city && c.list === 'cities' ? { ...c, title: data.city.name, text: cityCardText(data.city, locale) } : data.term && c.list === 'glossary' ? { ...c, badge: data.term.badge } : c).map((card: any) => ({ id, card })))
+  .filter(({ card }: any) => card.list === list && (!group || card.group === group))
+  .sort((a: any, b: any) => a.card.order - b.card.order);
 const articleStyle = 'border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 24px; background: var(--background-card);';
+const detailsLabel = isBg ? 'Виж подробности' : 'View details';
 ---
-{cards.map(({ id, card: c }) => {
+{cards.map(({ id, card: c }: any) => {
   const href = '/' + id;
   if (list === 'services' || list === 'compliance') return (
     <article style={articleStyle}>
       <h3 set:html={c.title} />
       <p set:html={c.text} />
-      <a href={href} class="btn btn-primary">{c.cta ?? 'Виж подробности'}</a>
+      <a href={href} class="btn btn-primary">{c.cta ?? detailsLabel}</a>
     </article>
   );
   if (list === 'glossary') return (

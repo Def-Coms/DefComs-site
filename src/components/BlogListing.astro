@@ -13,8 +13,8 @@ const showingText = isBg ? 'Показани' : 'Showing';
 const ofText = isBg ? 'от' : 'of';
 const articlesText = isBg ? 'статии' : 'articles';
 
-const posts = (await getCollection('pages', ({ data }) => !data.draft && data.locale === locale && !!blogCard(data)))
-  .sort((a, b) => +blogCard(b.data).date - +blogCard(a.data).date || blogCard(a.data).order - blogCard(b.data).order);
+const posts = (await getCollection('pages', ({ data }) => !data.draft && data.locale === locale && !!blogCard(data, locale)))
+  .sort((a, b) => +blogCard(b.data, locale).date - +blogCard(a.data, locale).date || blogCard(a.data, locale).order - blogCard(b.data, locale).order);
 ---
 {posts.length === 0 ? (
   <p class="blog-results-count">{noPostsText}</p>
@@ -22,7 +22,7 @@ const posts = (await getCollection('pages', ({ data }) => !data.draft && data.lo
   <>
     <p class="blog-results-count">{showingText} <span id="blogShownCount">0</span> {ofText} <span id="blogTotalCount">{posts.length}</span> {articlesText}</p>
     {posts.map(({ id, data }) => {
-      const b = blogCard(data);
+      const b = blogCard(data, locale);
       const href = '/' + id;
       return (
         <article class="blog-listing-card">

@@ -2,109 +2,197 @@
 import { getCollection } from 'astro:content';
 import { inCity, faq } from '../lib/city';
 
-const { city: c, id } = Astro.props;
-const w = inCity(c);
+interface Props {
+  city: any;
+  id: string;
+  locale?: 'bg' | 'en';
+}
+
+const { city: c, id, locale = 'bg' } = Astro.props;
+const isBg = locale === 'bg';
+const w = inCity(c, locale);
 const all = await getCollection('pages');
-const others = c.others.map((slug) => ({ slug, name: all.find((e) => e.id === `bulgaria/${slug}`)?.data.city?.name ?? slug }));
-const services = [
+const others = c.others.map((slug: string) => ({ slug, name: all.find((e) => e.id === `${locale}/bulgaria/${slug}`)?.data.city?.name ?? slug }));
+const services = isBg ? [
   ['soc-monitoring', 'SOC мониторинг 24/7'], ['noc-services', 'NOC управление'], ['penetration-testing', 'Penetration Testing'],
   ['incident-response', 'Incident Response'], ['edr-xdr', 'EDR/XDR'], ['ransomware-protection', 'Ransomware защита'],
   ['backup-disaster-recovery', 'Backup и Disaster Recovery'], ['corporate-training', 'Корпоративни обучения'],
+] : [
+  ['soc-monitoring', 'SOC monitoring 24/7'], ['noc-services', 'NOC management'], ['penetration-testing', 'Penetration Testing'],
+  ['incident-response', 'Incident Response'], ['edr-xdr', 'EDR/XDR'], ['ransomware-protection', 'Ransomware protection'],
+  ['backup-disaster-recovery', 'Backup & Disaster Recovery'], ['corporate-training', 'Corporate training'],
 ];
-const why = [
-  ['Денонощно наблюдение', 'Анализатори следят логове, крайни устройства и мрежи непрекъснато, включително през почивните дни и празниците.'],
-  ['Регулаторна готовност', `Помагаме на организации ${w} да отговорят на изискванията на NIS2, DORA, GDPR и ISO 27001 с практически стъпки, а не само с документи.`],
-  ['Говорим на български', 'Отчети, обучения и комуникация при инцидент на ваш език, съобразени с българското законодателство и практика.'],
-  ['Прозрачни срокове', 'Договаряме SLA, ескалационни канали и отговорни лица предварително, за да знаете какво се случва при всеки инцидент.'],
-];
-const steps = [
-  ['1. Безплатна първична консултация по имейл', `Разбираме бизнеса ви ${w}, критичните системи и текущите мерки.`],
-  ['2. Оценка на риска и пропуските', 'Преглед на мрежа, облак, устройства и процеси спрямо NIS2/DORA и добри практики.'],
-  ['3. План и внедряване', 'Приоритизирани мерки, включване на SOC/NOC мониторинг, EDR, резервни копия и политики.'],
-  ['4. Непрекъсната работа и обучение', 'Мониторинг 24/7, редовни отчети, тестове за проникване и обучение на служителите.'],
-];
+const t = isBg ? {
+  crumbs: 'Навигационна пътека',
+  home: 'Начало',
+  coverage: 'Покритие в България',
+  h1: `Киберсигурност за бизнеса ${w}`,
+  cta1: 'Заявете консултация',
+  cta2: 'NIS2 и DORA самооценка',
+  alt: `Киберсигурност ${w}`,
+  stat1: 'SOC и NOC мониторинг',
+  stat2a: 'Дистанционно', stat2b: 'обслужване',
+  stat3: 'готовност за съответствие',
+  stat4: 'екип и поддръжка на български',
+  risksKicker: 'Рискове по сектори',
+  risksH2: `Най-важните киберрискове за фирмите ${w}`,
+  risksP: `Типичните сектори ${w} са изложени на различни заплахи. Ето на какво обръщаме внимание при оценката:`,
+  servicesKicker: 'Услуги',
+  servicesH2: `Какво предлагаме на организациите ${w}`,
+  servicesP: 'Услугите се доставят дистанционно с еднакво качество във всяко населено място в България, а при нужда организираме работа на място по предварителна заявка. Свържете се на <a href="mailto:info@defcoms.eu">info@defcoms.eu</a> или <a href="tel:+359886088668">+359 886 088 668</a>.',
+  whyKicker: 'Защо DefComs',
+  whyH2: `Защо фирмите ${w} избират DefComs`,
+  whyP: `Киберсигурността не зависи от адреса на офиса, а от навременното откриване и реакция. Затова работим като дистанционен екип за сигурност на вашата организация ${w}, с ясни отговорности, отчети и срокове.`,
+  why: [
+    ['Денонощно наблюдение', 'Анализатори следят логове, крайни устройства и мрежи непрекъснато, включително през почивните дни и празниците.'],
+    ['Регулаторна готовност', `Помагаме на организации ${w} да отговорят на изискванията на NIS2, DORA, GDPR и ISO 27001 с практически стъпки, а не само с документи.`],
+    ['Говорим на български', 'Отчети, обучения и комуникация при инцидент на ваш език, съобразени с българското законодателство и практика.'],
+    ['Прозрачни срокове', 'Договаряме SLA, ескалационни канали и отговорни лица предварително, за да знаете какво се случва при всеки инцидент.'],
+  ],
+  howKicker: 'Как работим',
+  howH2: 'От първа среща до работеща защита',
+  steps: [
+    ['1. Безплатна първична консултация по имейл', `Разбираме бизнеса ви ${w}, критичните системи и текущите мерки.`],
+    ['2. Оценка на риска и пропуските', 'Преглед на мрежа, облак, устройства и процеси спрямо NIS2/DORA и добри практики.'],
+    ['3. План и внедряване', 'Приоритизирани мерки, включване на SOC/NOC мониторинг, EDR, резервни копия и политики.'],
+    ['4. Непрекъсната работа и обучение', 'Мониторинг 24/7, редовни отчети, тестове за проникване и обучение на служителите.'],
+  ],
+  ctaH2: `Готови ли сте да защитите бизнеса си ${w}?`,
+  ctaP: 'Разкажете ни за вашата организация и ще ви предложим конкретни стъпки и оферта без ангажимент.',
+  ctaBtn1: 'Свържете се с нас',
+  ctaBtn2: 'Безплатна NIS2/DORA самооценка',
+  faqKicker: 'Често задавани въпроси',
+  faqH2: `Въпроси за киберсигурността ${w}`,
+  others: 'Други градове:',
+  allCities: 'Всички градове',
+} : {
+  crumbs: 'Breadcrumb',
+  home: 'Home',
+  coverage: 'Bulgaria coverage',
+  h1: `Cybersecurity for business ${w}`,
+  cta1: 'Request a consultation',
+  cta2: 'NIS2 & DORA self-assessment',
+  alt: `Cybersecurity ${w}`,
+  stat1: 'SOC & NOC monitoring',
+  stat2a: 'Remote', stat2b: 'service',
+  stat3: 'compliance readiness',
+  stat4: 'team & Bulgarian-language support',
+  risksKicker: 'Sector risks',
+  risksH2: `The most important cyber risks for businesses ${w}`,
+  risksP: `Typical sectors ${w} face various threats. Here is what we focus on during the assessment:`,
+  servicesKicker: 'Services',
+  servicesH2: `What we offer organizations ${w}`,
+  servicesP: 'Services are delivered remotely with the same quality in every populated area of Bulgaria, and on-site work can be arranged by prior request. Contact us at <a href="mailto:info@defcoms.eu">info@defcoms.eu</a> or <a href="tel:+359886088668">+359 886 088 668</a>.',
+  whyKicker: 'Why DefComs',
+  whyH2: `Why businesses ${w} choose DefComs`,
+  whyP: `Cybersecurity does not depend on the office address, but on timely detection and response. That is why we work as your organization's remote security team ${w}, with clear responsibilities, reports and deadlines.`,
+  why: [
+    ['Around-the-clock monitoring', 'Analysts monitor logs, endpoints and networks continuously, including weekends and holidays.'],
+    ['Regulatory readiness', `We help organizations ${w} meet the requirements of NIS2, DORA, GDPR and ISO 27001 with practical steps, not just documents.`],
+    ['We speak Bulgarian', 'Reports, training and incident communication in your language, aligned with Bulgarian legislation and practice.'],
+    ['Transparent deadlines', 'We agree SLAs, escalation channels and responsible parties in advance, so you know what happens at every incident.'],
+  ],
+  howKicker: 'How we work',
+  howH2: 'From first meeting to working protection',
+  steps: [
+    ['1. Free initial consultation by email', `We learn about your business ${w}, critical systems and current measures.`],
+    ['2. Risk and gap assessment', 'Review of network, cloud, devices and processes against NIS2/DORA and best practices.'],
+    ['3. Plan and implementation', 'Prioritized measures, enabling SOC/NOC monitoring, EDR, backups and policies.'],
+    ['4. Continuous operation and training', '24/7 monitoring, regular reports, penetration tests and staff training.'],
+  ],
+  ctaH2: `Ready to protect your business ${w}?`,
+  ctaP: 'Tell us about your organization and we will propose concrete steps and an offer with no obligation.',
+  ctaBtn1: 'Contact us',
+  ctaBtn2: 'Free NIS2/DORA self-assessment',
+  faqKicker: 'Frequently asked questions',
+  faqH2: `Cybersecurity questions ${w}`,
+  others: 'Other cities:',
+  allCities: 'All cities',
+};
+const why = t.why;
+const steps = t.steps;
 const img = '/images/PR_image/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0__%D0%A9%D0%B8%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81.webp';
 ---
 <div class="cyber-grid-bg"></div>
 <main>
-  <nav class="breadcrumbs" aria-label="Навигационна пътека"><div class="container"><a href="/">Начало</a> › <a href="/bulgaria">Покритие в България</a> › {c.name}</div></nav>
+  <nav class="breadcrumbs" aria-label={t.crumbs}><div class="container"><a href={`/${locale}`}>{t.home}</a> › <a href={`/${locale}/bulgaria`}>{t.coverage}</a> › {c.name}</div></nav>
   <section class="service-landing-hero">
     <div class="container service-landing-grid">
       <div>
         <p class="service-landing-kicker">{c.region}</p>
-        <h1>Киберсигурност за бизнеса {w}</h1>
+        <h1>{t.h1}</h1>
         <p class="service-landing-lead" set:html={c.lead} />
         <div class="service-landing-actions">
-          <a href="/#contact" class="btn btn-primary">Заявете консултация</a>
-          <a href="/wizard" class="btn btn-secondary">NIS2 и DORA самооценка</a>
+          <a href="/#contact" class="btn btn-primary">{t.cta1}</a>
+          <a href={`/${locale}/wizard`} class="btn btn-secondary">{t.cta2}</a>
         </div>
       </div>
       <div class="service-landing-visual city-visual">
-        <img src={img} alt={`Киберсигурност ${w}`} width="640" height="320" />
+        <img src={img} alt={t.alt} width="640" height="320" />
         <div class="city-stats">
-          <div class="city-stat"><strong>24/7/365</strong><span>SOC и NOC мониторинг</span></div>
-          <div class="city-stat"><strong>Дистанционно</strong><span>обслужване</span></div>
-          <div class="city-stat"><strong>NIS2 · DORA</strong><span>готовност за съответствие</span></div>
-          <div class="city-stat"><strong>BG</strong><span>екип и поддръжка на български</span></div>
+          <div class="city-stat"><strong>24/7/365</strong><span>{t.stat1}</span></div>
+          <div class="city-stat"><strong>{isBg ? 'Дистанционно' : 'Remote'}</strong><span>{isBg ? 'обслужване' : 'service'}</span></div>
+          <div class="city-stat"><strong>NIS2 · DORA</strong><span>{t.stat3}</span></div>
+          <div class="city-stat"><strong>BG</strong><span>{t.stat4}</span></div>
         </div>
       </div>
     </div>
   </section>
   <section class="service-landing-section">
     <div class="container">
-      <p class="service-landing-kicker">Рискове по сектори</p>
-      <h2>Най-важните киберрискове за фирмите {w}</h2>
-      <p>Типичните сектори {w} са изложени на различни заплахи. Ето на какво обръщаме внимание при оценката:</p>
+      <p class="service-landing-kicker">{t.risksKicker}</p>
+      <h2>{t.risksH2}</h2>
+      <p>{t.risksP}</p>
       <ul class="service-landing-list">
-        {c.risks.map((r) => <li><strong>{r.title}:</strong> <Fragment set:html={r.text} /></li>)}
+        {c.risks.map((r: any) => <li><strong>{r.title}:</strong> <Fragment set:html={r.text} /></li>)}
       </ul>
     </div>
   </section>
   <section class="service-landing-section alt">
     <div class="container">
-      <p class="service-landing-kicker">Услуги</p>
-      <h2>Какво предлагаме на организациите {w}</h2>
+      <p class="service-landing-kicker">{t.servicesKicker}</p>
+      <h2>{t.servicesH2}</h2>
       <ul class="service-landing-list">
-        {services.map(([slug, label]) => <li><a href={`/services/${slug}`}>{label}</a></li>)}
+        {services.map(([slug, label]: [string, string]) => <li><a href={`/${locale}/services/${slug}`}>{label}</a></li>)}
       </ul>
-      <p>Услугите се доставят дистанционно с еднакво качество във всяко населено място в България, а при нужда организираме работа на място по предварителна заявка. Свържете се на <a href="mailto:info@defcoms.eu">info@defcoms.eu</a> или <a href="tel:+359886088668">+359 886 088 668</a>.</p>
+      <p set:html={t.servicesP} />
     </div>
   </section>
   <section class="service-landing-section alt">
     <div class="container">
-      <p class="service-landing-kicker">Защо DefComs</p>
-      <h2>Защо фирмите {w} избират DefComs</h2>
-      <p>Киберсигурността не зависи от адреса на офиса, а от навременното откриване и реакция. Затова работим като дистанционен екип за сигурност на вашата организация {w}, с ясни отговорности, отчети и срокове.</p>
+      <p class="service-landing-kicker">{t.whyKicker}</p>
+      <h2>{t.whyH2}</h2>
+      <p>{t.whyP}</p>
       <div class="city-cards">
-        {why.map(([h, t]) => <div class="city-card"><h3>{h}</h3><p>{t}</p></div>)}
+        {why.map(([h, tx]: [string, string]) => <div class="city-card"><h3>{h}</h3><p>{tx}</p></div>)}
       </div>
     </div>
   </section>
   <section class="service-landing-section">
     <div class="container">
-      <p class="service-landing-kicker">Как работим</p>
-      <h2>От първа среща до работеща защита</h2>
+      <p class="service-landing-kicker">{t.howKicker}</p>
+      <h2>{t.howH2}</h2>
       <ul class="service-landing-list">
-        {steps.map(([h, t]) => <li><strong>{h}:</strong> {t}</li>)}
+        {steps.map(([h, tx]: [string, string]) => <li><strong>{h}:</strong> {tx}</li>)}
       </ul>
     </div>
   </section>
   <section class="service-landing-section alt city-cta">
     <div class="container">
-      <h2>Готови ли сте да защитите бизнеса си {w}?</h2>
-      <p>Разкажете ни за вашата организация и ще ви предложим конкретни стъпки и оферта без ангажимент.</p>
+      <h2>{t.ctaH2}</h2>
+      <p>{t.ctaP}</p>
       <div class="service-landing-actions">
-        <a href="/#contact" class="btn btn-primary">Свържете се с нас</a>
-        <a href="/wizard" class="btn btn-secondary">Безплатна NIS2/DORA самооценка</a>
+        <a href="/#contact" class="btn btn-primary">{t.ctaBtn1}</a>
+        <a href={`/${locale}/wizard`} class="btn btn-secondary">{t.ctaBtn2}</a>
       </div>
     </div>
   </section>
   <section class="service-landing-section">
     <div class="container">
-      <p class="service-landing-kicker">Често задавани въпроси</p>
-      <h2>Въпроси за киберсигурността {w}</h2>
-      {faq(c).map(([q, a]) => <details class="faq-item"><summary>{q}</summary><p>{a}</p></details>)}
-      <p style="margin-top:var(--space-xl);">Други градове: {others.map((o) => <><a href={`/bulgaria/${o.slug}`}>{o.name}</a> · </>)}<a href="/bulgaria">Всички градове</a></p>
+      <p class="service-landing-kicker">{t.faqKicker}</p>
+      <h2>{t.faqH2}</h2>
+      {faq(c, locale).map(([q, a]: [string, string]) => <details class="faq-item"><summary>{q}</summary><p>{a}</p></details>)}
+      <p style="margin-top:var(--space-xl);">{t.others} {others.map((o: any) => <><a href={`/${locale}/bulgaria/${o.slug}`}>{o.name}</a> · </>)}<a href={`/${locale}/bulgaria`}>{t.allCities}</a></p>
     </div>
   </section>
 </main>

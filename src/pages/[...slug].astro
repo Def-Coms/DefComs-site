@@ -27,25 +27,27 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const locale = entry.data.locale ?? 'bg';
 let data = entry.data;
 if (entry.data.framework) {
-  data = { ...frameworkMeta(entry.data.framework, entry.id, entry.data.title, entry.data.description), ...entry.data };
+  data = { ...frameworkMeta(entry.data.framework, entry.id, entry.data.title, entry.data.description, locale), ...entry.data };
 } else if (entry.data.service) {
   if (entry.data.service.layout === 'soc') {
     if (!entry.data.schema) throw new Error(`Missing schema for ${entry.id}`);
     const faq = entry.data.service.sections.filter((section) => section.type === 'faq').flatMap((section) => section.items);
     data = { ...entry.data, schema: [...entry.data.schema, ...(faq.length ? [{ '@context': 'https://schema.org', ...faqSchema(faq) }] : [])] };
   } else {
-    data = { ...serviceMeta(entry.data.service, entry.id, entry.data.title), ...entry.data };
+    data = { ...serviceMeta(entry.data.service, entry.id, entry.data.title, locale), ...entry.data };
   }
 } else if (entry.data.term) {
-  data = { ...termMeta(entry.data.term, entry.id, entry.data.description), ...entry.data };
+  data = { ...termMeta(entry.data.term, entry.id, entry.data.description, locale), ...entry.data };
 } else if (entry.data.author) {
   const authorName = entry.data.author.name;
   const allPages = await getCollection('pages', ({ data: d }) => !d.draft);
   const autoArticles = allPages
     .filter((p) => {
       if (p.id === entry.id) return false;
+      if ((p.data.locale ?? 'bg') !== locale) return false;
       const d = p.data;
       let name;
       if (d.article?.author?.name) name = d.article.author.name;
@@ -60,19 +62,18 @@ if (entry.data.framework) {
     })
     .map((p) => {
       const d = p.data;
-      let cats = d.article?.categories ?? d.blog?.categories ?? ['Блог'];
+      let cats = d.article?.categories ?? d.blog?.categories ?? [locale === 'en' ? 'Blog' : 'Блог'];
       let title = (d.article?.title ?? d.blog?.title ?? d.title).replace(/\s*\|\s*DefComs$/, '');
-      return { category: cats[0] ?? 'Блог', title, href: '/' + p.id };
+      return { category: cats[0] ?? (locale === 'en' ? 'Blog' : 'Блог'), title, href: '/' + p.id };
     });
   const articles = autoArticles.length ? autoArticles : entry.data.author.articles;
   data = { ...entry.data, author: { ...entry.data.author, articles } };
   data = { ...data, schema: entry.data.schema ?? [authorSchema(entry.data.author)] };
 } else if (entry.data.city) {
-  const generated = cityMeta(entry.data.city, entry.id);
+  const generated = cityMeta(entry.data.city, entry.id, locale);
   data = { ...generated, ...entry.data, title: entry.data.title || generated.title, description: entry.data.description || generated.description };
 }
 
-const locale = entry.data.locale ?? 'bg';
 const path = entry.id === 'index' || entry.id.endsWith('/index')
   ? `/${locale}`
   : `/${entry.id}`;
@@ -91,18 +92,18 @@ const wizardProps = (id: string) => {
 };
 ---
 <Page page={data} path={path}>
-  {entry.data.framework ? <FrameworkPage framework={entry.data.framework} /> : entry.data.service ? <ServicePage service={entry.data.service} /> : entry.data.term ? <GlossaryTerm term={entry.data.term} /> : entry.data.author ? <AuthorPage author={data.author ?? entry.data.author} />   : entry.data.city ? <CityPage city={entry.data.city} id={entry.id} /> : certParts.length > 1 ? certParts.map((part, i) => i % 2 === 0
+  {entry.data.framework ? <FrameworkPage framework={entry.data.framework} locale={locale} /> : entry.data.service ? <ServicePage service={entry.data.service} locale={locale} /> : entry.data.term ? <GlossaryTerm term={entry.data.term} locale={locale} /> : entry.data.author ? <AuthorPage author={data.author ?? entry.data.author} locale={locale} />   : entry.data.city ? <CityPage city={entry.data.city} id={entry.id} locale={locale} /> : certParts.length > 1 ? certParts.map((part, i) => i % 2 === 0
     ? <Fragment set:html={part} />
-    : <CertificateGrid />
+    : <CertificateGrid locale={locale} />
   ) : wizardParts.length > 1 ? wizardParts.map((part, i) => i % 2 === 0
     ? <Fragment set:html={part} />
     : <WizardPage {...wizardProps(entry.id)} />
   ) : resourcesParts.length > 1 ? resourcesParts.map((part, i) => i % 2 === 0
     ? <Fragment set:html={part} />
-    : <ResourceList list={part} />
+    : <ResourceList list={part} locale={locale} />
   ) : parts.length > 1 ? parts.map((part, i) => i % 2 === 0
     ? <Fragment set:html={part} />
-    : <CardList list={part.split(':')[0]} group={part.split(':')[1]} />
+    : <CardList list={part.split(':')[0]} group={part.split(':')[1]} locale={locale} />
   ) : entry.data.blog ? (
     <BlogArticle page={entry.data} title={entry.data.title.replace(/\s*\|\s*DefComs$/, '')}>
       <Fragment set:html={before} />

@@ -4,16 +4,25 @@ import CertificateGrid from './CertificateGrid.astro';
 
 interface Props {
   author: NonNullable<CollectionEntry<'pages'>['data']['author']>;
+  locale?: 'bg' | 'en';
 }
 
-const { author } = Astro.props;
+const { author, locale = 'bg' } = Astro.props;
+const isBg = locale === 'bg';
 const full = author.variant === 'full';
+const t = isBg ? {
+  kicker: 'Автор', about: 'За автора', certs: 'Сертификати', certsP: 'Притежавани професионални сертификати от OPSWAT:',
+  articles: 'Статии от автора', readMore: 'Прочети статията →',
+} : {
+  kicker: 'Author', about: 'About the author', certs: 'Certificates', certsP: 'Professional certificates held from OPSWAT:',
+  articles: 'Articles by the author', readMore: 'Read the article →',
+};
 ---
 <main>
   <section class="service-landing-hero">
     <div class="container service-landing-grid" style={full ? 'grid-template-columns: 1fr;' : undefined}>
       <div>
-        <p class="service-landing-kicker">Автор</p>
+        <p class="service-landing-kicker">{t.kicker}</p>
         <h1>{author.name}</h1>
         <p class="service-landing-lead" set:html={author.lead} />
       </div>
@@ -24,7 +33,7 @@ const full = author.variant === 'full';
   </section>
   <section class="service-landing-section">
     <div class="container">
-      <h2>За автора</h2>
+      <h2>{t.about}</h2>
       <p set:html={author.bio} />
       <p set:html={author.expertiseIntro} />
       <ul>{author.expertise.map((item) => <li set:html={item} />)}</ul>
@@ -32,20 +41,20 @@ const full = author.variant === 'full';
   </section>
   {full && <section class="service-landing-section">
     <div class="container">
-      <h2>Сертификати</h2>
-      <p>Притежавани професионални сертификати от OPSWAT:</p>
-      <CertificateGrid />
+      <h2>{t.certs}</h2>
+      <p>{t.certsP}</p>
+      <CertificateGrid locale={locale} />
     </div>
   </section>}
   <section class="service-landing-section">
     <div class="container">
-      <h2>Статии от автора</h2>
+      <h2>{t.articles}</h2>
       <div class="articles-grid">
         {author.articles.map((article) => <article class:list={['article-card', { show: full }]}>
           <div class="article-content">
             <span class="article-category" set:html={article.category} />
             <h3 set:html={article.title} />
-            <a href={article.href} class="read-more">Прочети статията →</a>
+            <a href={article.href} class="read-more">{t.readMore}</a>
           </div>
         </article>)}
       </div>

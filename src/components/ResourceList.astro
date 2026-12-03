@@ -1,12 +1,13 @@
 ---
-import { resources } from '../data/resources';
+import { resources, resourcesEn } from '../data/resources';
 
 interface Props {
   list: string;
+  locale?: 'bg' | 'en';
 }
 
-const { list } = Astro.props;
-const resourceList = resources[list];
+const { list, locale = 'bg' } = Astro.props;
+const resourceList = (locale === 'en' ? resourcesEn : resources)[list];
 ---
 <div class="resource-grid">
   {resourceList.cards.map((card) => (

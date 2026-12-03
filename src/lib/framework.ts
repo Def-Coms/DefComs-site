@@ -10,15 +10,16 @@ export interface Framework {
   cards: { title: string; text: string }[];
 }
 
-export function frameworkMeta(f: Framework, id: string, title: string, description: string) {
+export function frameworkMeta(f: Framework, id: string, title: string, description: string, locale: 'bg' | 'en' = 'bg') {
   const url = `https://defcoms.eu/${id}`;
+  const isBg = locale === 'bg';
   return {
     bodyClass: 'service-landing',
     headExtra: FRAMEWORK_CSS.replace('300px', `${f.cardMin ?? 300}px`),
     schema: [{
       '@context': 'https://schema.org',
       '@graph': [
-        { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'bg-BG', isPartOf: { '@id': 'https://defcoms.eu/#website' }, publisher: { '@id': 'https://defcoms.eu/#organization' }, about: { '@id': 'https://defcoms.eu/#organization' } },
+        { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: isBg ? 'bg-BG' : 'en', isPartOf: { '@id': 'https://defcoms.eu/#website' }, publisher: { '@id': 'https://defcoms.eu/#organization' }, about: { '@id': 'https://defcoms.eu/#organization' } },
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'DefComs', item: 'https://defcoms.eu/' },
           { '@type': 'ListItem', position: 2, name: title.split(' | ')[0], item: url },

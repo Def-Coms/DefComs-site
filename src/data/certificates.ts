@@ -35,3 +35,14 @@ export const certificates = [
     description: 'Защита на остарели (legacy) системи в критичната инфраструктура.',
   },
 ];
+
+export const certificatesEn = certificates.map((c, i) => ({
+  ...c,
+  description: [
+    'Protection of removable media and data transfer across air-gap (Purdue Model).',
+    'Techniques and best practices for securing and ensuring compliance of endpoints.',
+    'Protection of data at rest in critical networks and storage systems.',
+    'Protection of web traffic and the risks of network access.',
+    'Protection of legacy systems in critical infrastructure.',
+  ][i],
+}));

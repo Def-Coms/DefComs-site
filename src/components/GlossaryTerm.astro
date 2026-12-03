@@ -3,14 +3,29 @@ import type { CollectionEntry } from 'astro:content';
 
 interface Props {
   term: NonNullable<CollectionEntry<'pages'>['data']['term']>;
+  locale?: 'bg' | 'en';
 }
 
-const { term } = Astro.props;
+const { term, locale = 'bg' } = Astro.props;
+const isBg = locale === 'bg';
+const t = isBg ? {
+  crumbAria: 'Навигационна пътека', home: 'Начало', glossary: 'Речник',
+  definition: 'Дефиниция', importance: 'Защо е важно', how: 'Как работи', example: 'Пример',
+  risks: 'Рискове', practices: 'Добри практики', related: 'Свързани ресурси', sources: 'Официални източници',
+  cta1: 'Безплатна консултация по имейл', cta2: 'Към целия речник',
+  note: `Публикуван и последно актуализиран: ${term.updated}. Материалът е с образователна цел и не представлява правен или технически съвет за конкретния ви случай.`,
+} : {
+  crumbAria: 'Breadcrumb', home: 'Home', glossary: 'Glossary',
+  definition: 'Definition', importance: 'Why it matters', how: 'How it works', example: 'Example',
+  risks: 'Risks', practices: 'Best practices', related: 'Related resources', sources: 'Official sources',
+  cta1: 'Free email consultation', cta2: 'Back to the glossary',
+  note: `Published and last updated: ${term.updated}. This material is for educational purposes and does not constitute legal or technical advice for your specific case.`,
+};
 ---
 <main>
   <section class="hero-section">
     <div class="container hero-container">
-      <p class="breadcrumb-nav"><a href="/">Начало</a> / <a href="/resources/glossary">Речник</a> / {term.short}</p>
+      <p class="breadcrumb-nav"><a href={`/${locale}`}>{t.home}</a> / <a href={`/${locale}/resources/glossary`}>{t.glossary}</a> / {term.short}</p>
       <span class="badge">{term.badge}</span>
       <h1>{term.name}</h1>
       <p class="hero-subtitle" set:html={term.subtitle} />
@@ -19,28 +34,28 @@ const { term } = Astro.props;
   <section class="section">
     <div class="container">
       <article class="card term-card">
-        <h2>Дефиниция</h2>
+        <h2>{t.definition}</h2>
         <p set:html={term.definition} />
-        <h2>Защо е важно</h2>
+        <h2>{t.importance}</h2>
         <p set:html={term.importance} />
-        <h2>Как работи</h2>
+        <h2>{t.how}</h2>
         <p set:html={term.how} />
-        <h2>Пример</h2>
+        <h2>{t.example}</h2>
         <p set:html={term.example} />
-        <h2>Рискове</h2>
+        <h2>{t.risks}</h2>
         <ul>{term.risks.map((item) => <li set:html={item} />)}</ul>
-        <h2>Добри практики</h2>
+        <h2>{t.practices}</h2>
         <ul>{term.practices.map((item) => <li set:html={item} />)}</ul>
-        <h2>Свързани ресурси</h2>
+        <h2>{t.related}</h2>
         <ul>{term.related.map((link) => <li><a href={link.href} rel={link.external ? 'noopener' : undefined} target={link.external ? '_blank' : undefined} set:html={link.text} /></li>)}</ul>
-        <h2>Официални източници</h2>
+        <h2>{t.sources}</h2>
         <ul>{term.sources.map((link) => <li><a href={link.href} rel={link.external ? 'noopener' : undefined} target={link.external ? '_blank' : undefined} set:html={link.text} /></li>)}</ul>
       </article>
       <div class="hero-actions">
-        <a href="/contact" class="btn btn-primary">Безплатна консултация по имейл</a>
-        <a href="/resources/glossary" class="btn btn-secondary">Към целия речник</a>
+        <a href={`/${locale}/contact`} class="btn btn-primary">{t.cta1}</a>
+        <a href={`/${locale}/resources/glossary`} class="btn btn-secondary">{t.cta2}</a>
       </div>
-      <p><em>Публикуван и последно актуализиран: {term.updated}. Материалът е с образователна цел и не представлява правен или технически съвет за конкретния ви случай.</em></p>
+      <p><em>{t.note}</em></p>
     </div>
   </section>
 </main>

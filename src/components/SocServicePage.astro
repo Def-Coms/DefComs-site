@@ -4,14 +4,16 @@ import type { CollectionEntry } from 'astro:content';
 type SocService = Extract<NonNullable<CollectionEntry<'pages'>['data']['service']>, { layout: 'soc' }>;
 interface Props {
   service: SocService;
+  locale?: 'bg' | 'en';
 }
 
-const { service: s } = Astro.props;
+const { service: s, locale = 'bg' } = Astro.props;
+const isBg = locale === 'bg';
 ---
 <main class="soc-page">
-  <nav class="soc-breadcrumbs" aria-label="Навигационна пътека">
-    <a href="/">Начало</a><span aria-hidden="true">›</span>
-    <a href={s.breadcrumbServicesHref}>Услуги</a><span aria-hidden="true">›</span>
+  <nav class="soc-breadcrumbs" aria-label={isBg ? 'Навигационна пътека' : 'Breadcrumb'}>
+    <a href={`/${locale}`}>{isBg ? 'Начало' : 'Home'}</a><span aria-hidden="true">›</span>
+    <a href={s.breadcrumbServicesHref}>{isBg ? 'Услуги' : 'Services'}</a><span aria-hidden="true">›</span>
     <span aria-current="page" set:html={s.breadcrumbName} />
   </nav>
   <header>

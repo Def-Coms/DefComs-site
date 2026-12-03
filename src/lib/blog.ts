@@ -1,5 +1,5 @@
 // Archive card for a page: explicit `blog` frontmatter, or derived from a Markdown `article`.
-export function blogCard(data: any) {
+export function blogCard(data: any, locale: 'bg' | 'en' = 'bg') {
   if (data.blog) return data.blog;
   const a = data.article;
   if (!a) return undefined;
@@ -14,6 +14,6 @@ export function blogCard(data: any) {
     imageWidth: 1200,
     imageHeight: 675,
     ariaLabel: undefined,
-    cta: 'Прочетете ръководството →',
+    cta: locale === 'en' ? 'Read the guide →' : 'Прочетете ръководството →',
   };
 }
