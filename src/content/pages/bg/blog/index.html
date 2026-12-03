@@ -147,6 +147,7 @@ headExtra: |-
           .blog-listing-content a { color: var(--secondary-cyan); font-weight: 700; margin-top: auto; }
           .blog-listing-meta { color: var(--text-secondary); font-size: var(--font-size-sm); }
           .blog-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+          .blog-listing > .blog-filters, .blog-listing > .blog-results-count { grid-column: 1 / -1; margin-top: 0; }
           .blog-filter-btn { border: 1px solid var(--border-color); background: var(--background-card); color: var(--text-secondary); padding: 8px 14px; border-radius: 999px; font: inherit; font-size: var(--font-size-sm); cursor: pointer; }
           .blog-filter-btn.active { color: #050811; background: var(--secondary-cyan); border-color: var(--secondary-cyan); }
           .blog-results-count { color: var(--text-secondary); font-size: var(--font-size-sm); margin-top: 16px; }
@@ -164,10 +165,6 @@ listing: blog
             <nav aria-label="Навигационна пътека"><a href="/">Начало</a> › <span aria-current="page">Блог</span></nav>
             <h1>Практически ръководства по киберсигурност</h1>
             <p class="blog-index-intro">Материали за управление на киберриска, защитата на свързани производствени среди, регулации и устойчивост на бизнеса. Съдържанието се допълва и актуализира от екипа на DefComs.</p>
-            <div class="blog-filters" id="blogFilters" role="group" aria-label="Филтър по категория">
-                <button class="blog-filter-btn active" type="button" data-cat="" aria-pressed="true">Всички</button>
-            </div>
-            <p class="blog-results-count">Показани <span id="blogShownCount">0</span> от <span id="blogTotalCount">0</span> статии</p>
             <section class="blog-listing" aria-label="Статии">
 <!--@listing-->
 </section>

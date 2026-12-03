@@ -15,11 +15,23 @@ const articlesText = isBg ? 'статии' : 'articles';
 
 const posts = (await getCollection('pages', ({ data }) => !data.draft && data.locale === locale && !!blogCard(data, locale)))
   .sort((a, b) => +blogCard(b.data, locale).date - +blogCard(a.data, locale).date || blogCard(a.data, locale).order - blogCard(b.data, locale).order);
+
+const stripHtml = (s: string) => s.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+const cats = [...new Set(posts.map(({ data }) => stripHtml(blogCard(data, locale).categories?.[0] || 'Other')))]
+  .sort((a, b) => a.localeCompare(b, 'bg'));
+const filtersLabel = isBg ? 'Филтър по категория' : 'Category filter';
+const allLabel = allCategories;
 ---
 {posts.length === 0 ? (
   <p class="blog-results-count">{noPostsText}</p>
 ) : (
   <>
+    <div class="blog-filters" id="blogFilters" role="group" aria-label={filtersLabel} data-ssr>
+      <button class="blog-filter-btn active" type="button" data-cat="" aria-pressed="true">{allLabel}</button>
+      {cats.map((cat) => (
+        <button class="blog-filter-btn" type="button" data-cat={cat} aria-pressed="false">{cat}</button>
+      ))}
+    </div>
     <p class="blog-results-count">{showingText} <span id="blogShownCount">0</span> {ofText} <span id="blogTotalCount">{posts.length}</span> {articlesText}</p>
     {posts.map(({ id, data }) => {
       const b = blogCard(data, locale);

@@ -108,6 +108,18 @@ const cybersecurityKnowledgeBase = {
         ]
     },
     
+    // ShieldAcademy – Екосистема за обучение по киберсигурност
+    academy: {
+        keywords: ['shield academy', 'shieldacademy', 'академия', 'екосистема', 'екосистемата', 'фишинг симулац', 'scа-', 'корпоративно обучение', 'обучение по киберсигурност', 'учебни модули', 'курсове', 'обучение на служители'],
+        answers: [
+            "ShieldAcademy е екосистемата за корпоративно обучение по киберсигурност на DefComs – платформа за вътрешно обучение на служителите по киберхигиена, разпознаване на фишинг и реакции при инциденти.",
+            "Платформата включва 148 учебни модула в четири нива – начало, средно, напреднало (разработка, сигурност, устройства) и управленско ниво, с модулни пътища по отдели, които се публикуват постепенно.",
+            "Всеки модул завършва с тест; при успешен резултат се издава сертификат с уникален код SCA-XXXX-XXXX-XXXX, който е публично проверяем и може да се споделя в LinkedIn и Facebook.",
+            "ShieldAcademy включва и фишинг симулации – HTML кампании с уникални токени за всеки получател, проследяване на отваряния, кликове и докладвани имейли, с админ метрики и отчети.",
+            "Организациите получават пълна изолация на данните, управление на хора и отдели, CSV/Excel импорт, седмични отчети и експорти (CSV, Excel, HTML, PDF). За демо и оферта посетете страницата ShieldAcademy или се свържете с нас."
+        ]
+    },
+
     // Phishing Related Questions
     phishing: {
         keywords: ['phishing', 'фишинг', 'spear phishing', 'social engineering', 'email security', 'мошенничество', 'измами'],
@@ -577,6 +589,619 @@ const cybersecurityKnowledgeBase = {
     }
 };
 
+// English Knowledge Base – mirrors the Bulgarian one, used on /en/ pages
+const cybersecurityKnowledgeBaseEn = {
+    // ShieldAcademy – Cybersecurity Training Ecosystem
+    academy: {
+        keywords: ['shield academy', 'shieldacademy', 'academy', 'ecosystem', 'training ecosystem', 'phishing simulation', 'cybersecurity training', 'corporate training', 'employee training', 'learning modules', 'courses', 'sca-'],
+        answers: [
+            "ShieldAcademy is DefComs' corporate cybersecurity training ecosystem – a platform for internal employee training on cyber hygiene, phishing recognition and incident response.",
+            "The platform includes 148 learning modules across four levels – beginner, intermediate, advanced (development / security / devices) and management – with module paths per department, published progressively.",
+            "Each module ends with a test; on success a certificate with a unique code SCA-XXXX-XXXX-XXXX is issued, publicly verifiable and shareable on LinkedIn and Facebook.",
+            "ShieldAcademy also includes phishing simulations – HTML campaigns with unique tokens per recipient, tracking of opens, clicks and reported emails, with admin metrics and reports.",
+            "Organizations get full data isolation, people and department management, CSV/Excel import, weekly reports and exports (CSV, Excel, HTML, PDF). For a demo and offer, visit the ShieldAcademy page or contact us."
+        ]
+    },
+
+    // NIS2 Related Questions
+    nis2: {
+        keywords: ['nis2', 'directive', 'network and information systems', 'cyber directive', 'essential entities', 'important entities', 'eu directive'],
+        answers: [
+            "NIS2 (Network and Information Systems Security Directive) is a European cybersecurity directive covering medium and large organizations in critical sectors such as energy, transport, healthcare, finance and more. It requires stricter risk management and incident reporting.",
+            "NIS2 requires cyber risk management and staged incident reporting with defined deadlines. Applicable obligations depend on scope and national legislation; the directive does not establish a general compliance certificate.",
+            "Organizations with more than 50 employees or turnover above EUR 10 million fall under NIS2. Critical sectors include energy, transport, banking, healthcare, digital infrastructure and others.",
+            "NIS2 expands the scope of the original NIS directive by adding more sectors and stricter requirements for risk management and incident reporting.",
+            "Under NIS2, incident reporting is staged: early warning within 24 hours, incident notification within 72 hours, and a final report within one month of the initial notification.",
+            "Penalties for NIS2 violations can reach EUR 10 million or 2% of global turnover, whichever is higher."
+        ]
+    },
+
+    // DORA Related Questions
+    dora: {
+        keywords: ['dora', 'digital operational resilience', 'financial sector', 'operational resilience', 'financial entities', 'tlpt', 'financial institutions'],
+        answers: [
+            "DORA (Digital Operational Resilience Act) is an EU regulation on digital operational resilience for the financial sector. It requires financial institutions to maintain a high level of cybersecurity.",
+            "DORA covers banks, insurance companies, investment firms and their critical ICT providers. It requires regular testing, risk management and incident reporting.",
+            "The main DORA requirements include: ICT risk management, incident reporting, system testing (including TLPT – threat-led penetration testing) and third-party supervision.",
+            "TLPT (Threat-Led Penetration Testing) is a resilience test that DORA requires for certain financial entities when designated by competent authorities; applicability depends on the specific case.",
+            "DORA (Regulation (EU) 2022/2554) applies directly in all Member States from 17 January 2025.",
+            "The DORA regulation is directly applicable in all EU Member States without the need for national transposition."
+        ]
+    },
+
+    // GDPR Related Questions
+    gdpr: {
+        keywords: ['gdpr', 'personal data', 'data protection', 'data protection regulation', 'privacy', 'data subject', 'right to be forgotten'],
+        answers: [
+            "GDPR (General Data Protection Regulation) is a European regulation on personal data protection. It requires organizations to protect EU citizens' personal data and comply with strict processing rules.",
+            "The main GDPR principles include: lawfulness, transparency, data minimization, accuracy, storage limitation, integrity and confidentiality.",
+            "Organizations violating GDPR can be fined up to 4% of their global turnover or EUR 20 million, whichever is higher.",
+            "GDPR requires appointing a DPO (Data Protection Officer) for organizations that process large volumes of personal data or sensitive information.",
+            "Data subject rights under GDPR include: access to data, rectification, erasure ('the right to be forgotten'), restriction of processing and portability.",
+            "GDPR applies to all organizations processing personal data of EU citizens, regardless of where the organization is located."
+        ]
+    },
+
+    // SOC Monitoring Related Questions
+    soc: {
+        keywords: ['soc', 'security operations center', 'monitoring', '24/7', 'detection', 'incidents', 'security monitoring', 'siem'],
+        answers: [
+            "A SOC (Security Operations Center) is a security operations center providing 24/7/365 monitoring, detection and response to cyber threats in real time.",
+            "SOC monitoring includes: continuous system observation, automated threat detection, incident analysis and rapid response to attacks.",
+            "The benefits of SOC monitoring are: early attack detection, reduced response time, proactive protection and compliance with regulatory requirements.",
+            "A SOC team typically includes: security analysts, security engineers, incident managers and threat intelligence specialists.",
+            "Core SOC tools include: SIEM systems, IDS/IPS, endpoint detection, threat intelligence platforms and automated playbooks.",
+            "The mean time to detect attacks (MTTD) in organizations with a SOC is significantly lower than in those without one."
+        ]
+    },
+
+    // Penetration Testing Related Questions
+    pentest: {
+        keywords: ['pentest', 'penetration testing', 'pen test', 'security audit', 'vulnerability', 'security testing', 'ethical hacking'],
+        answers: [
+            "Penetration testing is a simulated cyberattack against your systems to identify vulnerabilities before real hackers do.",
+            "Penetration tests include: vulnerability scanning, exploitation of discovered issues, social engineering and physical testing.",
+            "It is recommended to conduct penetration testing at least once a year or after significant system changes.",
+            "Types of penetration testing include: black box (no prior information), grey box (partial information) and white box (full information).",
+            "Penetration testing helps compliance with regulatory requirements such as PCI DSS, ISO 27001 and GDPR.",
+            "After penetration testing you receive a detailed report with discovered vulnerabilities, risk levels and remediation recommendations."
+        ]
+    },
+
+    // ISO 27001 Related Questions
+    iso: {
+        keywords: ['iso', 'iso 27001', 'iso 27002', 'iso 27005', 'iso 27017', 'iso 27018', 'iso 27701', 'certification', 'isms', 'information security management'],
+        answers: [
+            "ISO/IEC 27001 is an international standard for information security management systems (ISMS). It provides a framework for protecting information.",
+            "ISO 27001 certification demonstrates commitment to security, regulatory compliance and increases customer trust.",
+            "The certification process includes: gap analysis, implementation of controls, internal audit and a certification audit by an accredited body.",
+            "ISO 27002 contains a code of practice for the controls used when implementing ISO 27001.",
+            "ISO 27005 provides guidance on information security risk management, a key element of ISO 27001.",
+            "The ISO 27001 certificate is valid for 3 years, with annual surveillance audits required to maintain validity.",
+            "ISO/IEC 27017 adds security practices for cloud services – it extends ISO 27001/27002 for cloud service provision and use.",
+            "ISO/IEC 27701 is an extension for personal data management (PII) on top of ISO 27001/27002 and supports GDPR compliance."
+        ]
+    },
+
+    // Ransomware Related Questions
+    ransomware: {
+        keywords: ['ransomware', 'ransom', 'encrypt', 'encryption', 'malware', 'crypto virus', 'data encryption attack'],
+        answers: [
+            "Ransomware is malicious software that encrypts the victim's files and demands a ransom for their recovery.",
+            "Protection against ransomware includes: regular backups, updated software, employee training and reliable security solutions.",
+            "If you are a ransomware victim, do not pay the ransom, consult cybersecurity experts and notify the relevant authorities.",
+            "The main ransomware attack vectors include: phishing emails, RDP vulnerabilities, malvertising and compromised websites.",
+            "Ransomware-as-a-Service (RaaS) is a model where hackers rent ransomware software for a percentage of the ransom.",
+            "Double extortion ransomware not only encrypts data but also threatens to publish it if the ransom is not paid."
+        ]
+    },
+
+    // Cloud Security Related Questions
+    cloud: {
+        keywords: ['cloud', 'aws', 'azure', 'gcp', 'cloud security', 'saas', 'paas', 'iaas', 'cloud services'],
+        answers: [
+            "Cloud security covers protection of data, applications and infrastructure in cloud environments such as AWS, Azure and GCP.",
+            "The main cloud security risks include: misconfigurations, unauthorized access, data leakage and API vulnerabilities.",
+            "The shared responsibility model defines who is responsible for what in the cloud environment – the provider or the customer.",
+            "Good cloud security practices include: encryption, identity management, network segmentation and regular security assessments.",
+            "CSPM (Cloud Security Posture Management) tools help detect and remediate misconfigurations in cloud infrastructure.",
+            "Zero Trust architecture is especially important in cloud environments where the perimeter is undefined."
+        ]
+    },
+
+    // DDoS Related Questions
+    ddos: {
+        keywords: ['ddos', 'distributed denial of service', 'dos', 'denial of service', 'flood attack', 'network attack'],
+        answers: [
+            "DDoS (Distributed Denial of Service) is an attack that overloads systems with traffic from multiple compromised devices.",
+            "Types of DDoS attacks include: volumetric attacks, protocol attacks and application-layer attacks.",
+            "DDoS protection includes: traffic filtering, rate limiting, CDN and specialized DDoS mitigation services.",
+            "A botnet is a network of compromised devices used to carry out DDoS attacks.",
+            "DDoS attacks can be used for ransomware or as a diversion for other attacks.",
+            "IoT devices are often used in botnets due to their weak security."
+        ]
+    },
+
+    // Incident Response Related Questions
+    incident: {
+        keywords: ['incident response', 'incident handling', 'security incident', 'breach response', 'cyber incident', 'forensics', 'csirt'],
+        answers: [
+            "Incident response is the process of dealing with cyber incidents, including preparation, detection, containment, eradication, recovery and post-analysis.",
+            "A CSIRT (Computer Security Incident Response Team) is a team specialized in handling cyber incidents.",
+            "The main incident response stages include: preparation, identification, containment, eradication, recovery and lessons learned.",
+            "The incident response plan should be regularly tested through tabletop exercises and simulations.",
+            "RTO (Recovery Time Objective) and RPO (Recovery Point Objective) are key metrics for incident response planning.",
+            "Legal and regulatory incident reporting requirements should be included in the incident response plan."
+        ]
+    },
+
+    // Network Security Related Questions
+    network: {
+        keywords: ['network security', 'firewall', 'vpn', 'network protection', 'segmentation', 'ids', 'ips', 'network'],
+        answers: [
+            "Network security protects network infrastructure and data from unauthorized access and attacks.",
+            "A firewall filters traffic based on predefined security rules and is the first line of defense.",
+            "VPN (Virtual Private Network) provides an encrypted connection for remote access to corporate networks.",
+            "Network segmentation divides the network into segments to limit attackers' lateral movement.",
+            "Zero Trust architecture assumes that no one should be trusted by default, regardless of location.",
+            "IDS/IPS systems detect and prevent network attacks in real time."
+        ]
+    },
+
+    // Endpoint Security Related Questions
+    endpoint: {
+        keywords: ['endpoint', 'endpoint security', 'antivirus', 'endpoint protection', 'device security', 'malware protection', 'edr'],
+        answers: [
+            "Endpoint security protects individual devices such as laptops, desktops and mobile devices from threats.",
+            "EDR (Endpoint Detection and Response) provides advanced threat detection and response capabilities on endpoints.",
+            "Antivirus is a basic layer of endpoint protection but is not sufficient against modern threats.",
+            "Mobile Device Management (MDM) helps protect and manage mobile devices in a corporate environment.",
+            "Patch management is critical for endpoint security to prevent exploitation of known vulnerabilities.",
+            "Application whitelists and blacklists help control what software can be installed on endpoints."
+        ]
+    },
+
+    // Data Encryption Related Questions
+    encryption: {
+        keywords: ['encryption', 'crypto', 'data protection', 'encryption keys', 'ssl', 'tls', 'pgp', 'cryptography'],
+        answers: [
+            "Encryption converts data into an unreadable format that can only be decrypted with the correct key.",
+            "Symmetric encryption uses the same key for encryption and decryption, while asymmetric encryption uses a key pair.",
+            "SSL/TLS encrypts communication between the browser and the server to protect data in transit.",
+            "Full disk encryption protects device data in case of loss or theft.",
+            "Key management is a critical aspect of encryption – losing keys can make data inaccessible.",
+            "End-to-end encryption is a model where content is encrypted by the sender and decrypted by the recipient; security depends on implementation and key management."
+        ]
+    },
+
+    // Security Awareness Related Questions
+    awareness: {
+        keywords: ['awareness', 'training', 'security culture', 'human factor', 'employee training', 'security education', 'security awareness'],
+        answers: [
+            "Security awareness training teaches employees to recognize and respond to cyber threats.",
+            "Human error is one of the main causes of cyber incidents, making security training critical.",
+            "Phishing simulations are an effective method for testing and improving security awareness.",
+            "A security culture should be built top-down, with commitment from senior management.",
+            "Regular training updates are important for maintaining security awareness.",
+            "Gamification can make security training more engaging and effective."
+        ]
+    },
+
+    // Vulnerability Management Related Questions
+    vulnerability: {
+        keywords: ['vulnerability', 'cve', 'patch management', 'security patch', 'vulnerability scanning', 'zero day', 'cvss'],
+        answers: [
+            "Vulnerability management is the process of identifying, assessing and remediating security weaknesses.",
+            "CVE (Common Vulnerabilities and Exposures) is a standardized system for identifying vulnerabilities.",
+            "Patch management is critical for preventing exploitation of known vulnerabilities.",
+            "Zero-day vulnerabilities are unknown to the vendor and have no available patch, making them especially dangerous.",
+            "CVSS (Common Vulnerability Scoring System) rates the severity of vulnerabilities.",
+            "Regular vulnerability scanning and penetration testing are key to effective vulnerability management."
+        ]
+    },
+
+    // Security Policies Related Questions
+    policies: {
+        keywords: ['policy', 'policies', 'security policy', 'compliance policy', 'security standards', 'governance', 'acceptable use'],
+        answers: [
+            "Security policies define the rules and procedures for information security in the organization.",
+            "An Acceptable Use Policy defines how employees may use corporate resources.",
+            "Security policies should be regularly reviewed and updated.",
+            "Policy enforcement requires not only writing them but also monitoring compliance.",
+            "A security governance framework such as COBIT helps manage security policies.",
+            "Employee acknowledgment of security policies is important for compliance."
+        ]
+    },
+
+    // Risk Assessment Related Questions
+    risk: {
+        keywords: ['risk', 'risk assessment', 'risk management', 'security risk', 'risk analysis', 'threat modeling'],
+        answers: [
+            "Risk assessment identifies and evaluates the organization's information security risks.",
+            "Risk = Threat × Vulnerability × Impact is the basic risk assessment formula.",
+            "Risk treatment options include: mitigation, transfer, acceptance and avoidance.",
+            "Quantitative risk assessment uses numerical data, while qualitative uses descriptive ratings.",
+            "Threat modeling identifies potential threats already at the system design stage.",
+            "Regular risk assessments are required by many compliance frameworks such as ISO 27001 and NIS2."
+        ]
+    },
+
+    // Mobile Security Related Questions
+    mobile: {
+        keywords: ['mobile', 'mobile security', 'app security', 'mdm', 'byod', 'mobile threat', 'mobile device'],
+        answers: [
+            "Mobile security protects mobile devices and applications from cyber threats.",
+            "MDM (Mobile Device Management) helps protect and manage mobile devices in a corporate environment.",
+            "A BYOD (Bring Your Own Device) policy allows employees to use personal devices for work.",
+            "Mobile application security includes secure coding practices, encryption and regular security testing.",
+            "Mobile device threats include: malicious apps, unprotected Wi-Fi networks, device theft and phishing.",
+            "App stores have security review processes, but malicious apps still slip through."
+        ]
+    },
+
+    // Compliance Related Questions
+    compliance: {
+        keywords: ['compliance', 'regulatory', 'audit', 'compliance framework', 'legal requirements', 'regulation'],
+        answers: [
+            "Compliance means adhering to laws, regulations and industry standards for information security.",
+            "Common compliance frameworks include: GDPR, PCI DSS, HIPAA, SOX and ISO 27001.",
+            "A compliance audit verifies whether the organization meets the requirements of a specific framework.",
+            "Compliance management software helps track and report compliance status.",
+            "Compliance is not a one-time event but a continuous process.",
+            "Non-compliance can lead to fines, legal action and reputational damage."
+        ]
+    },
+
+    // Zero Trust Architecture
+    zero_trust: {
+        keywords: ['zero trust', 'zero-trust', 'least privilege', 'micro-segmentation', 'never trust', 'ztn'],
+        answers: [
+            "Zero Trust (the 'never trust, always verify' model) assumes that neither users nor devices should be trusted by default – every access attempt is verified, whether it comes from outside or inside the network.",
+            "The main Zero Trust principles are: least privilege, continuous authentication (MFA), micro-segmentation and evaluation of every access based on context.",
+            "Zero Trust is built on three pillars – identity, devices and network – with strong access management and continuous behavior monitoring.",
+            "DefComs helps with phased Zero Trust architecture implementation – from identity and access assessment to segmentation and monitoring.",
+            "Zero Trust is not a product but a strategy; it is suitable for small and medium businesses too, applied step by step to the most critical resources."
+        ]
+    },
+
+    // EDR / XDR
+    edr_xdr: {
+        keywords: ['edr', 'xdr', 'edr/xdr', 'endpoint detection and response', 'extended detection', 'edr vs xdr', 'edr vs antivirus', 'edr services'],
+        answers: [
+            "EDR (Endpoint Detection and Response) monitors and protects individual endpoints – laptops, desktops and servers – collecting telemetry and responding to threats at the endpoint itself.",
+            "XDR (Extended Detection and Response) aggregates and correlates data from more sources – endpoints, network, cloud and email – for a fuller picture and fewer false positives.",
+            "The difference between EDR and XDR is scope: EDR focuses on endpoints, while XDR extends detection and correlation across the whole environment.",
+            "Unlike classic antivirus, EDR/XDR add behavioral analysis, incident investigation and manual or automated intervention.",
+            "DefComs offers EDR/XDR endpoint protection and monitoring with threat detection and rapid response, integrated with SOC services."
+        ]
+    },
+
+    // Backup & Disaster Recovery
+    backup_dr: {
+        keywords: ['backup', 'backups', 'disaster recovery', 'rto', 'rpo', '3-2-1', 'data recovery', 'backup strategy'],
+        answers: [
+            "Backup and Disaster Recovery combine regular backups with a tested plan for restoring operations after an incident (outage, ransomware, data deletion).",
+            "The '3-2-1' practice means at least 3 copies of data, on 2 different media types and 1 copy off-site (or offline/immutable).",
+            "Key metrics are RTO (Recovery Time Objective) – how quickly systems must work again, and RPO (Recovery Point Objective) – the maximum amount of data that may be lost.",
+            "Against ransomware it is important that copies are isolated or immutable and that recovery is tested regularly – an untested backup is a risk similar to having none.",
+            "DefComs helps build a 3-2-1 strategy, protected copies, RTO/RPO definition and tested recovery."
+        ]
+    },
+
+    // Supply Chain Security
+    supply_chain: {
+        keywords: ['supply chain', 'third party', 'third-party', 'vendor risk', 'suppliers', 'supply chain security', 'supplier risk'],
+        answers: [
+            "Supply Chain Security is the management of cyber risk coming from suppliers, partners and software/services embedded in your systems.",
+            "Supply chain attacks exploit trust between organizations – one compromised supplier can affect many of its customers.",
+            "Measures include: supplier assessment, contracts with security requirements, monitoring and plans for incidents affecting third parties.",
+            "NIS2 and DORA provide for risk management towards suppliers and third parties; scope and obligations depend on applicable legislation.",
+            "DefComs offers assessment and management of cyber risk across the supply chain and with third-party suppliers."
+        ]
+    },
+
+    // Threat Hunting
+    threat_hunting: {
+        keywords: ['threat hunting', 'mitre att&ck', 'ioc', 'ioa', 'proactive detection', 'threat intelligence', 'hunt'],
+        answers: [
+            "Threat hunting is proactive, hypothesis-driven searching for threats in the network that have bypassed automated detection.",
+            "Unlike reactive alarm response, hunting looks for indicators of compromise (IoC) and anomalous behavior (IoA), often using the MITRE ATT&CK model and threat intelligence.",
+            "Hunting requires good data sources (logs, EDR, network traffic) and an experienced team able to formulate and test hypotheses.",
+            "DefComs integrates threat hunting as part of SOC services to reduce the time an attacker remains undetected."
+        ]
+    },
+
+    // OWASP
+    owasp: {
+        keywords: ['owasp', 'top 10', 'web application security', 'injection', 'broken access control', 'sqli', 'xss', 'asvs'],
+        answers: [
+            "OWASP (Open Worldwide Application Security Project) is a community that publishes free guides and standards for software and web application security.",
+            "OWASP Top 10 is a list of the most critical web application risks – for example injection, broken access control, XSS and unvalidated input.",
+            "OWASP also provides ASVS (Application Security Verification Standard) for security verification, and SAMM for measuring maturity in development.",
+            "Regular penetration tests and code reviews against OWASP help discover and fix vulnerabilities in web applications and APIs."
+        ]
+    },
+
+    // PCI DSS
+    pci_dss: {
+        keywords: ['pci dss', 'pci', 'cardholder', 'card data', 'payment card', 'card payments'],
+        answers: [
+            "PCI DSS (Payment Card Industry Data Security Standard) is a standard for protecting cardholder data when processing, storing and transmitting payments.",
+            "It applies to any organization that accepts or processes cards, regardless of size; requirements are tiered by transaction volume.",
+            "Key PCI DSS measures include: network segmentation, data encryption, access control, logging and monitoring, vulnerability management and regular testing.",
+            "For PCI DSS penetration testing, the perimeter and the cardholder data environment (CDE) are in scope; details are agreed in advance."
+        ]
+    },
+
+    // NIST CSF
+    nist_csf: {
+        keywords: ['nist csf', 'nist', 'cybersecurity framework', 'csf', 'nist 800'],
+        answers: [
+            "NIST CSF (Cybersecurity Framework) is a cyber risk management framework organized around functions such as Identify, Protect, Detect, Respond and Recover.",
+            "CSF 2.0 adds the Govern function and emphasizes hierarchical governance and quantitative risk assessment.",
+            "NIST CSF is voluntary and technology-neutral; it suits organizations building a security program from scratch.",
+            "CSF can be combined with ISO 27001 and CIS Controls – CSF gives a view of risks, while the standards provide concrete controls."
+        ]
+    },
+
+    // CIS Controls
+    cis_controls: {
+        keywords: ['cis controls', 'cis benchmarks', 'implementation group', 'cis', 'csc'],
+        answers: [
+            "CIS Controls are a prioritized, practical set of cybersecurity measures developed by the Center for Internet Security (CIS).",
+            "Version 8 contains 18 control groups, ordered by importance, distributed across three implementation levels (IG1–IG3) according to the organization's maturity and risk.",
+            "CIS Controls are a convenient starting point for businesses wanting concrete, measurable steps instead of a general framework.",
+            "Many controls (e.g. asset inventory, vulnerability management, logging) also support NIS2 and ISO 27001 requirements."
+        ]
+    },
+
+    // Kubernetes & Container Security
+    kubernetes: {
+        keywords: ['kubernetes', 'k8s', 'container', 'containers', 'orchestration', 'docker', 'pod', 'helm', 'rbac', 'container security'],
+        answers: [
+            "Kubernetes is a container orchestration platform; security depends on correct configuration of access, network and workloads, not on the platform itself.",
+            "Key Kubernetes security measures: RBAC with least privilege, network policies, secrets management (no secrets in images or repositories), image scanning and restricted API server access.",
+            "Regular updates, node hardening and visibility through logs and auditing are key to protecting container environments.",
+            "DefComs helps with cloud and container security – assessments, posture management and monitoring of environments like Kubernetes and Docker."
+        ]
+    },
+
+    // Sector Solutions
+    industries: {
+        keywords: ['industries', 'sector', 'sectors', 'solutions for', 'healthcare', 'manufacturing', 'airport', 'airports', 'hotel', 'hotels', 'ict providers', 'critical infrastructure', 'food', 'energy'],
+        answers: [
+            "DefComs offers cybersecurity solutions tailored to the specific sector – financial sector, healthcare, manufacturing (Industry 4.0/5.0), airports, hotels and ICT providers.",
+            "Many of these sectors fall under NIS2 as critical or important economic entities, with corresponding obligations for measures and reporting.",
+            "For the financial sector, DORA applies – requirements for operational resilience, testing and risk management with ICT providers.",
+            "For manufacturing and OT/Industry 4.0/5.0, the focus is on IT/OT network segmentation, industrial system protection and monitoring of critical processes.",
+            "The approach is adapted to regulatory requirements, threats and the specific processes of the respective industry."
+        ]
+    },
+
+    // NIS2 & DORA Self-Assessment (web tool)
+    assessment: {
+        keywords: ['self-assessment', 'wizard', 'questionnaire', 'does it apply', 'nis2 dora assessment', 'scope check', 'candidate entity'],
+        answers: [
+            "You can use the free NIS2 & DORA self-assessment on the website (the wizard) to quickly see whether you are in scope and which requirements affect you.",
+            "The self-assessment is an informational step and does not replace a professional assessment; for an accurate result and action plan, contact the DefComs team.",
+            "The website also has a regulatory hub with directives and standards – NIS2, DORA, GDPR, ISO 27001, NIST CSF, CIS Controls, OWASP and PCI DSS."
+        ]
+    },
+
+    // Site Resources (blog, hub, checklists)
+    resources: {
+        keywords: ['hub', 'glossary', 'blog', 'articles', 'resources', 'checklist', 'whitepaper', 'guide', 'dictionary', 'spravochnik'],
+        answers: [
+            "The website has a regulatory hub with directives and standards, a blog with cybersecurity articles, and resources such as checklists, guides and whitepapers.",
+            "The glossary contains definitions of terms like SOC, SIEM, EDR, XDR, Zero Trust and ransomware on dedicated pages.",
+            "Blog articles are for educational purposes and do not constitute legal interpretation – for a specific case consult a qualified specialist."
+        ]
+    },
+
+    // Coverage and Locations in Bulgaria
+    locations: {
+        keywords: ['coverage', 'location', 'office', 'cities', 'regions', 'bulgaria', 'remote', 'on-site', 'sofia', 'plovdiv', 'varna', 'burgas', 'ruse', 'stara zagora', 'pleven', 'sliven', 'dobrich', 'shumen', 'veliko tarnovo', 'blagoevgrad', 'pernik', 'haskovo', 'yambol', 'pazardzhik', 'vratsa', 'gabrovo', 'kyustendil', 'montana', 'vidin', 'lovech', 'razgrad', 'silistra', 'targovishte', 'smolyan', 'kardzhali'],
+        answers: [
+            "DefComs serves companies in all 27 provincial capitals of Bulgaria – from Sofia to Silistra and from Vidin to Burgas – with 24/7 SOC and NOC monitoring, penetration testing and NIS2/DORA compliance.",
+            "Services are delivered remotely with the same standards in every city; on-site work can be arranged on request.",
+            "Whether you are in Sofia, Plovdiv, Varna, Burgas, Ruse, Stara Zagora or any other provincial city, the same team and the same service quality apply everywhere in the country.",
+            "You can browse the 'Bulgaria coverage' section on the website or contact us at info@defcoms.eu / +359 886 088 668."
+        ]
+    },
+
+    // About Us and the Team
+    about_team: {
+        keywords: ['about us', 'about defcoms', 'who are you', 'what is defcoms', 'company', 'firm', 'team', 'specialists', 'certificates', 'opswat', 'why defcoms', 'experience', 'who is'],
+        answers: [
+            "DefComs is a Bulgarian managed cybersecurity services provider (Managed SOC and NOC) – we protect businesses through 24/7 monitoring, penetration testing, incident response and regulatory compliance.",
+            "Our team includes Lead Cyber Security Architect Eng. Alexander Petrov, SOC Operations Manager Georgi Todorov, Lead Compliance & NIS2/DORA Advisor Elena Dimitrova and Head of Offensive Security Mikhail Georgiev.",
+            "Every team member holds the full set of 5 OPSWAT certificates: Data Transfer Security Associate (ODSA), Endpoint Compliance Associate (OECA), Secure Storage Associate (OSSA), Web Traffic Protection Associate (OWPA) and Legacy Systems Security Associate (OLSA).",
+            "The certificates are issued by OPSWAT Academy and are verifiable as digital badges in Credly: ODSA (portable media and data transfer protection across air-gap), OECA (endpoint assurance), OSSA (data-at-rest protection), OWPA (web traffic protection) and OLSA (legacy systems protection in critical infrastructure).",
+            "Our mission is to provide enterprise-grade security without the need for expensive in-house infrastructure – with next-generation technologies and experienced specialists."
+        ]
+    },
+
+    // General Security Questions
+    general: {
+        keywords: ['cybersecurity', 'security', 'protection', 'hackers', 'attacks', 'cyber'],
+        answers: [
+            "Cybersecurity is the practice of protecting systems, networks and data from cyberattacks. It includes preventive measures, detection and response.",
+            "The main threats include: phishing attacks, malware, ransomware, DDoS attacks and social engineering.",
+            "Good cybersecurity practices include: strong passwords, two-factor authentication, regular updates and employee training.",
+            "The 'defense in depth' approach uses multiple layers of security controls.",
+            "The 'security by design' principle means integrating security considerations throughout the entire system lifecycle.",
+            "Continuous monitoring and improvement are key to effective cybersecurity."
+        ]
+    },
+
+    // Contact and Services
+    contact: {
+        keywords: ['contact', 'services', 'price', 'pricing', 'consultation', 'quote', 'offer'],
+        answers: [
+            "You can reach us via the contact form on the website, at info@defcoms.eu or by phone at +359 886 088 668.",
+            "The consultation for assessing your needs is paid and depends on scope and the specific task; only the initial email consultation is free. Contact us for more information.",
+            "Our services include: 24/7 SOC monitoring, NOC management, penetration testing, incident response, EDR/XDR protection, ransomware protection, Zero Trust architecture, cloud security, backup and disaster recovery, supply chain security, phishing simulations and corporate training, as well as NIS2, DORA, GDPR and ISO 27001 compliance preparation.",
+            "For a personalized offer, please contact us with details of your needs and requirements.",
+            "The prices of our services depend on the size of the organization, project scope and specific requirements.",
+            "All services, including those performed on-site, are paid. We offer flexible pricing models – fixed price, time & materials and subscription (managed) services."
+        ]
+    },
+
+    // DefComs SOC Services
+    soc_services: {
+        keywords: ['soc services', 'managed soc', 'soc as a service', 'soc monitoring service', 'external soc'],
+        answers: [
+            "DefComs provides Managed SOC services with 24/7/365 monitoring, detection and response to cyber threats.",
+            "Our SOC services include: continuous observation, SIEM management, threat intelligence, automated response and expert analysis.",
+            "The SOC service includes observation and analysis of signals; the service scope and participating roles are agreed upon contracting.",
+            "The scope and level of SOC services are determined according to your organization's needs and agreed individually.",
+            "DefComs SOC services are compatible with NIS2, DORA and other regulatory requirements.",
+            "SOC services can use technologies such as SIEM, EDR, IDS/IPS and threat intelligence sources according to the agreed scope."
+        ]
+    },
+
+    // DefComs Penetration Testing Services
+    pentest_services: {
+        keywords: ['pentest services', 'penetration testing service', 'security audit', 'vulnerability assessment', 'security testing service'],
+        answers: [
+            "DefComs offers professional penetration testing services to identify vulnerabilities in your systems.",
+            "Our pentest services include: web application testing, network penetration testing, mobile application testing and social engineering.",
+            "For penetration testing, scope, permissions, methodology and expected results are agreed before the test begins.",
+            "We offer black box, grey box and white box penetration testing according to your requirements.",
+            "After a pentest you receive a detailed report with discovered vulnerabilities, CVSS scores and specific remediation recommendations.",
+            "DefComs penetration testing services help compliance with PCI DSS, ISO 27001 and other compliance requirements."
+        ]
+    },
+
+    // DefComs Compliance Services
+    compliance_services: {
+        keywords: ['compliance services', 'compliance service', 'gdpr service', 'nis2 service', 'dora service', 'iso service', 'compliance audit'],
+        answers: [
+            "DefComs supports organizations in assessing and preparing for GDPR, NIS2, DORA, ISO 27001 and other applicable frameworks.",
+            "The work can include gap analysis, control implementation and documentation. Certification audits are performed by competent independent bodies where applicable.",
+            "DefComs' compliance team has experience with organizations of different industries and sizes.",
+            "The scope of preparation is determined after an assessment of the organization and applicable requirements.",
+            "DefComs compliance services are personalized to your business and industry.",
+            "We help maintain continuous compliance through regular reviews and updates."
+        ]
+    },
+
+    // DefComs Incident Response Services
+    incident_services: {
+        keywords: ['incident response services', 'incident response service', 'breach response', 'cyber incident response', 'emergency response'],
+        answers: [
+            "DefComs offers 24/7 incident response services for dealing with cyber incidents in real time.",
+            "Our incident response services include: emergency response, forensic analysis, containment, eradication and recovery.",
+            "DefComs' incident response team consists of experienced specialists with experience across different incident types.",
+            "With retainer-based incident response services, response time and availability are defined in the contract.",
+            "DefComs' incident response process is compatible with regulatory reporting requirements.",
+            "After an incident we provide a detailed incident report and recommendations for preventing future incidents."
+        ]
+    },
+
+    // DefComs Sentinel OS
+    sentinel_os: {
+        keywords: ['sentinel os', 'sentinel', 'sentinel platform', 'defcoms platform', 'security platform', 'proprietary platform'],
+        answers: [
+            "Sentinel OS is DefComs' internal operations platform, used by our SOC and NOC teams.",
+            "It combines operations visualization, SIEM correlation, asset inventory, threat intelligence and incident management in a single dashboard.",
+            "Sentinel OS is not offered as a standalone product – it powers our managed services.",
+            "You can explore the modules on the Cybersecurity OS > Sentinel OS page."
+        ]
+    },
+
+    // DefComs NetWatch
+    netwatch: {
+        keywords: ['netwatch', 'network monitoring', 'traffic monitoring', 'network surveillance', 'wan load', 'firewall events', 'block device', 'block ip', 'mikrotik panel', 'gbps'],
+        answers: [
+            "NetWatch is a DefComs platform deployed at the client site for monitoring the network, traffic, loads, IP addresses and inbound traffic in real time.",
+            "On the dashboard: speed – current download and upload, number of active devices and blocked addresses, with a traffic graph for the last 60 seconds.",
+            "Internet connection load is shown in percentages with a breakdown by traffic type – video, VoIP and others.",
+            "There is a ranking of IP addresses consuming the most traffic and a list of devices on the network (name, IP, MAC, speed, connections) with a 'Block' / 'Unblock' button for each.",
+            "You can block inbound traffic from an external IP address you enter manually, and the platform covers connections from 1 Gbps to 10 Gbps.",
+            "A leading feature is the security events log – for example login attempts or network scans.",
+            "There is team access with roles: administrators can block, observers only view – every team member has their own permissions.",
+            "It integrates with MikroTik – after connecting to the router, rules are applied directly in it. More on the Cybersecurity OS > NetWatch page."
+        ]
+    },
+
+    // DefComs Consulting Services
+    consulting_services: {
+        keywords: ['consulting services', 'consulting service', 'security consulting', 'cybersecurity consulting', 'expert advice'],
+        answers: [
+            "DefComs offers expert consulting services for all aspects of cybersecurity.",
+            "Our consulting services include: security strategy, architecture review, risk assessment and policy development.",
+            "DefComs consultants have experience across different industries and organization sizes.",
+            "We offer both strategic and tactical consulting for short-term and long-term projects.",
+            "DefComs consulting services align with your business goals and budget.",
+            "We help build a mature security program from scratch or optimize an existing one."
+        ]
+    },
+
+    // DefComs NOC Services
+    noc_services: {
+        keywords: ['noc services', 'noc service', 'network operations center', 'network monitoring', 'infrastructure monitoring'],
+        answers: [
+            "DefComs provides NOC (Network Operations Center) services for 24/7 IT infrastructure monitoring.",
+            "Our NOC services include: network monitoring, server monitoring, application monitoring and infrastructure management.",
+            "The DefComs NOC team provides proactive monitoring and rapid response to infrastructure issues.",
+            "We offer integrated NOC and SOC services for holistic IT and security monitoring.",
+            "DefComs NOC services help maintain high availability and performance of your systems.",
+            "We use modern monitoring tools that give real-time visibility into your infrastructure."
+        ]
+    },
+
+    // Specialized MikroTik Corporate Networks
+    mikrotik_networks: {
+        keywords: ['mikrotik', 'routeros', 'capsman', 'corporate network', 'hotel network', 'airport network', 'congress center', 'hotel complex'],
+        answers: [
+            "DefComs designs and builds specialized corporate networks with MikroTik RouterOS for airports, congress centers, hotels and complexes.",
+            "Network solutions include VLAN segmentation, secure Wi-Fi, CAPsMAN management, VPN, QoS and access control.",
+            "For hotel properties we build separate networks for guests, staff, video surveillance, IP telephony, hotel systems and IoT devices.",
+            "For airports and congress centers we design high-capacity infrastructure with separate zones for critical systems, operators, events and public access.",
+            "For properties with multiple buildings we provide site-to-site connectivity, centralized management and redundant WAN links.",
+            "MikroTik networks can be integrated with DefComs NOC and SOC services for continuous monitoring and rapid response to issues."
+        ]
+    }
+};
+
+// UI strings per locale
+const chatUILocales = {
+    bg: {
+        title: 'DefComs Асистент',
+        subtitle: 'Информационен чат за киберсигурност',
+        greeting: 'Здравейте! Аз съм виртуален асистент на DefComs (базиран на правила) и отговарям на често задавани въпроси за NIS2, DORA, GDPR, SOC мониторинг, ShieldAcademy и други теми от киберсигурността. За персонализиран съвет се свържете с нашия екип. Как мога да ви помогна?',
+        placeholder: 'Напишете въпрос за киберсигурност...',
+        suggestions: ['SOC услуги', 'Penetration testing услуги', 'Compliance услуги', 'ShieldAcademy обучения', 'Sentinel OS', 'NetWatch', 'Incident response услуги', 'NIS2 изисквания', 'GDPR съответствие', 'Security consulting'],
+        defaults: [
+            "Разбирам въпроса ви. За по-детайлна информация и персонализирано решение, моля свържете се с нашия екип на info@defcoms.eu или +359 886 088 668.",
+            "Това е интересен въпрос за киберсигурността. За експертна консултация, моля използвайте формата за контакт или ни се обадете.",
+            "Благодаря за въпроса! За пълна оценка на вашите нужди се свържете с нас – консултацията е платена и се определя според обема и конкретната задача; безплатна е само първоначалната консултация по имейл.",
+            "Въпросът ви е важен за киберсигурността. Свържете се с нас за персонализирано решение."
+        ]
+    },
+    en: {
+        title: 'DefComs Assistant',
+        subtitle: 'Cybersecurity Information Chat',
+        greeting: "Hello! I am DefComs' virtual assistant (rule-based) and I answer frequently asked questions about NIS2, DORA, GDPR, SOC monitoring, ShieldAcademy and other cybersecurity topics. For personalized advice, contact our team. How can I help you?",
+        placeholder: 'Type a cybersecurity question...',
+        suggestions: ['SOC services', 'Penetration testing services', 'Compliance services', 'ShieldAcademy training', 'Sentinel OS', 'NetWatch', 'Incident response services', 'NIS2 requirements', 'GDPR compliance', 'Security consulting'],
+        defaults: [
+            "I understand your question. For more detailed information and a personalized solution, please contact our team at info@defcoms.eu or +359 886 088 668.",
+            "This is an interesting cybersecurity question. For expert consultation, please use the contact form or call us.",
+            "Thank you for your question! For a full assessment of your needs, contact us – the consultation is paid and depends on scope and the specific task; only the initial email consultation is free.",
+            "Your question is important for cybersecurity. Contact us for a personalized solution."
+        ]
+    }
+};
+
+function detectChatLocale() {
+    var lang = (document.documentElement.lang || '').toLowerCase();
+    if (lang.indexOf('en') === 0) return 'en';
+    if (/(^|\/)en(\/|$)/.test(window.location.pathname)) return 'en';
+    return 'bg';
+}
+
 // Chat Widget Functionality
 class ChatWidget {
     constructor() {
@@ -587,10 +1212,14 @@ class ChatWidget {
         this.chatSendBtn = document.getElementById('chat-send-btn');
         this.chatMessages = document.getElementById('chat-messages');
         this.chatSuggestions = document.getElementById('chat-suggestions');
-        
+
+        this.locale = detectChatLocale();
+        this.kb = this.locale === 'en' ? cybersecurityKnowledgeBaseEn : cybersecurityKnowledgeBase;
+        this.ui = chatUILocales[this.locale];
+
         this.init();
     }
-    
+
     init() {
         // Event listeners
         this.chatToggleBtn.addEventListener('click', () => this.toggleChat());
@@ -599,6 +1228,32 @@ class ChatWidget {
         this.chatInput.addEventListener('keypress', (e) => {
             if (e.key === 'Enter') this.sendMessage();
         });
+        this.localizeChrome();
+    }
+
+    // Rewrite static chrome texts (header, placeholder, suggestion chips, greeting)
+    // so the widget matches the page language even when the markup was hardcoded.
+    localizeChrome() {
+        var ui = this.ui;
+        var title = this.chatWindow.querySelector('.chat-title h3');
+        if (title) title.textContent = ui.title;
+        var subtitle = this.chatWindow.querySelector('.chat-title p');
+        if (subtitle) subtitle.textContent = ui.subtitle;
+        this.chatInput.placeholder = ui.placeholder;
+
+        if (this.chatSuggestions) {
+            this.chatSuggestions.innerHTML = '';
+            ui.suggestions.forEach(function (label) {
+                var chip = document.createElement('span');
+                chip.className = 'suggestion-chip';
+                chip.textContent = label;
+                chip.setAttribute('onclick', "sendSuggestion('" + label.replace(/'/g, "\\'") + "')");
+                this.chatSuggestions.appendChild(chip);
+            }, this);
+        }
+
+        var firstBot = this.chatMessages.querySelector('.message.bot');
+        if (firstBot) firstBot.textContent = ui.greeting;
     }
     
     toggleChat() {
@@ -666,8 +1321,8 @@ class ChatWidget {
         const lowerMessage = message.toLowerCase();
         
         // Search through knowledge base
-        for (const category in cybersecurityKnowledgeBase) {
-            const data = cybersecurityKnowledgeBase[category];
+        for (const category in this.kb) {
+            const data = this.kb[category];
             const hasKeyword = data.keywords.some(keyword => 
                 lowerMessage.includes(keyword.toLowerCase())
             );
@@ -680,12 +1335,7 @@ class ChatWidget {
         }
         
         // Default responses if no match found
-        const defaultResponses = [
-            "Разбирам въпроса ви. За по-детайлна информация и персонализирано решение, моля свържете се с нашия екип на info@defcoms.eu или +359 886 088 668.",
-            "Това е интересен въпрос за киберсигурността. За експертна консултация, моля използвайте формата за контакт или ни се обадете.",
-            "Благодаря за въпроса! За пълна оценка на вашите нужди се свържете с нас – консултацията е платена и се определя според обема и конкретната задача; безплатна е само първоначалната консултация по имейл.",
-            "Въпросът ви е важен за киберсигурността. Свържете се с нас за персонализирано решение."
-        ];
+        const defaultResponses = this.ui.defaults;
         
         return defaultResponses[Math.floor(Math.random() * defaultResponses.length)];
     }
@@ -695,6 +1345,10 @@ class ChatWidget {
 // No-op when the markup is already present (e.g. the pages where it is hardcoded) — prevents duplicates.
 function ensureChatMarkup() {
     if (document.getElementById('chat-window')) return;
+    var ui = chatUILocales[detectChatLocale()];
+    var chips = ui.suggestions.map(function (label) {
+        return '<span class="suggestion-chip" onclick="sendSuggestion(\'' + label.replace(/'/g, "\\'") + '\')">' + label + '</span>';
+    }).join('');
     var wrap = document.createElement('div');
     wrap.innerHTML = `
     <div class="chat-widget-container">
@@ -703,31 +1357,23 @@ function ensureChatMarkup() {
                 <div class="chat-header-info">
                     <div class="chat-avatar">🤖</div>
                     <div class="chat-title">
-                        <h3>DefComs Асистент</h3>
-                        <p>Информационен чат за киберсигурност</p>
+                        <h3>${ui.title}</h3>
+                        <p>${ui.subtitle}</p>
                     </div>
                 </div>
                 <button class="chat-close-btn" id="chat-close-btn">×</button>
             </div>
 
             <div class="chat-messages" id="chat-messages">
-                <div class="message bot">Здравейте! Аз съм виртуален асистент на DefComs (базиран на правила) и отговарям на често задавани въпроси за NIS2, DORA, GDPR, SOC мониторинг и други теми от киберсигурността. За персонализиран съвет се свържете с нашия екип. Как мога да ви помогна?</div>
+                <div class="message bot">${ui.greeting}</div>
             </div>
 
             <div class="chat-suggestions" id="chat-suggestions">
-                <span class="suggestion-chip" onclick="sendSuggestion('SOC услуги')">SOC услуги</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('Penetration testing услуги')">Pentest услуги</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('Compliance услуги')">Compliance услуги</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('Sentinel OS')">Sentinel OS</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('NetWatch')">NetWatch</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('Incident response услуги')">Incident Response</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('NIS2 изисквания')">NIS2 изисквания</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('GDPR съответствие')">GDPR съответствие</span>
-                <span class="suggestion-chip" onclick="sendSuggestion('Security consulting')">Security Consulting</span>
+                ${chips}
             </div>
 
             <div class="chat-input-area">
-                <input type="text" class="chat-input" id="chat-input" placeholder="Напишете въпрос за киберсигурност...">
+                <input type="text" class="chat-input" id="chat-input" placeholder="${ui.placeholder}">
                 <button class="chat-send-btn" id="chat-send-btn">
                     <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
                 </button>

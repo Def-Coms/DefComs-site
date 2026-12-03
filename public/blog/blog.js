@@ -30,18 +30,22 @@
 
         cards.forEach(function (c) { c._cat = primaryCategory(c); });
 
-        var cats = [];
-        cards.forEach(function (c) { if (cats.indexOf(c._cat) === -1) { cats.push(c._cat); } });
-        cats.sort(function (a, b) { return a.localeCompare(b, 'bg'); });
+        // Filter buttons are rendered server-side when available (data-ssr);
+        // otherwise derive categories from the cards and build them here.
+        if (!filtersBar.hasAttribute('data-ssr')) {
+            var cats = [];
+            cards.forEach(function (c) { if (cats.indexOf(c._cat) === -1) { cats.push(c._cat); } });
+            cats.sort(function (a, b) { return a.localeCompare(b, 'bg'); });
 
-        cats.forEach(function (cat) {
-            var b = document.createElement('button');
-            b.type = 'button';
-            b.className = 'blog-filter-btn';
-            b.setAttribute('data-cat', cat);
-            b.textContent = cat;
-            filtersBar.appendChild(b);
-        });
+            cats.forEach(function (cat) {
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.className = 'blog-filter-btn';
+                b.setAttribute('data-cat', cat);
+                b.textContent = cat;
+                filtersBar.appendChild(b);
+            });
+        }
 
         // Pagination container inserted after the listing.
         var pager = document.createElement('nav');

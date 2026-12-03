@@ -81,6 +81,7 @@ headExtra: |-
           .blog-listing-content a { color: var(--secondary-cyan); font-weight: 700; margin-top: auto; }
           .blog-listing-meta { color: var(--text-secondary); font-size: var(--font-size-sm); }
           .blog-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+          .blog-listing > .blog-filters, .blog-listing > .blog-results-count { grid-column: 1 / -1; margin-top: 0; }
           .blog-filter-btn { border: 1px solid var(--border-color); background: var(--background-card); color: var(--text-secondary); padding: 8px 14px; border-radius: 999px; font: inherit; font-size: var(--font-size-sm); cursor: pointer; }
           .blog-filter-btn.active { color: #050811; background: var(--secondary-cyan); border-color: var(--secondary-cyan); }
           .blog-results-count { color: var(--text-secondary); font-size: var(--font-size-sm); margin-top: 16px; }
@@ -98,10 +99,6 @@ listing: blog
             <nav aria-label="Breadcrumb"><a href="/en/">Home</a> › <span aria-current="page">Blog</span></nav>
             <h1>Practical Cybersecurity Guides</h1>
             <p class="blog-index-intro">Materials for cyber risk management, connected industrial environment protection, regulations and business resilience. Content is continuously updated by the DefComs team.</p>
-            <div class="blog-filters" id="blogFilters" role="group" aria-label="Category filter">
-                <button class="blog-filter-btn active" type="button" data-cat="" aria-pressed="true">All</button>
-            </div>
-            <p class="blog-results-count">Showing <span id="blogShownCount">0</span> of <span id="blogTotalCount">0</span> articles</p>
             <section class="blog-listing" aria-label="Articles">
 <!--@listing-->
 </section>
